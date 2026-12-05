@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <meta name="theme-color" content="#050d0a" />
+    <title>Stack — Rua</title>
+    <meta name="description" content="Herramientas y frameworks habituales, y por qué los elegí." />
+    <script>
+      (function () {
+        if ('startViewTransition' in document || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        try {
+          if (sessionStorage.getItem('rua-iris')) document.documentElement.classList.add('iris-pending');
+        } catch (error) { /* storage unavailable */ }
+      })();
+    </script>
+    <link rel="alternate" hreflang="ja" href="../ja/stack.html" />
+    <link rel="alternate" hreflang="en" href="../en/stack.html" />
+    <link rel="alternate" hreflang="zh" href="../zh/stack.html" />
+    <link rel="alternate" hreflang="ru" href="../ru/stack.html" />
+    <link rel="alternate" hreflang="ar" href="../ar/stack.html" />
+    <link rel="alternate" hreflang="es" href="../es/stack.html" />
+    <link rel="alternate" hreflang="x-default" href="../en/stack.html" />
+    <link rel="stylesheet" href="../styles.css?v=21" />
+    <link rel="stylesheet" href="../pages.css?v=21" />
+    <script src="../script.js?v=21" defer></script>
+    <script src="../smooth-scroll.js?v=21" defer></script>
+    <script src="../page-transition.js?v=21" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#top">Saltar al contenido</a>
+    <canvas class="void-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Rua — arriba">Rua<span class="brand-dot">.</span></a>
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="about.html">About</a>
+        <a href="stack.html" aria-current="page">Stack</a>
+        <a href="faves.html">Faves</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-side">
+        <div class="lang-switch" role="group" aria-label="Idioma">
+          <a href="../ja/stack.html" hreflang="ja" lang="ja" data-lang-link="ja">JA</a>
+          <a href="../en/stack.html" hreflang="en" lang="en" data-lang-link="en">EN</a>
+          <a href="../zh/stack.html" hreflang="zh" lang="zh" data-lang-link="zh">ZH</a>
+          <a href="../ru/stack.html" hreflang="ru" lang="ru" data-lang-link="ru">RU</a>
+          <a href="../ar/stack.html" hreflang="ar" lang="ar" data-lang-link="ar">AR</a>
+          <a href="../es/stack.html" hreflang="es" lang="es" aria-current="true" data-lang-link="es">ES</a>
+        </div>
+        <a class="header-link" href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">
+          Discord <span aria-hidden="true">↗</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="page" id="top" style="--page-accent:#9bd4ff">
+      <section class="page-hero">
+        <div class="garland" aria-hidden="true"></div>
+        <h1>Stack<span class="title-period">.</span></h1>
+        <p class="page-lead">Herramientas y frameworks que uso a menudo, con sus casos de uso y por qué los elegí. Un kit pequeño, usado con intención.</p>
+      </section>
+
+      <section class="page-section">
+        <h2 data-reveal>Tools</h2>
+        <div data-reveal style="--reveal-delay:.1s">
+          <div class="filter-bar" role="group" aria-label="Filtro de categorías">
+            <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="chip" type="button" data-filter="language" aria-pressed="false">Language</button>
+            <button class="chip" type="button" data-filter="library" aria-pressed="false">Library</button>
+            <button class="chip" type="button" data-filter="runtime" aria-pressed="false">Runtime</button>
+            <button class="chip" type="button" data-filter="web" aria-pressed="false">Web</button>
+            <button class="chip" type="button" data-filter="database" aria-pressed="false">Database</button>
+            <button class="chip" type="button" data-filter="editor" aria-pressed="false">Editor</button>
+            <span class="filter-count" aria-live="polite">12 / 12</span>
+          </div>
+          <div class="tool-grid">
+            <article class="tool-card" data-cat="language"><img src="../icons/typescript.svg" alt="" width="40" height="40" /><span class="tool-cat">Language</span><h3>TypeScript</h3><p>Uso tipos para que los grandes cambios de código sean seguros. Dejar clara la forma de argumentos y retornos transmite la intención a quien lea después.</p></article>
+            <article class="tool-card" data-cat="library"><img src="../icons/react.svg" alt="" width="40" height="40" /><span class="tool-cat">Library</span><h3>React</h3><p>Para construir interfaces centradas en el estado. Mantener los componentes pequeños facilita verificar uno a uno la relación entre vista y comportamiento.</p></article>
+            <article class="tool-card" data-cat="runtime"><img src="../icons/nodejs.svg" alt="" width="40" height="40" /><span class="tool-cat">Runtime</span><h3>Node.js</h3><p>La base de la automatización: lógica de servidor, herramientas de build, bots de Discord.</p></article>
+            <article class="tool-card" data-cat="web"><img src="../icons/css.svg" alt="" width="40" height="40" /><span class="tool-cat">Web / Style</span><h3>CSS</h3><p>Maquetación y movimiento con código puro y pocas dependencias. En animaciones priorizo transform y opacity, de bajo coste.</p></article>
+            <article class="tool-card" data-cat="web"><img src="../icons/html.svg" alt="" width="40" height="40" /><span class="tool-cat">Web / Markup</span><h3>HTML</h3><p>Me importa escribir títulos, navegación y formularios con los elementos correctos y con sentido. Es la base de la accesibilidad.</p></article>
+            <article class="tool-card" data-cat="language"><img src="../icons/python.svg" alt="" width="40" height="40" /><span class="tool-cat">Language</span><h3>Python</h3><p>Preprocesado de datos y pequeños scripts de automatización. Procuro escribir código simple y legible.</p></article>
+            <article class="tool-card" data-cat="database"><img src="../icons/postgresql.svg" alt="" width="40" height="40" /><span class="tool-cat">Database</span><h3>PostgreSQL</h3><p>Base relacional que protege la integridad de los datos. Cuido el diseño del esquema y el criterio de los índices.</p></article>
+            <article class="tool-card" data-cat="runtime"><img src="../icons/docker.svg" alt="" width="40" height="40" /><span class="tool-cat">Runtime</span><h3>Docker</h3><p>Para ejecutar desarrollo y producción en el mismo entorno. La configuración como código garantiza la reproducibilidad.</p></article>
+            <article class="tool-card" data-cat="language"><img src="../icons/rust.svg" alt="" width="40" height="40" /><span class="tool-cat">Language</span><h3>Rust</h3><p>Para procesos que exigen velocidad y seguridad. Las comprobaciones estrictas al compilar reducen la incertidumbre en ejecución.</p></article>
+            <article class="tool-card" data-cat="runtime"><img src="../icons/bun.svg" alt="" width="40" height="40" /><span class="tool-cat">Runtime</span><h3>Bun</h3><p>Runtime todo en uno, rápido de arrancar e instalar. Especialmente útil para prototipos de herramientas pequeñas.</p></article>
+            <article class="tool-card" data-cat="runtime"><img src="../icons/linux.svg" alt="" width="40" height="40" /><span class="tool-cat">Runtime / OS</span><h3>Linux</h3><p>La base de la operación de servidores. Entender el shell y los procesos lleva a publicaciones estables.</p></article>
+            <article class="tool-card" data-cat="editor"><img src="../icons/vscode.svg" alt="" width="40" height="40" /><span class="tool-cat">Editor</span><h3>VS Code</h3><p>El centro de mi desarrollo diario. Las extensiones añaden lenguajes y herramientas al momento, sin interrumpir el trabajo.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <nav class="page-index-wrap" aria-label="Página siguiente">
+        <div class="page-index">
+          <a href="services.html" style="--row-accent:#f6c453" data-reveal>
+            <strong>Services</strong>
+            <span class="index-go" aria-hidden="true">↗</span>
+          </a>
+          <a href="contact.html" style="--row-accent:#e8483c; --reveal-delay:.1s" data-reveal>
+            <strong>Contact</strong>
+            <span class="index-go" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a class="brand footer-brand" href="index.html">Rua<span class="brand-dot">.</span></a>
+          <p class="footer-tagline">Web, interacción, rendimiento.<br />Del diseño a la implementación, solo y con cuidado.</p>
+          <span class="meta-chip"><span class="status-dot" aria-hidden="true"></span>Open to work</span>
+        </div>
+        <nav class="footer-nav" aria-label="Páginas">
+          <span class="footer-label">Pages</span>
+          <a href="about.html">About</a>
+          <a href="stack.html">Stack</a>
+          <a href="faves.html">Faves</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <nav class="footer-nav" aria-label="Enlaces externos">
+          <span class="footer-label">Elsewhere</span>
+          <a href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">Discord ↗</a>
+          <a href="https://github.com/irxk" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </nav>
+      </div>
+      <div class="footer-base">
+        <span>© <span id="year">2026</span> Rua</span>
+        <span class="local-time">Local time <time id="local-time">--:--</time> JST</span>
+        <a class="back-to-top" href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+    <p class="copy-feedback" role="status" aria-live="polite"></p>
+  </body>
+</html>

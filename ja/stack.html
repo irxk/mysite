@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <meta name="theme-color" content="#050d0a" />
+    <title>Stack — Rua</title>
+    <meta name="description" content="よく使うツールとフレームワークと、選んだ理由。" />
+    <script>
+      (function () {
+        if ('startViewTransition' in document || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        try {
+          if (sessionStorage.getItem('rua-iris')) document.documentElement.classList.add('iris-pending');
+        } catch (error) { /* storage unavailable */ }
+      })();
+    </script>
+    <link rel="alternate" hreflang="ja" href="../ja/stack.html" />
+    <link rel="alternate" hreflang="en" href="../en/stack.html" />
+    <link rel="alternate" hreflang="zh" href="../zh/stack.html" />
+    <link rel="alternate" hreflang="ru" href="../ru/stack.html" />
+    <link rel="alternate" hreflang="ar" href="../ar/stack.html" />
+    <link rel="alternate" hreflang="es" href="../es/stack.html" />
+    <link rel="alternate" hreflang="x-default" href="../en/stack.html" />
+    <link rel="stylesheet" href="../styles.css?v=21" />
+    <link rel="stylesheet" href="../pages.css?v=21" />
+    <script src="../script.js?v=21" defer></script>
+    <script src="../smooth-scroll.js?v=21" defer></script>
+    <script src="../page-transition.js?v=21" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#top">コンテンツへスキップ</a>
+    <canvas class="void-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Rua — トップへ">Rua<span class="brand-dot">.</span></a>
+      <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+        <a href="about.html">About</a>
+        <a href="stack.html" aria-current="page">Stack</a>
+        <a href="faves.html">Faves</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-side">
+        <div class="lang-switch" role="group" aria-label="言語">
+          <a href="../ja/stack.html" hreflang="ja" lang="ja" aria-current="true" data-lang-link="ja">JA</a>
+          <a href="../en/stack.html" hreflang="en" lang="en" data-lang-link="en">EN</a>
+          <a href="../zh/stack.html" hreflang="zh" lang="zh" data-lang-link="zh">ZH</a>
+          <a href="../ru/stack.html" hreflang="ru" lang="ru" data-lang-link="ru">RU</a>
+          <a href="../ar/stack.html" hreflang="ar" lang="ar" data-lang-link="ar">AR</a>
+          <a href="../es/stack.html" hreflang="es" lang="es" data-lang-link="es">ES</a>
+        </div>
+        <a class="header-link" href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">
+          Discord <span aria-hidden="true">↗</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="メニューを開く">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="page" id="top" style="--page-accent:#9bd4ff">
+      <section class="page-hero">
+        <div class="garland" aria-hidden="true"></div>
+        <h1>Stack<span class="title-period">.</span></h1>
+        <p class="page-lead">よく使うツールとフレームワーク。使いどころと、選んだ理由をまとめました。小さなツールキットを、意図を持って使います。</p>
+      </section>
+
+      <section class="page-section">
+        <h2 data-reveal>Tools</h2>
+        <div data-reveal style="--reveal-delay:.1s">
+          <div class="filter-bar" role="group" aria-label="カテゴリフィルタ">
+            <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="chip" type="button" data-filter="language" aria-pressed="false">Language</button>
+            <button class="chip" type="button" data-filter="library" aria-pressed="false">Library</button>
+            <button class="chip" type="button" data-filter="runtime" aria-pressed="false">Runtime</button>
+            <button class="chip" type="button" data-filter="web" aria-pressed="false">Web</button>
+            <button class="chip" type="button" data-filter="database" aria-pressed="false">Database</button>
+            <button class="chip" type="button" data-filter="editor" aria-pressed="false">Editor</button>
+            <span class="filter-count" aria-live="polite">12 / 12</span>
+          </div>
+          <div class="tool-grid">
+            <article class="tool-card" data-cat="language"><img src="../icons/typescript.svg" alt="" width="40" height="40" /><span class="tool-cat">Language</span><h3>TypeScript</h3><p>型によって大きなコードの変更を安全にするために使います。引数や戻り値の形を明示しておくことで、後から読む人にも意図が伝わります。</p></article>
+            <article class="tool-card" data-cat="library"><img src="../icons/react.svg" alt="" width="40" height="40" /><span class="tool-cat">Library</span><h3>React</h3><p>状態を中心にした画面の組み立てに使います。部品を小さく保つことで、表示と動作の対応をひとつずつ検証しやすくしています。</p></article>
+            <article class="tool-card" data-cat="runtime"><img src="../icons/nodejs.svg" alt="" width="40" height="40" /><span class="tool-cat">Runtime</span><h3>Node.js</h3><p>サーバーサイドの処理、ビルドツール、Discord Botなど、自動化の土台として使います。</p></article>
+            <article class="tool-card" data-cat="web"><img src="../icons/css.svg" alt="" width="40" height="40" /><span class="tool-cat">Web / Style</span><h3>CSS</h3><p>レイアウトと動きを、依存を減らした素のコードで作ります。アニメーションは、負荷の低い transform と opacity を優先します。</p></article>
+            <article class="tool-card" data-cat="web"><img src="../icons/html.svg" alt="" width="40" height="40" /><span class="tool-cat">Web / Markup</span><h3>HTML</h3><p>意味のある見出し、ナビゲーション、フォームなどを正しい要素で書くことを重視しています。アクセシビリティの基礎になります。</p></article>
+            <article class="tool-card" data-cat="language"><img src="../icons/python.svg" alt="" width="40" height="40" /><span class="tool-cat">Language</span><h3>Python</h3><p>データの前処理や小さな自動化スクリプトに使います。読みやすさを優先したシンプルなコードを心がけています。</p></article>
+            <article class="tool-card" data-cat="database"><img src="../icons/postgresql.svg" alt="" width="40" height="40" /><span class="tool-cat">Database</span><h3>PostgreSQL</h3><p>データの整合性を保つリレーショナルデータベースです。スキーマ設計とインデックスの考え方を大切にしています。</p></article>
+            <article class="tool-card" data-cat="runtime"><img src="../icons/docker.svg" alt="" width="40" height="40" /><span class="tool-cat">Runtime</span><h3>Docker</h3><p>開発と本番を同じ環境で動かすために使います。設定をコードとして残すことで、再現性を確保します。</p></article>
+            <article class="tool-card" data-cat="language"><img src="../icons/rust.svg" alt="" width="40" height="40" /><span class="tool-cat">Language</span><h3>Rust</h3><p>速さと安全性が要る処理に使います。コンパイル時の厳しいチェックが、実行時の不安を減らしてくれます。</p></article>
+            <article class="tool-card" data-cat="runtime"><img src="../icons/bun.svg" alt="" width="40" height="40" /><span class="tool-cat">Runtime</span><h3>Bun</h3><p>起動とインストールが速いオールインワンのランタイムです。小さなツールの試作で特に重宝しています。</p></article>
+            <article class="tool-card" data-cat="runtime"><img src="../icons/linux.svg" alt="" width="40" height="40" /><span class="tool-cat">Runtime / OS</span><h3>Linux</h3><p>サーバー運用の基盤です。シェルとプロセスの挙動を理解しておくことが、安定した公開につながります。</p></article>
+            <article class="tool-card" data-cat="editor"><img src="../icons/vscode.svg" alt="" width="40" height="40" /><span class="tool-cat">Editor</span><h3>VS Code</h3><p>日々の開発の中心です。拡張機能で使う言語やツールをその場で追加し、手を止めずに作業を続けられます。</p></article>
+          </div>
+        </div>
+      </section>
+
+      <nav class="page-index-wrap" aria-label="次のページ">
+        <div class="page-index">
+          <a href="services.html" style="--row-accent:#f6c453" data-reveal>
+            <strong>Services</strong>
+            <span class="index-go" aria-hidden="true">↗</span>
+          </a>
+          <a href="contact.html" style="--row-accent:#e8483c; --reveal-delay:.1s" data-reveal>
+            <strong>Contact</strong>
+            <span class="index-go" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a class="brand footer-brand" href="index.html">Rua<span class="brand-dot">.</span></a>
+          <p class="footer-tagline">Web・インタラクション・パフォーマンス。<br />設計から実装まで、一人で丁寧に。</p>
+          <span class="meta-chip"><span class="status-dot" aria-hidden="true"></span>Open to work</span>
+        </div>
+        <nav class="footer-nav" aria-label="ページ一覧">
+          <span class="footer-label">Pages</span>
+          <a href="about.html">About</a>
+          <a href="stack.html">Stack</a>
+          <a href="faves.html">Faves</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <nav class="footer-nav" aria-label="外部リンク">
+          <span class="footer-label">Elsewhere</span>
+          <a href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">Discord ↗</a>
+          <a href="https://github.com/irxk" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </nav>
+      </div>
+      <div class="footer-base">
+        <span>© <span id="year">2026</span> Rua</span>
+        <span class="local-time">Local time <time id="local-time">--:--</time> JST</span>
+        <a class="back-to-top" href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+    <p class="copy-feedback" role="status" aria-live="polite"></p>
+  </body>
+</html>

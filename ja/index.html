@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Rua — Web Engineer。AIDD を取り入れ、Web・インタラクション・パフォーマンスを中心に制作しています。" />
+    <meta name="theme-color" content="#050d0a" />
+    <title>Rua — Web Engineer</title>
+    <script>
+      (function () {
+        if ('startViewTransition' in document || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        try {
+          if (sessionStorage.getItem('rua-iris')) document.documentElement.classList.add('iris-pending');
+        } catch (error) { /* storage unavailable */ }
+      })();
+    </script>
+    <link rel="icon" href="data:," />
+    <link rel="alternate" hreflang="ja" href="../ja/index.html" />
+    <link rel="alternate" hreflang="en" href="../en/index.html" />
+    <link rel="alternate" hreflang="zh" href="../zh/index.html" />
+    <link rel="alternate" hreflang="ru" href="../ru/index.html" />
+    <link rel="alternate" hreflang="ar" href="../ar/index.html" />
+    <link rel="alternate" hreflang="es" href="../es/index.html" />
+    <link rel="alternate" hreflang="x-default" href="../en/index.html" />
+    <link rel="stylesheet" href="../styles.css?v=21" />
+    <link rel="stylesheet" href="../pages.css?v=21" />
+    <script src="../script.js?v=21" defer></script>
+    <script src="../smooth-scroll.js?v=21" defer></script>
+    <script src="../page-transition.js?v=21" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#top">コンテンツへスキップ</a>
+    <canvas class="void-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Rua — トップへ">Rua<span class="brand-dot">.</span></a>
+      <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+        <a href="about.html">About</a>
+        <a href="stack.html">Stack</a>
+        <a href="faves.html">Faves</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-side">
+        <div class="lang-switch" role="group" aria-label="言語">
+          <a href="../ja/index.html" hreflang="ja" lang="ja" aria-current="true" data-lang-link="ja">JA</a>
+          <a href="../en/index.html" hreflang="en" lang="en" data-lang-link="en">EN</a>
+          <a href="../zh/index.html" hreflang="zh" lang="zh" data-lang-link="zh">ZH</a>
+          <a href="../ru/index.html" hreflang="ru" lang="ru" data-lang-link="ru">RU</a>
+          <a href="../ar/index.html" hreflang="ar" lang="ar" data-lang-link="ar">AR</a>
+          <a href="../es/index.html" hreflang="es" lang="es" data-lang-link="es">ES</a>
+        </div>
+        <a class="header-link" href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">
+          Discord <span aria-hidden="true">↗</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="メニューを開く">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="event-horizon" aria-labelledby="hero-title">
+        <div class="garland" aria-hidden="true"></div>
+        <div class="horizon-meta">
+          <span class="meta-chip"><span class="status-dot" aria-hidden="true"></span>Open to work</span>
+          <span class="meta-chip chip-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M12 3l-2.5 2.5M12 3l2.5 2.5M12 21l-2.5-2.5M12 21l2.5-2.5" /></svg>メリークリスマス</span>
+          <span>JST <time class="js-time">--:--</time></span>
+        </div>
+        <div class="countdown" role="timer" aria-label="クリスマスまでのカウントダウン">
+          <span class="countdown-label">クリスマスまで</span>
+          <div class="countdown-clock">
+            <span class="cd-group"><span class="cd-value" id="cd-days">--</span><span class="cd-unit">日</span></span>
+            <span class="cd-colon" aria-hidden="true">:</span>
+            <span class="cd-group"><span class="cd-value" id="cd-hours">--</span><span class="cd-unit">時</span></span>
+            <span class="cd-colon" aria-hidden="true">:</span>
+            <span class="cd-group"><span class="cd-value" id="cd-min">--</span><span class="cd-unit">分</span></span>
+            <span class="cd-colon" aria-hidden="true">:</span>
+            <span class="cd-group"><span class="cd-value" id="cd-sec">--</span><span class="cd-unit">秒</span></span>
+          </div>
+          <span class="countdown-message">クリスマスおめでとう!</span>
+        </div>
+        <div class="singularity">
+          <h1 id="hero-title" aria-label="Rua"><span class="santa-hat" aria-hidden="true"><svg viewBox="0 0 100 84"><path d="M14 62 C18 26 44 8 74 22 C66 30 62 44 60 62 Z" fill="#e8483c" /><path d="M14 62 C18 26 44 8 74 22 C70 26 66 32 64 40 C48 30 30 40 24 62 Z" fill="#ff6f61" opacity=".5" /><rect x="8" y="58" width="60" height="16" rx="8" fill="#f6f8f4" /><circle cx="76" cy="22" r="10" fill="#f6f8f4" /></svg></span><span class="hero-char" style="--i:0" aria-hidden="true">R</span><span class="hero-char" style="--i:1" aria-hidden="true">u</span><span class="hero-char" style="--i:2" aria-hidden="true">a</span><span class="hero-char title-period" style="--i:3" aria-hidden="true">.</span></h1>
+          <div class="hero-side">
+            <p class="hero-role">Web<br />Engineer</p>
+            <p class="hero-sub">Web・インタラクション・パフォーマンス。設計から実装まで、一人で丁寧に作ります。</p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="contact.html" data-magnetic>相談する <span aria-hidden="true">→</span></a>
+              <a class="btn btn-ghost" href="about.html" data-magnetic>自己紹介</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="top-intro" aria-labelledby="intro-title">
+        <div class="top-intro-grid">
+          <div data-reveal>
+            <h2 id="intro-title">Web<br />Engineer<em>.</em></h2>
+          </div>
+          <div data-reveal style="--reveal-delay:.12s">
+            <p>Webサイトとインタラクションの設計から実装までを一人で担当しています。表示速度、操作性、保守しやすさを、見た目の良さと同じくらい大事にしています。AIDD を制作プロセスに取り入れ、速さと丁寧さを両立させています。</p>
+            <dl class="top-facts">
+              <div><dt>Role</dt><dd>Web Engineer / AIDD</dd></div>
+              <div><dt>Focus</dt><dd>Web・インタラクション・パフォーマンス</dd></div>
+              <div><dt>Status</dt><dd><span class="status-dot" aria-hidden="true"></span>Open to work</dd></div>
+              <div><dt>Based in</dt><dd>Japan (JST)</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <nav class="top-index" id="pages" aria-label="主なページ">
+        <a class="index-row" href="about.html" style="--row-accent:#3ecf7a" data-reveal>
+          <span class="index-title">About</span>
+          <span class="index-desc">自己紹介と制作で大切にしていること</span>
+          <span class="index-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="index-row" href="stack.html" style="--row-accent:#9bd4ff; --reveal-delay:.05s" data-reveal>
+          <span class="index-title">Stack</span>
+          <span class="index-desc">使うツールとフレームワーク</span>
+          <span class="index-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="index-row" href="services.html" style="--row-accent:#f6c453" data-reveal>
+          <span class="index-title">Services</span>
+          <span class="index-desc">実際に使っているサービス</span>
+          <span class="index-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="index-row" href="contact.html" style="--row-accent:#e8483c" data-reveal>
+          <span class="index-title">Contact</span>
+          <span class="index-desc">相談・投稿</span>
+          <span class="index-arrow" aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a class="brand footer-brand" href="#top">Rua<span class="brand-dot">.</span></a>
+          <p class="footer-tagline">Web・インタラクション・パフォーマンス。<br />設計から実装まで、一人で丁寧に。</p>
+          <span class="meta-chip"><span class="status-dot" aria-hidden="true"></span>Open to work</span>
+        </div>
+        <nav class="footer-nav" aria-label="ページ一覧">
+          <span class="footer-label">Pages</span>
+          <a href="about.html">About</a>
+          <a href="stack.html">Stack</a>
+          <a href="faves.html">Faves</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <nav class="footer-nav" aria-label="外部リンク">
+          <span class="footer-label">Elsewhere</span>
+          <a href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">Discord ↗</a>
+          <a href="https://github.com/irxk" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </nav>
+      </div>
+      <div class="footer-base">
+        <span>© <span id="year">2026</span> Rua</span>
+        <span class="local-time">Local time <time id="local-time">--:--</time> JST</span>
+        <a class="back-to-top" href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+    <p class="copy-feedback" role="status" aria-live="polite"></p>
+  </body>
+</html>

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Perfil de Rua. Web Engineer, AIDD; foco en web, interacción y rendimiento." />
+    <link rel="icon" href="data:," />
+    <meta name="theme-color" content="#050d0a" />
+    <title>About — Rua</title>
+    <script>
+      (function () {
+        if ('startViewTransition' in document || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        try {
+          if (sessionStorage.getItem('rua-iris')) document.documentElement.classList.add('iris-pending');
+        } catch (error) { /* storage unavailable */ }
+      })();
+    </script>
+    <link rel="alternate" hreflang="ja" href="../ja/about.html" />
+    <link rel="alternate" hreflang="en" href="../en/about.html" />
+    <link rel="alternate" hreflang="zh" href="../zh/about.html" />
+    <link rel="alternate" hreflang="ru" href="../ru/about.html" />
+    <link rel="alternate" hreflang="ar" href="../ar/about.html" />
+    <link rel="alternate" hreflang="es" href="../es/about.html" />
+    <link rel="alternate" hreflang="x-default" href="../en/about.html" />
+    <link rel="stylesheet" href="../styles.css?v=21" />
+    <link rel="stylesheet" href="../pages.css?v=21" />
+    <script src="../script.js?v=21" defer></script>
+    <script src="../smooth-scroll.js?v=21" defer></script>
+    <script src="../page-transition.js?v=21" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#top">Saltar al contenido</a>
+    <canvas class="void-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Rua — arriba">Rua<span class="brand-dot">.</span></a>
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="about.html" aria-current="page">About</a>
+        <a href="stack.html">Stack</a>
+        <a href="faves.html">Faves</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-side">
+        <div class="lang-switch" role="group" aria-label="Idioma">
+          <a href="../ja/about.html" hreflang="ja" lang="ja" data-lang-link="ja">JA</a>
+          <a href="../en/about.html" hreflang="en" lang="en" data-lang-link="en">EN</a>
+          <a href="../zh/about.html" hreflang="zh" lang="zh" data-lang-link="zh">ZH</a>
+          <a href="../ru/about.html" hreflang="ru" lang="ru" data-lang-link="ru">RU</a>
+          <a href="../ar/about.html" hreflang="ar" lang="ar" data-lang-link="ar">AR</a>
+          <a href="../es/about.html" hreflang="es" lang="es" aria-current="true" data-lang-link="es">ES</a>
+        </div>
+        <a class="header-link" href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">
+          Discord <span aria-hidden="true">↗</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="page" id="top" style="--page-accent:#3ecf7a">
+      <section class="page-hero">
+        <div class="garland" aria-hidden="true"></div>
+        <h1>About<span class="title-period">.</span></h1>
+        <p class="page-lead">Web e interacción, del diseño a la implementación. Cuido tanto la belleza visual como el esmero de lo que hay detrás.</p>
+      </section>
+
+      <section class="page-section">
+        <h2 data-reveal>Soy Rua.</h2>
+        <div data-reveal style="--reveal-delay:.1s">
+          <p class="section-statement">Construyo experiencias desde la <em>necesidad</em> de la estructura y el movimiento.</p>
+          <p>Creo sitios web e interacciones. Desde Japón, evito añadir elementos innecesarios: cada elemento debe tener un papel.</p>
+          <p>Integro AIDD (desarrollo impulsado por IA) en mi proceso para combinar rapidez al decidir y cuidado al implementar. Sea cual sea la herramienta, reviso todo con mis propios ojos antes de publicar.</p>
+        </div>
+      </section>
+
+      <section class="page-section">
+        <h2 data-reveal>Profile</h2>
+        <ul class="detail-list" data-reveal style="--reveal-delay:.1s">
+          <li><strong>Role</strong><p>Web Engineer / AIDD</p></li>
+          <li><strong>Focus</strong><p>Web, interacción, rendimiento. Valoro una implementación que combine velocidad de carga y fluidez de movimiento.</p></li>
+          <li><strong>Status</strong><p><span class="status-dot" aria-hidden="true"></span>Open to work. Acepto consultas para nuevos proyectos.</p></li>
+          <li><strong>Based in</strong><p>Japón (JST). La comunicación es principalmente en horario japonés.</p></li>
+        </ul>
+      </section>
+
+      <section class="page-section">
+        <h2 data-reveal>Approach</h2>
+        <div class="principle-grid">
+          <article class="principle-card" style="--card-accent:#3ecf7a" data-reveal>
+            <h3>Detail</h3>
+            <p>Creo que decidir hasta el pequeño margen, el espaciado y el ritmo del movimiento es lo que da firmeza al conjunto.</p>
+          </article>
+          <article class="principle-card" style="--card-accent:#9bd4ff; --reveal-delay:.1s" data-reveal>
+            <h3>Motion</h3>
+            <p>Elijo movimiento que comunique cambios de estado, no movimiento para llamar la atención.</p>
+          </article>
+          <article class="principle-card" style="--card-accent:#f6c453; --reveal-delay:.2s" data-reveal>
+            <h3>Performance</h3>
+            <p>Aunque haya muchas animaciones, la carga y el render no deben pesar: el código solo corre cuando hace falta.</p>
+          </article>
+        </div>
+      </section>
+
+      <nav class="page-index-wrap" aria-label="Página siguiente">
+        <div class="page-index">
+          <a href="stack.html" style="--row-accent:#9bd4ff" data-reveal>
+            <strong>Stack</strong>
+            <span class="index-go" aria-hidden="true">↗</span>
+          </a>
+          <a href="services.html" style="--row-accent:#f6c453; --reveal-delay:.1s" data-reveal>
+            <strong>Services</strong>
+            <span class="index-go" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a class="brand footer-brand" href="index.html">Rua<span class="brand-dot">.</span></a>
+          <p class="footer-tagline">Web, interacción, rendimiento.<br />Del diseño a la implementación, solo y con cuidado.</p>
+          <span class="meta-chip"><span class="status-dot" aria-hidden="true"></span>Open to work</span>
+        </div>
+        <nav class="footer-nav" aria-label="Páginas">
+          <span class="footer-label">Pages</span>
+          <a href="about.html">About</a>
+          <a href="stack.html">Stack</a>
+          <a href="faves.html">Faves</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <nav class="footer-nav" aria-label="Enlaces externos">
+          <span class="footer-label">Elsewhere</span>
+          <a href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">Discord ↗</a>
+          <a href="https://github.com/irxk" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </nav>
+      </div>
+      <div class="footer-base">
+        <span>© <span id="year">2026</span> Rua</span>
+        <span class="local-time">Local time <time id="local-time">--:--</time> JST</span>
+        <a class="back-to-top" href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+    <p class="copy-feedback" role="status" aria-live="polite"></p>
+  </body>
+</html>

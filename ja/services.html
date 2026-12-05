@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <meta name="theme-color" content="#050d0a" />
+    <title>Services — Rua</title>
+    <meta name="description" content="実際に使っているサービスを五つ、それぞれの用途とともに。" />
+    <script>
+      (function () {
+        if ('startViewTransition' in document || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        try {
+          if (sessionStorage.getItem('rua-iris')) document.documentElement.classList.add('iris-pending');
+        } catch (error) { /* storage unavailable */ }
+      })();
+    </script>
+    <link rel="alternate" hreflang="ja" href="../ja/services.html" />
+    <link rel="alternate" hreflang="en" href="../en/services.html" />
+    <link rel="alternate" hreflang="zh" href="../zh/services.html" />
+    <link rel="alternate" hreflang="ru" href="../ru/services.html" />
+    <link rel="alternate" hreflang="ar" href="../ar/services.html" />
+    <link rel="alternate" hreflang="es" href="../es/services.html" />
+    <link rel="alternate" hreflang="x-default" href="../en/services.html" />
+    <link rel="stylesheet" href="../styles.css?v=21" />
+    <link rel="stylesheet" href="../pages.css?v=21" />
+    <script src="../script.js?v=21" defer></script>
+    <script src="../smooth-scroll.js?v=21" defer></script>
+    <script src="../page-transition.js?v=21" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#top">コンテンツへスキップ</a>
+    <canvas class="void-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Rua — トップへ">Rua<span class="brand-dot">.</span></a>
+      <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+        <a href="about.html">About</a>
+        <a href="stack.html">Stack</a>
+        <a href="faves.html">Faves</a>
+        <a href="services.html" aria-current="page">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-side">
+        <div class="lang-switch" role="group" aria-label="言語">
+          <a href="../ja/services.html" hreflang="ja" lang="ja" aria-current="true" data-lang-link="ja">JA</a>
+          <a href="../en/services.html" hreflang="en" lang="en" data-lang-link="en">EN</a>
+          <a href="../zh/services.html" hreflang="zh" lang="zh" data-lang-link="zh">ZH</a>
+          <a href="../ru/services.html" hreflang="ru" lang="ru" data-lang-link="ru">RU</a>
+          <a href="../ar/services.html" hreflang="ar" lang="ar" data-lang-link="ar">AR</a>
+          <a href="../es/services.html" hreflang="es" lang="es" data-lang-link="es">ES</a>
+        </div>
+        <a class="header-link" href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">
+          Discord <span aria-hidden="true">↗</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="メニューを開く">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="page" id="top" style="--page-accent:#f6c453">
+      <section class="page-hero">
+        <div class="garland" aria-hidden="true"></div>
+        <h1>Services<span class="title-period">.</span></h1>
+        <p class="page-lead">実際に使っていて、人にも自信を持って勧められるサービスを五つ。それぞれ、どんな人に向いているかを書きました。いずれも無料で始められるものを中心に選んでいます。</p>
+      </section>
+
+      <section class="page-section">
+        <h2 data-reveal>Recommended</h2>
+        <div class="service-grid">
+          <a class="service-card" href="https://cloud.m-ws.cc/" target="_blank" rel="noopener noreferrer" style="--card-accent:#3ecf7a" data-reveal>
+            <div class="service-visual">
+              <img class="service-icon" src="../icons/mws.svg" alt="" width="108" height="108" />
+              <span class="service-visit">Visit ↗</span>
+            </div>
+            <div class="service-meta">
+              <div>
+                <h3>MWS</h3>
+                <span class="service-tags">Hosting / 無料・24時間</span>
+                <p>Discord BotやWebサイトを、無料で 24 時間動かせる日本語対応のホスティングサービスです。小さなプロジェクトを立ち上げて、すぐに公開したいときに向いています。</p>
+              </div>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+          <a class="service-card" href="https://github.com/irxk" target="_blank" rel="noopener noreferrer" style="--card-accent:#9bd4ff; --reveal-delay:.1s" data-reveal>
+            <div class="service-visual">
+              <img class="service-icon" src="../icons/github.svg" alt="" width="108" height="108" />
+              <span class="service-visit">Visit ↗</span>
+            </div>
+            <div class="service-meta">
+              <div>
+                <h3>GitHub</h3>
+                <span class="service-tags">Code / 履歴管理</span>
+                <p>コードの変更履歴を管理し、プロジェクトを共有・共同開発できる場所です。作業の記録を残す上で、一番信頼しているツールです。</p>
+              </div>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+          <a class="service-card" href="https://discord.com/users/1486923873004945509" target="_blank" rel="noopener noreferrer" style="--card-accent:#d79be0" data-reveal>
+            <div class="service-visual">
+              <img class="service-icon" src="../icons/discord.svg" alt="" width="108" height="108" />
+              <span class="service-visit">Visit ↗</span>
+            </div>
+            <div class="service-meta">
+              <div>
+                <h3>Discord</h3>
+                <span class="service-tags">Community / 会話</span>
+                <p>コミュニティとの会話や、ボイスチャットに使えるコミュニケーションサービスです。ユーザーの会話はここでされています。</p>
+              </div>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+          <a class="service-card" href="https://runable.com/" target="_blank" rel="noopener noreferrer" style="--card-accent:#f6c453; --reveal-delay:.1s" data-reveal>
+            <div class="service-visual">
+              <img class="service-icon" src="../icons/runable.svg" alt="" width="108" height="108" />
+              <span class="service-visit">Visit ↗</span>
+            </div>
+            <div class="service-meta">
+              <div>
+                <h3>Runable</h3>
+                <span class="service-tags">Build / プレビュー</span>
+                <p>アイデアを Web サイトにして、プレビューや公開まで試せる制作プラットフォームです。アイデアをすぐ形にしたい時に使います。</p>
+              </div>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+          <a class="service-card" href="https://code.visualstudio.com/" target="_blank" rel="noopener noreferrer" style="--card-accent:#9bd4ff" data-reveal>
+            <div class="service-visual">
+              <img class="service-icon" src="../icons/vscode.svg" alt="" width="108" height="108" />
+              <span class="service-visit">Visit ↗</span>
+            </div>
+            <div class="service-meta">
+              <div>
+                <h3>Visual Studio Code</h3>
+                <span class="service-tags">Editor / 拡張機能</span>
+                <p>多くの言語と拡張機能に対応した、日々の開発に頼れるコードエディターです。拡張機能で、使う言語やツールをその場で追加できます。</p>
+              </div>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <nav class="page-index-wrap" aria-label="次のページ">
+        <div class="page-index">
+          <a href="contact.html" style="--row-accent:#e8483c" data-reveal>
+            <strong>Contact</strong>
+            <span class="index-go" aria-hidden="true">↗</span>
+          </a>
+          <a href="about.html" style="--row-accent:#3ecf7a; --reveal-delay:.1s" data-reveal>
+            <strong>About</strong>
+            <span class="index-go" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a class="brand footer-brand" href="index.html">Rua<span class="brand-dot">.</span></a>
+          <p class="footer-tagline">Web・インタラクション・パフォーマンス。<br />設計から実装まで、一人で丁寧に。</p>
+          <span class="meta-chip"><span class="status-dot" aria-hidden="true"></span>Open to work</span>
+        </div>
+        <nav class="footer-nav" aria-label="ページ一覧">
+          <span class="footer-label">Pages</span>
+          <a href="about.html">About</a>
+          <a href="stack.html">Stack</a>
+          <a href="faves.html">Faves</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <nav class="footer-nav" aria-label="外部リンク">
+          <span class="footer-label">Elsewhere</span>
+          <a href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">Discord ↗</a>
+          <a href="https://github.com/irxk" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </nav>
+      </div>
+      <div class="footer-base">
+        <span>© <span id="year">2026</span> Rua</span>
+        <span class="local-time">Local time <time id="local-time">--:--</time> JST</span>
+        <a class="back-to-top" href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+    <p class="copy-feedback" role="status" aria-live="polite"></p>
+  </body>
+</html>

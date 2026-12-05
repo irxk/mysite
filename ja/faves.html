@@ -1,0 +1,2839 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <meta name="theme-color" content="#050d0a" />
+    <title>Faves — Rua</title>
+    <meta name="description" content="AIゲートウェイ、推論、プロキシ、プライバシー、無検閲モデル、グレー寄りのサービス300件を危険度付きで紹介。" />
+    <script>
+      (function () {
+        if ('startViewTransition' in document || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        try {
+          if (sessionStorage.getItem('rua-iris')) document.documentElement.classList.add('iris-pending');
+        } catch (error) { /* storage unavailable */ }
+      })();
+    </script>
+    <link rel="alternate" hreflang="ja" href="../ja/faves.html" />
+    <link rel="alternate" hreflang="en" href="../en/faves.html" />
+    <link rel="alternate" hreflang="zh" href="../zh/faves.html" />
+    <link rel="alternate" hreflang="ru" href="../ru/faves.html" />
+    <link rel="alternate" hreflang="ar" href="../ar/faves.html" />
+    <link rel="alternate" hreflang="es" href="../es/faves.html" />
+    <link rel="alternate" hreflang="x-default" href="../en/faves.html" />
+    <link rel="stylesheet" href="../styles.css?v=21" />
+    <link rel="stylesheet" href="../pages.css?v=21" />
+    <script src="../script.js?v=21" defer></script>
+    <script src="../smooth-scroll.js?v=21" defer></script>
+    <script src="../page-transition.js?v=21" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#top">コンテンツへスキップ</a>
+    <canvas class="void-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Rua — トップへ">Rua<span class="brand-dot">.</span></a>
+      <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+        <a href="about.html">About</a>
+        <a href="stack.html">Stack</a>
+        <a href="faves.html" aria-current="page">Faves</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-side">
+        <div class="lang-switch" role="group" aria-label="言語">
+          <a href="../ja/faves.html" hreflang="ja" lang="ja" aria-current="true" data-lang-link="ja">JA</a>
+          <a href="../en/faves.html" hreflang="en" lang="en" data-lang-link="en">EN</a>
+          <a href="../zh/faves.html" hreflang="zh" lang="zh" data-lang-link="zh">ZH</a>
+          <a href="../ru/faves.html" hreflang="ru" lang="ru" data-lang-link="ru">RU</a>
+          <a href="../ar/faves.html" hreflang="ar" lang="ar" data-lang-link="ar">AR</a>
+          <a href="../es/faves.html" hreflang="es" lang="es" data-lang-link="es">ES</a>
+        </div>
+        <a class="header-link" href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">
+          Discord <span aria-hidden="true">↗</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="メニューを開く">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="page" id="top" style="--page-accent:#3ecf7a">
+      <section class="page-hero">
+        <div class="garland" aria-hidden="true"></div>
+        <h1>Faves<span class="title-period">.</span></h1>
+        <p class="page-lead">ゲートウェイ、推論、プロキシ、プライバシー、無検閲モデル、グレー寄りのサービスまで、危険度付きで300件をまとめた個人的なリスト。</p>
+      </section>
+
+      <section class="page-section">
+        <h2 data-reveal>リスト</h2>
+        <div data-reveal style="--reveal-delay:.1s">
+          <div class="filter-bar" role="group" aria-label="カテゴリフィルタ">
+            <button class="chip" type="button" data-filter="all" aria-pressed="true">すべて</button>
+            <button class="chip" type="button" data-filter="router" aria-pressed="false">ルーター</button>
+            <button class="chip" type="button" data-filter="inference" aria-pressed="false">推論</button>
+            <button class="chip" type="button" data-filter="proxy" aria-pressed="false">プロキシ</button>
+            <button class="chip" type="button" data-filter="private" aria-pressed="false">プライベート</button>
+            <button class="chip" type="button" data-filter="open" aria-pressed="false">無検閲</button>
+            <button class="chip" type="button" data-filter="nsfw" aria-pressed="false">NSFW</button>
+            <button class="chip" type="button" data-filter="gray" aria-pressed="false">グレー</button>
+            <span class="filter-count" aria-live="polite"><bdi dir="ltr">300 / 300</bdi></span>
+          </div>
+          <div class="risk-bar" role="group" aria-label="危険度" hidden>
+            <span class="risk-bar-label" aria-hidden="true">危険度</span>
+            <button class="chip chip-risk" type="button" data-risk-filter="all" aria-pressed="true">すべて</button>
+            <button class="chip chip-risk" type="button" data-risk-filter="low" aria-pressed="false">低</button>
+            <button class="chip chip-risk" type="button" data-risk-filter="medium" aria-pressed="false">中</button>
+            <button class="chip chip-risk" type="button" data-risk-filter="high" aria-pressed="false">高</button>
+          </div>
+          <p class="fave-note">グレー枠には危険度（低・中・高）を表示しています。利用前に各サービスの規約と居住地の法律を確認してください。</p>
+          <div class="fave-grid">
+        <article class="tool-card fave-card" data-cat="open" style="--fave-accent:#e8483c">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">REF</span>
+            <span class="tool-cat">無検閲</span>
+          </div>
+          <h3>Refuseless</h3>
+          <p>脱拒否（abliterated）済みのオープンウェイトモデルをホストするAPI。OpenAI / Anthropic 互換で、トークン課金、プロンプトは保存しません。</p>
+          <a class="fave-link" href="https://refuseless.com/" target="_blank" rel="noreferrer">refuseless.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="proxy" style="--fave-accent:#3ecf7a">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">WEB</span>
+            <span class="tool-cat">プロキシ</span>
+          </div>
+          <h3>Webshare</h3>
+          <p>データセンター、レジデンシャル、固定IPのプロキシを用意。無料枠があり、スクレイピングや地域確認のIPローテーションに向いています。</p>
+          <a class="fave-link" href="https://www.webshare.io/" target="_blank" rel="noreferrer">webshare.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="router" style="--fave-accent:#9bd4ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">NUM</span>
+            <span class="tool-cat">ルーター</span>
+          </div>
+          <h3>Numes</h3>
+          <p>リクエストごとに複数プロバイダーを回して、価格と空き状況の良い経路を選ぶOpenAI互換ゲートウェイ。余ったGPUを提供側として貸すこともできます。</p>
+          <a class="fave-link" href="https://numes.ai/" target="_blank" rel="noreferrer">numes.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="inference" style="--fave-accent:#f6c453">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">FEA</span>
+            <span class="tool-cat">推論</span>
+          </div>
+          <h3>Featherless</h3>
+          <p>大量のオープンモデルをサーバーレスで動かせる推論サービス。月額または従量課金で、GPUの管理は不要です。</p>
+          <a class="fave-link" href="https://featherless.ai/" target="_blank" rel="noreferrer">featherless.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="inference" style="--fave-accent:#f6c453">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">INF</span>
+            <span class="tool-cat">推論</span>
+          </div>
+          <h3>Infermatic</h3>
+          <p>キュレーションされたオープンモデルをOpenAI互換で利用。無検閲モデルも含み、シンプルな月額プランとログ非保存が特徴です。</p>
+          <a class="fave-link" href="https://infermatic.ai/" target="_blank" rel="noreferrer">infermatic.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="router" style="--fave-accent:#9bd4ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">OPR</span>
+            <span class="tool-cat">ルーター</span>
+          </div>
+          <h3>OpenRouter</h3>
+          <p>多数のプロバイダーとモデルをひとつのAPIで扱えます。ルーティング、フォールバック、自前キーの利用まで任せられる定番の分岐点です。</p>
+          <a class="fave-link" href="https://openrouter.ai/" target="_blank" rel="noreferrer">openrouter.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="inference" style="--fave-accent:#f6c453">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">NAN</span>
+            <span class="tool-cat">推論</span>
+          </div>
+          <h3>NanoGPT</h3>
+          <p>幅広いモデルを従量課金で使えるサービス。画像・動画モデルも同じ残高で扱え、サブスクリプションは不要です。</p>
+          <a class="fave-link" href="https://nano-gpt.com/" target="_blank" rel="noreferrer">nano-gpt.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="proxy" style="--fave-accent:#3ecf7a">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">DEC</span>
+            <span class="tool-cat">プロキシ</span>
+          </div>
+          <h3>Decodo</h3>
+          <p>レジデンシャル、データセンター、モバイルのプロキシとスクレイピングAPI。旧Smartproxyで、管理画面が見やすくカバレッジも広いです。</p>
+          <a class="fave-link" href="https://decodo.com/" target="_blank" rel="noreferrer">decodo.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="proxy" style="--fave-accent:#3ecf7a">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">BRD</span>
+            <span class="tool-cat">プロキシ</span>
+          </div>
+          <h3>Bright Data</h3>
+          <p>大規模なプロキシとスクレイピングのプラットフォーム。コンプライアンスを重視し、カバレッジと安定性が最優先の場面向けです。</p>
+          <a class="fave-link" href="https://brightdata.com/" target="_blank" rel="noreferrer">brightdata.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="proxy" style="--fave-accent:#3ecf7a">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">IPR</span>
+            <span class="tool-cat">プロキシ</span>
+          </div>
+          <h3>IPRoyal</h3>
+          <p>レジデンシャル、ISP、データセンターのプロキシを従量課金で。月額契約なしで始めやすい料金体系です。</p>
+          <a class="fave-link" href="https://iproyal.com/" target="_blank" rel="noreferrer">iproyal.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="proxy" style="--fave-accent:#3ecf7a">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PRC</span>
+            <span class="tool-cat">プロキシ</span>
+          </div>
+          <h3>Proxy-Cheap</h3>
+          <p>低価格のレジデンシャル、ISP、データセンター代理。小規模な収集や地域別の確認に使いやすい選択肢です。</p>
+          <a class="fave-link" href="https://proxy-cheap.com/" target="_blank" rel="noreferrer">proxy-cheap.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="open" style="--fave-accent:#e8483c">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ABL</span>
+            <span class="tool-cat">無検閲</span>
+          </div>
+          <h3>Abliteration.ai</h3>
+          <p>脱拒否モデルを扱うOpenAI / Anthropic互換API。セキュリティ研究など、拒否反応が障壁になる作業向けです。</p>
+          <a class="fave-link" href="https://abliteration.ai/" target="_blank" rel="noreferrer">abliteration.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="router" style="--fave-accent:#9bd4ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ORC</span>
+            <span class="tool-cat">ルーター</span>
+          </div>
+          <h3>OrcaRouter</h3>
+          <p>200以上のモデルへ適応的にルーティングするAIゲートウェイ。マークアップなし、呼び出しごとにプライベート推論を提供します。</p>
+          <a class="fave-link" href="https://orcarouter.ai/" target="_blank" rel="noreferrer">orcarouter.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="open" style="--fave-accent:#e8483c">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ARL</span>
+            <span class="tool-cat">無検閲</span>
+          </div>
+          <h3>Arli AI</h3>
+          <p>無制限プランがある、制限なしのLLM・画像生成推論。ロールプレイや創作、実験向けです。</p>
+          <a class="fave-link" href="https://arliai.com/" target="_blank" rel="noreferrer">arliai.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="private" style="--fave-accent:#b7a6ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">RED</span>
+            <span class="tool-cat">プライベート</span>
+          </div>
+          <h3>RedPill</h3>
+          <p>TEEで検証されたGPUから提供される、検証可能なプライベート推論。応答ごとに署名付きレシートが付きます。</p>
+          <a class="fave-link" href="https://redpill.ai/" target="_blank" rel="noreferrer">redpill.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="private" style="--fave-accent:#b7a6ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PHA</span>
+            <span class="tool-cat">プライベート</span>
+          </div>
+          <h3>Phala</h3>
+          <p>GPU TEEを使った機密クラウド計算。推論前にエンクレーブを検証できるため、自前のハードウェアなしで信頼を確認できます。</p>
+          <a class="fave-link" href="https://phala.com/" target="_blank" rel="noreferrer">phala.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="private" style="--fave-accent:#b7a6ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">NEA</span>
+            <span class="tool-cat">プライベート</span>
+          </div>
+          <h3>NEAR AI Cloud</h3>
+          <p>TEE対応の推論を備えたプライバシー重視のAIクラウド。自前のGPUを運用せずに機密モデルを動かせます。</p>
+          <a class="fave-link" href="https://near.ai/" target="_blank" rel="noreferrer">near.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="open" style="--fave-accent:#e8483c">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">OPN</span>
+            <span class="tool-cat">無検閲</span>
+          </div>
+          <h3>OpenUncensored</h3>
+          <p>脱拒否・無検閲モデルをひとつのOpenAI互換APIで。拒否の傾向と速度でルーティングします。</p>
+          <a class="fave-link" href="https://openuncensored.com/" target="_blank" rel="noreferrer">openuncensored.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="open" style="--fave-accent:#e8483c">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">UNS</span>
+            <span class="tool-cat">無検閲</span>
+          </div>
+          <h3>Unrestrictable</h3>
+          <p>無検閲モデルをブラウザとAPIの両方から。無料で試せて、多数のモデルをひとつのキーで扱えます。</p>
+          <a class="fave-link" href="https://unrestrictable.ai/" target="_blank" rel="noreferrer">unrestrictable.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="inference" style="--fave-accent:#f6c453">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">DII</span>
+            <span class="tool-cat">推論</span>
+          </div>
+          <h3>DeepInfra</h3>
+          <p>オープンモデル向けの低コスト・高スループット推論。トークン単位の分かりやすい料金とOpenAI互換エンドポイント。</p>
+          <a class="fave-link" href="https://deepinfra.com/" target="_blank" rel="noreferrer">deepinfra.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="inference" style="--fave-accent:#f6c453">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">NOV</span>
+            <span class="tool-cat">推論</span>
+          </div>
+          <h3>Novita AI</h3>
+          <p>GPUクラウドとモデルAPIを一体で提供。サーバーレス推論と専用GPUの両方が必要なときに便利です。</p>
+          <a class="fave-link" href="https://novita.ai/" target="_blank" rel="noreferrer">novita.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="inference" style="--fave-accent:#f6c453">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">NEB</span>
+            <span class="tool-cat">推論</span>
+          </div>
+          <h3>Nebius</h3>
+          <p>GPUクラスタと推論スタジオを備えたAIクラウド。学習、微調整、大規模配信の土台になります。</p>
+          <a class="fave-link" href="https://nebius.com/" target="_blank" rel="noreferrer">nebius.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="nsfw" style="--fave-accent:#ff8fb1">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">CHU</span>
+            <span class="tool-cat">NSFW</span>
+          </div>
+          <h3>Chub AI</h3>
+          <p>無検閲のロールプレイ向けに、キャラクターカードや設定資料、チャットを提供。</p>
+          <a class="fave-link" href="https://chub.ai/" target="_blank" rel="noreferrer">chub.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="nsfw" style="--fave-accent:#ff8fb1">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">JNT</span>
+            <span class="tool-cat">NSFW</span>
+          </div>
+          <h3>Janitor AI</h3>
+          <p>コミュニティ製ボットが大量にあり、NSFWフィルターはかなり緩め。</p>
+          <a class="fave-link" href="https://janitorai.com/" target="_blank" rel="noreferrer">janitorai.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="nsfw" style="--fave-accent:#ff8fb1">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SPI</span>
+            <span class="tool-cat">NSFW</span>
+          </div>
+          <h3>SpicyChat</h3>
+          <p>ペルソナと長期記憶を備えた高速なNSFWキャラチャット。</p>
+          <a class="fave-link" href="https://spicychat.ai/" target="_blank" rel="noreferrer">spicychat.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="nsfw" style="--fave-accent:#ff8fb1">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">CAN</span>
+            <span class="tool-cat">NSFW</span>
+          </div>
+          <h3>Candy AI</h3>
+          <p>画像・音声・動画も使えるAIコンパニオンチャット。</p>
+          <a class="fave-link" href="https://candy.ai/" target="_blank" rel="noreferrer">candy.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="nsfw" style="--fave-accent:#ff8fb1">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">DRM</span>
+            <span class="tool-cat">NSFW</span>
+          </div>
+          <h3>DreamGF</h3>
+          <p>AI彼女を作ってチャットしたり、写真を生成したりできる。</p>
+          <a class="fave-link" href="https://dreamgf.ai/" target="_blank" rel="noreferrer">dreamgf.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="nsfw" style="--fave-accent:#ff8fb1">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">MUA</span>
+            <span class="tool-cat">NSFW</span>
+          </div>
+          <h3>Muah AI</h3>
+          <p>音声と写真生成付きの無検閲コンパニオンチャット。</p>
+          <a class="fave-link" href="https://muah.ai/" target="_blank" rel="noreferrer">muah.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="nsfw" style="--fave-accent:#ff8fb1">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">CRU</span>
+            <span class="tool-cat">NSFW</span>
+          </div>
+          <h3>Crushon AI</h3>
+          <p>カスタムボットと記憶機能を備えたNSFWキャラチャット。</p>
+          <a class="fave-link" href="https://crushon.ai/" target="_blank" rel="noreferrer">crushon.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="nsfw" style="--fave-accent:#ff8fb1">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">YOD</span>
+            <span class="tool-cat">NSFW</span>
+          </div>
+          <h3>Yodayo</h3>
+          <p>コンテンツ制限が少ないアニメ調アートとキャラチャット。</p>
+          <a class="fave-link" href="https://yodayo.com/" target="_blank" rel="noreferrer">yodayo.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="nsfw" style="--fave-accent:#ff8fb1">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">OUR</span>
+            <span class="tool-cat">NSFW</span>
+          </div>
+          <h3>OurDream</h3>
+          <p>チャットと画像ツールを備えたNSFWロールプレイプラットフォーム。</p>
+          <a class="fave-link" href="https://ourdream.ai/" target="_blank" rel="noreferrer">ourdream.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="nsfw" style="--fave-accent:#ff8fb1">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">NOM</span>
+            <span class="tool-cat">NSFW</span>
+          </div>
+          <h3>Nomi AI</h3>
+          <p>記憶力が高く、グループ会話もできるコンパニオンチャット。</p>
+          <a class="fave-link" href="https://nomi.ai/" target="_blank" rel="noreferrer">nomi.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="nsfw" style="--fave-accent:#ff8fb1">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">KIN</span>
+            <span class="tool-cat">NSFW</span>
+          </div>
+          <h3>Kindroid</h3>
+          <p>音声・自撮り・長期記憶を備えたカスタムコンパニオン。</p>
+          <a class="fave-link" href="https://kindroid.ai/" target="_blank" rel="noreferrer">kindroid.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="nsfw" style="--fave-accent:#ff8fb1">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">JUI</span>
+            <span class="tool-cat">NSFW</span>
+          </div>
+          <h3>JuicyChat</h3>
+          <p>ボット数が多いNSFWロールプレイチャット。</p>
+          <a class="fave-link" href="https://juicychat.ai/" target="_blank" rel="noreferrer">juicychat.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="nsfw" style="--fave-accent:#ff8fb1">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">NEC</span>
+            <span class="tool-cat">NSFW</span>
+          </div>
+          <h3>Nectar AI</h3>
+          <p>画像と動画も生成できる彼女系チャット。</p>
+          <a class="fave-link" href="https://nectar.ai/" target="_blank" rel="noreferrer">nectar.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="nsfw" style="--fave-accent:#ff8fb1">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">LIN</span>
+            <span class="tool-cat">NSFW</span>
+          </div>
+          <h3>Linky AI</h3>
+          <p>画像生成付きのキャラチャットとロールプレイ。</p>
+          <a class="fave-link" href="https://linky.ai/" target="_blank" rel="noreferrer">linky.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="nsfw" style="--fave-accent:#ff8fb1">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">BOT</span>
+            <span class="tool-cat">NSFW</span>
+          </div>
+          <h3>Botify AI</h3>
+          <p>ユーザー製キャラと話せる。NSFWボットもあり。</p>
+          <a class="fave-link" href="https://botify.ai/" target="_blank" rel="noreferrer">botify.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="nsfw" style="--fave-accent:#ff8fb1">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">TAL</span>
+            <span class="tool-cat">NSFW</span>
+          </div>
+          <h3>Talkie</h3>
+          <p>音声とストーリーを備えたモバイル向けAIキャラ。</p>
+          <a class="fave-link" href="https://talkie-ai.com/" target="_blank" rel="noreferrer">talkie-ai.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="nsfw" style="--fave-accent:#ff8fb1">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">CHA</span>
+            <span class="tool-cat">NSFW</span>
+          </div>
+          <h3>Chai</h3>
+          <p>フィルターが緩めの人気キャラチャットアプリ。</p>
+          <a class="fave-link" href="https://chai-ai.com/" target="_blank" rel="noreferrer">chai-ai.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="nsfw" style="--fave-accent:#ff8fb1">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">JOY</span>
+            <span class="tool-cat">NSFW</span>
+          </div>
+          <h3>JoyLand</h3>
+          <p>アニメ調キャラのNSFWコンパニオンチャット。</p>
+          <a class="fave-link" href="https://joyland.ai/" target="_blank" rel="noreferrer">joyland.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="open" style="--fave-accent:#e8483c">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">VEN</span>
+            <span class="tool-cat">無検閲</span>
+          </div>
+          <h3>Venice AI</h3>
+          <p>サーバー側に履歴を残さない、プライベートで無検閲のチャットと画像生成。</p>
+          <a class="fave-link" href="https://venice.ai/" target="_blank" rel="noreferrer">venice.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="open" style="--fave-accent:#e8483c">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">MAN</span>
+            <span class="tool-cat">無検閲</span>
+          </div>
+          <h3>Mancer</h3>
+          <p>コミュニティ製ファインチューンを含む、オープン・無検閲モデルの安価なAPI。</p>
+          <a class="fave-link" href="https://mancer.tech/" target="_blank" rel="noreferrer">mancer.tech <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="open" style="--fave-accent:#e8483c">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">HOR</span>
+            <span class="tool-cat">無検閲</span>
+          </div>
+          <h3>AI Horde</h3>
+          <p>有志のGPUを束ねたクラウドソース推論。無料だが待ち時間あり。</p>
+          <a class="fave-link" href="https://aihorde.net/" target="_blank" rel="noreferrer">aihorde.net <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="open" style="--fave-accent:#e8483c">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">KOB</span>
+            <span class="tool-cat">無検閲</span>
+          </div>
+          <h3>KoboldAI</h3>
+          <p>制限の少ないモデル向けの、ローカル／ホスト型ストーリー生成。</p>
+          <a class="fave-link" href="https://koboldai.net/" target="_blank" rel="noreferrer">koboldai.net <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="open" style="--fave-accent:#e8483c">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">CHT</span>
+            <span class="tool-cat">無検閲</span>
+          </div>
+          <h3>Chutes</h3>
+          <p>オープンモデルを低価格で使える分散型サーバーレス推論。</p>
+          <a class="fave-link" href="https://chutes.ai/" target="_blank" rel="noreferrer">chutes.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="open" style="--fave-accent:#e8483c">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ZUK</span>
+            <span class="tool-cat">無検閲</span>
+          </div>
+          <h3>Zukijourney</h3>
+          <p>モデル数が多いコミュニティAPI。無料枠あり。</p>
+          <a class="fave-link" href="https://zukijourney.com/" target="_blank" rel="noreferrer">zukijourney.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="open" style="--fave-accent:#e8483c">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">DRU</span>
+            <span class="tool-cat">無検閲</span>
+          </div>
+          <h3>TheDrummer</h3>
+          <p>無検閲のロールプレイ系ファインチューンをHugging Faceで公開。</p>
+          <a class="fave-link" href="https://huggingface.co/TheDrummer" target="_blank" rel="noreferrer">huggingface.co <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="open" style="--fave-accent:#e8483c">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">COG</span>
+            <span class="tool-cat">無検閲</span>
+          </div>
+          <h3>Cognitive Computations</h3>
+          <p>Dolphinなど、abliteration済みファインチューンの本家。</p>
+          <a class="fave-link" href="https://huggingface.co/cognitivecomputations" target="_blank" rel="noreferrer">huggingface.co <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="open" style="--fave-accent:#e8483c">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">OOB</span>
+            <span class="tool-cat">無検閲</span>
+          </div>
+          <h3>Oobabooga</h3>
+          <p>無検閲モデルを動かすための定番ローカルWeb UI。</p>
+          <a class="fave-link" href="https://github.com/oobabooga/text-generation-webui" target="_blank" rel="noreferrer">github.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="open" style="--fave-accent:#e8483c">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SIL</span>
+            <span class="tool-cat">無検閲</span>
+          </div>
+          <h3>SillyTavern</h3>
+          <p>ローカル／API接続のロールプレイ向け高機能フロントエンド。</p>
+          <a class="fave-link" href="https://sillytavern.app/" target="_blank" rel="noreferrer">sillytavern.app <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="open" style="--fave-accent:#e8483c">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">OWU</span>
+            <span class="tool-cat">無検閲</span>
+          </div>
+          <h3>Open WebUI</h3>
+          <p>Ollamaや互換API向けのセルフホスト型ChatGPT風UI。</p>
+          <a class="fave-link" href="https://openwebui.com/" target="_blank" rel="noreferrer">openwebui.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="open" style="--fave-accent:#e8483c">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">LIB</span>
+            <span class="tool-cat">無検閲</span>
+          </div>
+          <h3>LibreChat</h3>
+          <p>多数のプロバイダとローカルモデルに対応するオープンソースチャットUI。</p>
+          <a class="fave-link" href="https://librechat.ai/" target="_blank" rel="noreferrer">librechat.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="open" style="--fave-accent:#e8483c">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">JAN</span>
+            <span class="tool-cat">無検閲</span>
+          </div>
+          <h3>Jan</h3>
+          <p>オープンモデルを手元で動かすオフライン用デスクトップチャット。</p>
+          <a class="fave-link" href="https://jan.ai/" target="_blank" rel="noreferrer">jan.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="open" style="--fave-accent:#e8483c">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">OLL</span>
+            <span class="tool-cat">無検閲</span>
+          </div>
+          <h3>Ollama</h3>
+          <p>コマンド一発でローカルモデルを動かせる、オフライン化の最短ルート。</p>
+          <a class="fave-link" href="https://ollama.com/" target="_blank" rel="noreferrer">ollama.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="proxy" style="--fave-accent:#3ecf7a">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">OXY</span>
+            <span class="tool-cat">プロキシ</span>
+          </div>
+          <h3>Oxylabs</h3>
+          <p>企業向けのレジデンシャル・ISP・データセンター代理とスクレイピングAPI。</p>
+          <a class="fave-link" href="https://oxylabs.io/" target="_blank" rel="noreferrer">oxylabs.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="proxy" style="--fave-accent:#3ecf7a">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SOA</span>
+            <span class="tool-cat">プロキシ</span>
+          </div>
+          <h3>SOAX</h3>
+          <p>細かい地域指定ができるレジデンシャル・モバイル・ISPプロキシ。</p>
+          <a class="fave-link" href="https://soax.com/" target="_blank" rel="noreferrer">soax.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="proxy" style="--fave-accent:#3ecf7a">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">GEO</span>
+            <span class="tool-cat">プロキシ</span>
+          </div>
+          <h3>Geonode</h3>
+          <p>柔軟なローテーションが売りの卸売プロキシとスクレイピングAPI。</p>
+          <a class="fave-link" href="https://geonode.com/" target="_blank" rel="noreferrer">geonode.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="proxy" style="--fave-accent:#3ecf7a">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">RAY</span>
+            <span class="tool-cat">プロキシ</span>
+          </div>
+          <h3>Rayobyte</h3>
+          <p>スクレイピング向けのデータセンター・ISP・レジデンシャルプロキシ。</p>
+          <a class="fave-link" href="https://rayobyte.com/" target="_blank" rel="noreferrer">rayobyte.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="proxy" style="--fave-accent:#3ecf7a">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PSC</span>
+            <span class="tool-cat">プロキシ</span>
+          </div>
+          <h3>ProxyScrape</h3>
+          <p>短時間の作業向けの低価格プロキシプールと無料リスト。</p>
+          <a class="fave-link" href="https://proxyscrape.com/" target="_blank" rel="noreferrer">proxyscrape.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="proxy" style="--fave-accent:#3ecf7a">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PEM</span>
+            <span class="tool-cat">プロキシ</span>
+          </div>
+          <h3>ProxyEmpire</h3>
+          <p>スティッキーセッション付きのレジデンシャル・モバイルプロキシ。</p>
+          <a class="fave-link" href="https://proxyempire.io/" target="_blank" rel="noreferrer">proxyempire.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="proxy" style="--fave-accent:#3ecf7a">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">LIM</span>
+            <span class="tool-cat">プロキシ</span>
+          </div>
+          <h3>LimeProxies</h3>
+          <p>スクレイピングやSEO向けのレジデンシャル・DC・モバイルプロキシ。</p>
+          <a class="fave-link" href="https://limeproxies.com/" target="_blank" rel="noreferrer">limeproxies.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="proxy" style="--fave-accent:#3ecf7a">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">STO</span>
+            <span class="tool-cat">プロキシ</span>
+          </div>
+          <h3>Storm Proxies</h3>
+          <p>ローテーションと専用IPのシンプルなプロキシプラン。</p>
+          <a class="fave-link" href="https://stormproxies.com/" target="_blank" rel="noreferrer">stormproxies.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="proxy" style="--fave-accent:#3ecf7a">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SCA</span>
+            <span class="tool-cat">プロキシ</span>
+          </div>
+          <h3>ScraperAPI</h3>
+          <p>プロキシ、リトライ、CAPTCHA処理をまとめてくれるスクレイピングAPI。</p>
+          <a class="fave-link" href="https://www.scraperapi.com/" target="_blank" rel="noreferrer">scraperapi.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="proxy" style="--fave-accent:#3ecf7a">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SBE</span>
+            <span class="tool-cat">プロキシ</span>
+          </div>
+          <h3>ScrapingBee</h3>
+          <p>ヘッドレスブラウザと回転プロキシ付きのスクレイピングAPI。</p>
+          <a class="fave-link" href="https://www.scrapingbee.com/" target="_blank" rel="noreferrer">scrapingbee.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="proxy" style="--fave-accent:#3ecf7a">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ZYT</span>
+            <span class="tool-cat">プロキシ</span>
+          </div>
+          <h3>Zyte</h3>
+          <p>Scrapyチームによるスクレイピング基盤とAPI。</p>
+          <a class="fave-link" href="https://www.zyte.com/" target="_blank" rel="noreferrer">zyte.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="proxy" style="--fave-accent:#3ecf7a">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">API</span>
+            <span class="tool-cat">プロキシ</span>
+          </div>
+          <h3>Apify</h3>
+          <p>プロキシも使えるスクレイパー／Actorのマーケットプレイス。</p>
+          <a class="fave-link" href="https://apify.com/" target="_blank" rel="noreferrer">apify.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="proxy" style="--fave-accent:#3ecf7a">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">CRA</span>
+            <span class="tool-cat">プロキシ</span>
+          </div>
+          <h3>Crawlbase</h3>
+          <p>回転プロキシとJSレンダリングに対応したクロールAPI。</p>
+          <a class="fave-link" href="https://crawlbase.com/" target="_blank" rel="noreferrer">crawlbase.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="proxy" style="--fave-accent:#3ecf7a">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">IPF</span>
+            <span class="tool-cat">プロキシ</span>
+          </div>
+          <h3>IPFoxy</h3>
+          <p>低価格なレジデンシャル・静的ISP・データセンタープロキシ。</p>
+          <a class="fave-link" href="https://www.ipfoxy.com/" target="_blank" rel="noreferrer">ipfoxy.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="private" style="--fave-accent:#b7a6ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">MUL</span>
+            <span class="tool-cat">プライベート</span>
+          </div>
+          <h3>Mullvad</h3>
+          <p>現金や暗号通貨で払えるアカウント不要VPN。監査済みのノーログ方針。</p>
+          <a class="fave-link" href="https://mullvad.net/" target="_blank" rel="noreferrer">mullvad.net <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="private" style="--fave-accent:#b7a6ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">IVP</span>
+            <span class="tool-cat">プライベート</span>
+          </div>
+          <h3>IVPN</h3>
+          <p>匿名アカウントIDと定期監査を備えたプライバシー重視VPN。</p>
+          <a class="fave-link" href="https://www.ivpn.net/" target="_blank" rel="noreferrer">ivpn.net <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="private" style="--fave-accent:#b7a6ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PRO</span>
+            <span class="tool-cat">プライベート</span>
+          </div>
+          <h3>Proton VPN</h3>
+          <p>無料枠があり、プライバシー実績も堅いスイス製VPN。</p>
+          <a class="fave-link" href="https://protonvpn.com/" target="_blank" rel="noreferrer">protonvpn.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="private" style="--fave-accent:#b7a6ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">WIN</span>
+            <span class="tool-cat">プライベート</span>
+          </div>
+          <h3>Windscribe</h3>
+          <p>無料枠が太く、自分好みに組み立てられるVPN。</p>
+          <a class="fave-link" href="https://windscribe.com/" target="_blank" rel="noreferrer">windscribe.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="private" style="--fave-accent:#b7a6ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">AZI</span>
+            <span class="tool-cat">プライベート</span>
+          </div>
+          <h3>AzireVPN</h3>
+          <p>スウェーデン運営のノーログVPN。WireGuardとTorに対応。</p>
+          <a class="fave-link" href="https://www.azirevpn.com/" target="_blank" rel="noreferrer">azirevpn.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="private" style="--fave-accent:#b7a6ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">AIR</span>
+            <span class="tool-cat">プライベート</span>
+          </div>
+          <h3>AirVPN</h3>
+          <p>ポートフォワーディングと公開設定を備えた、活動家運営のVPN。</p>
+          <a class="fave-link" href="https://airvpn.org/" target="_blank" rel="noreferrer">airvpn.org <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="private" style="--fave-accent:#b7a6ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">NJA</span>
+            <span class="tool-cat">プライベート</span>
+          </div>
+          <h3>Njalla</h3>
+          <p>ドメインを代わりに保有してくれるプライバシー重視のレジストラ／VPS。</p>
+          <a class="fave-link" href="https://njalla.com/" target="_blank" rel="noreferrer">njalla.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="private" style="--fave-accent:#b7a6ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">198</span>
+            <span class="tool-cat">プライベート</span>
+          </div>
+          <h3>1984 Hosting</h3>
+          <p>言論の自由を掲げるアイスランドのホスティングとVPN。</p>
+          <a class="fave-link" href="https://1984.is/" target="_blank" rel="noreferrer">1984.is <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="private" style="--fave-accent:#b7a6ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">FLO</span>
+            <span class="tool-cat">プライベート</span>
+          </div>
+          <h3>FlokiNET</h3>
+          <p>アイスランド・ルーマニア・フィンランドのオフショアホスティング。</p>
+          <a class="fave-link" href="https://flokinet.is/" target="_blank" rel="noreferrer">flokinet.is <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="private" style="--fave-accent:#b7a6ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ORA</span>
+            <span class="tool-cat">プライベート</span>
+          </div>
+          <h3>OrangeWebsite</h3>
+          <p>アイスランドの匿名ホスティングとドメインサービス。</p>
+          <a class="fave-link" href="https://www.orangewebsite.com/" target="_blank" rel="noreferrer">orangewebsite.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="private" style="--fave-accent:#b7a6ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">BUY</span>
+            <span class="tool-cat">プライベート</span>
+          </div>
+          <h3>BuyVM</h3>
+          <p>暗号通貨決済に対応した安価なKVM VPS。プライバシー評判も良好。</p>
+          <a class="fave-link" href="https://buyvm.net/" target="_blank" rel="noreferrer">buyvm.net <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="private" style="--fave-accent:#b7a6ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SHI</span>
+            <span class="tool-cat">プライベート</span>
+          </div>
+          <h3>Shinjiru</h3>
+          <p>ビットコイン決済OKのマレーシア系オフショアホスティング。</p>
+          <a class="fave-link" href="https://www.shinjiru.com/" target="_blank" rel="noreferrer">shinjiru.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="private" style="--fave-accent:#b7a6ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PQH</span>
+            <span class="tool-cat">プライベート</span>
+          </div>
+          <h3>PQ Hosting</h3>
+          <p>暗号通貨決済が使える多国籍VPS。グレー寄りの案件にも寛容。</p>
+          <a class="fave-link" href="https://pq.hosting/" target="_blank" rel="noreferrer">pq.hosting <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="private" style="--fave-accent:#b7a6ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SLK</span>
+            <span class="tool-cat">プライベート</span>
+          </div>
+          <h3>Silent Link</h3>
+          <p>ビットコインやMoneroで買える匿名eSIMデータプラン。</p>
+          <a class="fave-link" href="https://silent.link/" target="_blank" rel="noreferrer">silent.link <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="private" style="--fave-accent:#b7a6ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">NXD</span>
+            <span class="tool-cat">プライベート</span>
+          </div>
+          <h3>NextDNS</h3>
+          <p>フィルタとログを自分で管理できる暗号化DNS。</p>
+          <a class="fave-link" href="https://nextdns.io/" target="_blank" rel="noreferrer">nextdns.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="private" style="--fave-accent:#b7a6ff">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">COC</span>
+            <span class="tool-cat">プライベート</span>
+          </div>
+          <h3>Cockbox</h3>
+          <p>KYCなしで知られるVPS。合法な範囲ならほぼ何でも許容。</p>
+          <a class="fave-link" href="https://cockbox.org/" target="_blank" rel="noreferrer">cockbox.org <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SMS</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>SMS-Activate</h3>
+          <p>数十カ国のアカウント認証に使える仮想番号。</p>
+          <a class="fave-link" href="https://sms-activate.org/" target="_blank" rel="noreferrer">sms-activate.org <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">5SI</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>5SIM</h3>
+          <p>APIが簡単な、SMS従量課金の仮想番号サービス。</p>
+          <a class="fave-link" href="https://5sim.net/" target="_blank" rel="noreferrer">5sim.net <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SMP</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>SMSPool</h3>
+          <p>レンタルとAPIに対応した安価な認証番号。</p>
+          <a class="fave-link" href="https://www.smspool.net/" target="_blank" rel="noreferrer">smspool.net <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SMM</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>SMS-man</h3>
+          <p>単発の登録やアプリテスト向け仮想番号。</p>
+          <a class="fave-link" href="https://sms-man.com/" target="_blank" rel="noreferrer">sms-man.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ONS</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>OnlineSIM</h3>
+          <p>メッセンジャーやSNSアカウント用の一時番号。</p>
+          <a class="fave-link" href="https://onlinesim.io/" target="_blank" rel="noreferrer">onlinesim.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">GRI</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Grizzly SMS</h3>
+          <p>対応国が多いSMS認証サービス。</p>
+          <a class="fave-link" href="https://grizzlysms.com/" target="_blank" rel="noreferrer">grizzlysms.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">2CA</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>2Captcha</h3>
+          <p>人力でCAPTCHAを解くAPI。</p>
+          <a class="fave-link" href="https://2captcha.com/" target="_blank" rel="noreferrer">2captcha.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ATC</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Anti-Captcha</h3>
+          <p>ブラウザ自動化にも対応したCAPTCHA解決サービス。</p>
+          <a class="fave-link" href="https://anti-captcha.com/" target="_blank" rel="noreferrer">anti-captcha.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">CMC</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>CapMonster Cloud</h3>
+          <p>高速で安いCAPTCHA認識API。</p>
+          <a class="fave-link" href="https://capmonster.cloud/" target="_blank" rel="noreferrer">capmonster.cloud <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">CAP</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Capsolver</h3>
+          <p>幅広いチャレンジに対応するAI CAPTCHAソルバー。</p>
+          <a class="fave-link" href="https://capsolver.com/" target="_blank" rel="noreferrer">capsolver.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">YES</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>YesCaptcha</h3>
+          <p>自動化やスクレイピング向けのCAPTCHA解決API。</p>
+          <a class="fave-link" href="https://yescaptcha.com/" target="_blank" rel="noreferrer">yescaptcha.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SHO</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Shodan</h3>
+          <p>インターネットに露出した機器やサービスを探せる検索エンジン。</p>
+          <a class="fave-link" href="https://www.shodan.io/" target="_blank" rel="noreferrer">shodan.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">CEN</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Censys</h3>
+          <p>インターネット全体の資産と証明書をスキャンしたデータ。</p>
+          <a class="fave-link" href="https://censys.com/" target="_blank" rel="noreferrer">censys.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">INX</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Intelligence X</h3>
+          <p>リーク資料や文書、ダークウェブのアーカイブを横断検索。</p>
+          <a class="fave-link" href="https://intelx.io/" target="_blank" rel="noreferrer">intelx.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">DEH</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>DeHashed</h3>
+          <p>メール、ユーザー名、ドメインから漏洩情報を検索。</p>
+          <a class="fave-link" href="https://dehashed.com/" target="_blank" rel="noreferrer">dehashed.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SLG</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>SimpleLogin</h3>
+          <p>本当の受信箱を守るメールエイリアス。</p>
+          <a class="fave-link" href="https://simplelogin.io/" target="_blank" rel="noreferrer">simplelogin.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">TEM</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Temp Mail</h3>
+          <p>登録不要で使える、一定時間で消える使い捨て受信箱。</p>
+          <a class="fave-link" href="https://temp-mail.org/" target="_blank" rel="noreferrer">temp-mail.org <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">10M</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>10 Minute Mail</h3>
+          <p>10分だけ使える受信箱。一度きりの登録や認証に向く。</p>
+          <a class="fave-link" href="https://10minutemail.com/" target="_blank" rel="noreferrer">10minutemail.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">GUE</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Guerrilla Mail</h3>
+          <p>無料の使い捨てアドレス。Web受信箱とAPIを提供。</p>
+          <a class="fave-link" href="https://www.guerrillamail.com/" target="_blank" rel="noreferrer">guerrillamail.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">MAI</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Mailinator</h3>
+          <p>アカウント不要で使える、テスト向けの公開受信箱。</p>
+          <a class="fave-link" href="https://www.mailinator.com/" target="_blank" rel="noreferrer">mailinator.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">YOP</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>YOPmail</h3>
+          <p>パスワード不要で確認できる、名前付きの使い捨て受信箱。</p>
+          <a class="fave-link" href="https://yopmail.com/" target="_blank" rel="noreferrer">yopmail.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">MAI</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Maildrop</h3>
+          <p>覚えやすいドメインの、最小限の共有受信箱。</p>
+          <a class="fave-link" href="https://maildrop.cc/" target="_blank" rel="noreferrer">maildrop.cc <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">MOH</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Mohmal</h3>
+          <p>短命アドレスを発行する、UIの簡潔な一時メール。</p>
+          <a class="fave-link" href="https://www.mohmal.com/en" target="_blank" rel="noreferrer">mohmal.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">EMA</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>EmailOnDeck</h3>
+          <p>フォームやトライアル向けの、手早く作れる捨てアドレス。</p>
+          <a class="fave-link" href="https://www.emailondeck.com/" target="_blank" rel="noreferrer">emailondeck.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">MAI</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Mail.tm</h3>
+          <p>自動化向けREST API付きの無料一時メール。</p>
+          <a class="fave-link" href="https://mail.tm/en/" target="_blank" rel="noreferrer">mail.tm <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">DRO</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>DropMail</h3>
+          <p>複数ドメインとGraphQLアクセスを備えた使い捨て受信箱。</p>
+          <a class="fave-link" href="https://dropmail.me/en/" target="_blank" rel="noreferrer">dropmail.me <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">MOA</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Moakt</h3>
+          <p>アドレスを選べる一時メールサービス。</p>
+          <a class="fave-link" href="https://www.moakt.com/" target="_blank" rel="noreferrer">moakt.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">TEM</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>TempMailo</h3>
+          <p>ワンクリックで作られ、必要に応じて更新できる一時受信箱。</p>
+          <a class="fave-link" href="https://tempmailo.com/" target="_blank" rel="noreferrer">tempmailo.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">EMA</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>EmailFake</h3>
+          <p>偽アドレスを生成し、ブラウザで受信メールを確認。</p>
+          <a class="fave-link" href="https://emailfake.com/" target="_blank" rel="noreferrer">emailfake.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">GEN</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Generator.email</h3>
+          <p>ドメインを選んで即席の使い捨て受信箱を作成。</p>
+          <a class="fave-link" href="https://generator.email/" target="_blank" rel="noreferrer">generator.email <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">BUR</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Burner Mail</h3>
+          <p>実アドレスへ転送するエイリアスを発行。</p>
+          <a class="fave-link" href="https://burnermail.io/" target="_blank" rel="noreferrer">burnermail.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ADD</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Addy.io</h3>
+          <p>返信もできる、オープンソースのエイリアス転送。</p>
+          <a class="fave-link" href="https://addy.io/" target="_blank" rel="noreferrer">addy.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">FIR</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Firefox Relay</h3>
+          <p>Mozilla製のメールマスク。実受信箱へ転送。</p>
+          <a class="fave-link" href="https://relay.firefox.com/" target="_blank" rel="noreferrer">relay.firefox.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">MAI</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Mailgw</h3>
+          <p>無料アカウントで使える、スパム避けのエイリアス。</p>
+          <a class="fave-link" href="https://mailgw.com/" target="_blank" rel="noreferrer">mailgw.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">INB</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Inboxes</h3>
+          <p>複数ドメインから選べる使い捨て受信箱。</p>
+          <a class="fave-link" href="https://inboxes.com/" target="_blank" rel="noreferrer">inboxes.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SNA</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>SnapMail</h3>
+          <p>届いたメールを即表示するテスト用受信箱。</p>
+          <a class="fave-link" href="https://www.snapmail.cc/" target="_blank" rel="noreferrer">snapmail.cc <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">TEM</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>TempMail Plus</h3>
+          <p>APIとTelegramボットからも使える一時受信箱。</p>
+          <a class="fave-link" href="https://tempmail.plus/en/" target="_blank" rel="noreferrer">tempmail.plus <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">MAI</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Mailnesia</h3>
+          <p>登録不要の匿名受信箱リンクを発行。</p>
+          <a class="fave-link" href="https://mailnesia.com/" target="_blank" rel="noreferrer">mailnesia.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SPA</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Spamgourmet</h3>
+          <p>指定回数で自動失効するアドレスを発行。</p>
+          <a class="fave-link" href="https://www.spamgourmet.com/index.pl" target="_blank" rel="noreferrer">spamgourmet.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">FAK</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Fakemail</h3>
+          <p>即席の偽アドレスと閲覧可能な受信箱。</p>
+          <a class="fave-link" href="https://www.fakemail.net/" target="_blank" rel="noreferrer">fakemail.net <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">TEM</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Tempail</h3>
+          <p>QRでも扱いやすい、シンプルな一時メール。</p>
+          <a class="fave-link" href="https://tempail.com/" target="_blank" rel="noreferrer">tempail.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">EMA</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Emailnator</h3>
+          <p>Googleを使ったGmail風の一時アドレス。</p>
+          <a class="fave-link" href="https://www.emailnator.com/" target="_blank" rel="noreferrer">emailnator.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">MIN</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Minute Inbox</h3>
+          <p>再読み込みなしで使える10分メール。</p>
+          <a class="fave-link" href="https://www.minuteinbox.com/" target="_blank" rel="noreferrer">minuteinbox.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">INT</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Internxt Temp Mail</h3>
+          <p>Internxtが提供するプライバシー重視の一時メール。</p>
+          <a class="fave-link" href="https://internxt.com/temporary-email" target="_blank" rel="noreferrer">internxt.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PRO</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Proton Mail</h3>
+          <p>無料枠もある端末間暗号化メール。</p>
+          <a class="fave-link" href="https://proton.me/mail" target="_blank" rel="noreferrer">proton.me <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">TUT</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Tuta</h3>
+          <p>耐量子暗号をうたう暗号化メールとカレンダー。</p>
+          <a class="fave-link" href="https://tuta.com/" target="_blank" rel="noreferrer">tuta.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">POS</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Posteo</h3>
+          <p>ドイツで運営される、広告なしの有料メール。</p>
+          <a class="fave-link" href="https://posteo.de/en" target="_blank" rel="noreferrer">posteo.de <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">RIS</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Riseup</h3>
+          <p>招待コードが必要な、活動家運営のメール。</p>
+          <a class="fave-link" href="https://riseup.net/" target="_blank" rel="noreferrer">riseup.net <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">COC</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Cock.li</h3>
+          <p>ログを取らないとされる、寛容なメール事業者。</p>
+          <a class="fave-link" href="https://cock.li/" target="_blank" rel="noreferrer">cock.li <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ONI</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>OnionMail</h3>
+          <p>オニオン風の匿名層を経由するメール。</p>
+          <a class="fave-link" href="https://onionmail.org/" target="_blank" rel="noreferrer">onionmail.org <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SYS</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Systemli</h3>
+          <p>ドイツの技術集団が運営する安全志向メール。</p>
+          <a class="fave-link" href="https://www.systemli.org/" target="_blank" rel="noreferrer">systemli.org <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">STA</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>StartMail</h3>
+          <p>使い捨てエイリアス付きの有料プライベートメール。</p>
+          <a class="fave-link" href="https://www.startmail.com/" target="_blank" rel="noreferrer">startmail.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">RUN</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Runbox</h3>
+          <p>プライバシー重視のノルウェー製メール。</p>
+          <a class="fave-link" href="https://runbox.com/" target="_blank" rel="noreferrer">runbox.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">COU</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>CounterMail</h3>
+          <p>USBキー認証も選べる暗号化ウェブメール。</p>
+          <a class="fave-link" href="https://countermail.com/" target="_blank" rel="noreferrer">countermail.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">HUS</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Hushmail</h3>
+          <p>専門職向けの暗号化メール。</p>
+          <a class="fave-link" href="https://www.hushmail.com/" target="_blank" rel="noreferrer">hushmail.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">KOL</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Kolab Now</h3>
+          <p>スイス拠点のメールとグループウェア。</p>
+          <a class="fave-link" href="https://kolabnow.com/" target="_blank" rel="noreferrer">kolabnow.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">MIG</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Migadu</h3>
+          <p>メールボックス無制限のドメインメールホスティング。</p>
+          <a class="fave-link" href="https://www.migadu.com/" target="_blank" rel="noreferrer">migadu.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PUR</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Purelymail</h3>
+          <p>多数ドメインを安く運用できるメールホスティング。</p>
+          <a class="fave-link" href="https://purelymail.com/" target="_blank" rel="noreferrer">purelymail.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">MXR</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>MXroute</h3>
+          <p>自前ドメイン向けの、飾らないメールホスティング。</p>
+          <a class="fave-link" href="https://mxroute.com/" target="_blank" rel="noreferrer">mxroute.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">REC</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Receive-SMSS</h3>
+          <p>一度きりのSMS認証を受け取る公開番号。</p>
+          <a class="fave-link" href="https://receive-smss.com/" target="_blank" rel="noreferrer">receive-smss.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">QUA</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Quackr</h3>
+          <p>多数の国に対応する無料・有料の番号。</p>
+          <a class="fave-link" href="https://quackr.io/" target="_blank" rel="noreferrer">quackr.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SMS</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>SMS24</h3>
+          <p>誰でも閲覧できる共有番号。</p>
+          <a class="fave-link" href="https://sms24.me/en" target="_blank" rel="noreferrer">sms24.me <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">REC</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Receive-SMS-Online</h3>
+          <p>国別に整理された公開SMS受信箱。</p>
+          <a class="fave-link" href="https://receive-sms-online.info/" target="_blank" rel="noreferrer">receive-sms-online.info <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">TEM</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Temp Number</h3>
+          <p>認証コード用の一時電話番号。</p>
+          <a class="fave-link" href="https://temp-number.com/" target="_blank" rel="noreferrer">temp-number.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">FRE</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>FreeReceiveSMS</h3>
+          <p>主にテスト向けの無料公開番号。</p>
+          <a class="fave-link" href="https://freereceivesms.com/" target="_blank" rel="noreferrer">freereceivesms.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ANO</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>AnonymSMS</h3>
+          <p>asms.aiに移行した匿名SMS受信。</p>
+          <a class="fave-link" href="https://asms.ai/" target="_blank" rel="noreferrer">asms.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">TEX</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>TextNow</h3>
+          <p>Wi-Fi経由で通話とSMSができる無料の米国番号。</p>
+          <a class="fave-link" href="https://www.textnow.com/" target="_blank" rel="noreferrer">textnow.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">TEX</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>TextFree</h3>
+          <p>広告付きで使える、2番目の番号での無料SMS。</p>
+          <a class="fave-link" href="https://textfree.com/" target="_blank" rel="noreferrer">textfree.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">BUR</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Burner</h3>
+          <p>通話・SMS・登録用の有料使い捨て番号。</p>
+          <a class="fave-link" href="https://www.burnerapp.com/" target="_blank" rel="noreferrer">burnerapp.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">DIN</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Dingtone</h3>
+          <p>格安国際通話も使える2番号アプリ。</p>
+          <a class="fave-link" href="https://www.dingtone.me/" target="_blank" rel="noreferrer">dingtone.me <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">HUS</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Hushed</h3>
+          <p>短期・長期プランがある一時番号アプリ。</p>
+          <a class="fave-link" href="https://hushed.com/" target="_blank" rel="noreferrer">hushed.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">TEX</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>TextVerified</h3>
+          <p>SMSと音声認証に対応する米国番号レンタル。</p>
+          <a class="fave-link" href="https://www.textverified.com/" target="_blank" rel="noreferrer">textverified.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SPO</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>SpoofCard</h3>
+          <p>プライバシーや検証向けの発信者番号偽装。</p>
+          <a class="fave-link" href="https://www.spoofcard.com/" target="_blank" rel="noreferrer">spoofcard.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">REC</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>ReceiveSMS</h3>
+          <p>SMSS.net名義になった無料共有番号。</p>
+          <a class="fave-link" href="https://receivesms.cc/" target="_blank" rel="noreferrer">receivesms.cc <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">TEM</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Temp Number Org</h3>
+          <p>複数国の公開一時番号。</p>
+          <a class="fave-link" href="https://temp-number.org/" target="_blank" rel="noreferrer">temp-number.org <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SMS</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>SMS-Online</h3>
+          <p>認証SMSを受け取るWeb受信箱。</p>
+          <a class="fave-link" href="https://sms-online.co/" target="_blank" rel="noreferrer">sms-online.co <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">REC</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>ReceiveSMS.co</h3>
+          <p>SMS履歴も見られる無料番号。</p>
+          <a class="fave-link" href="https://receivesms.co/" target="_blank" rel="noreferrer">receivesms.co <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SMS</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>SMS-Receive</h3>
+          <p>国別に選べる、手早い認証向け番号。</p>
+          <a class="fave-link" href="https://sms-receive.net/" target="_blank" rel="noreferrer">sms-receive.net <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">TAL</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Talkatone</h3>
+          <p>米国番号で無料のSMSと通話。</p>
+          <a class="fave-link" href="https://www.talkatone.com/" target="_blank" rel="noreferrer">talkatone.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">TEX</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>TextPlus</h3>
+          <p>グループチャットもある無料番号アプリ。</p>
+          <a class="fave-link" href="https://textplus.com/" target="_blank" rel="noreferrer">textplus.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">NOC</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>NoCaptchaAI</h3>
+          <p>reCAPTCHAなどを解くAPI。</p>
+          <a class="fave-link" href="https://nocaptchaai.com/" target="_blank" rel="noreferrer">nocaptchaai.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">NOP</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>NopeCHA</h3>
+          <p>キャプチャ突破用の拡張機能とAPI。</p>
+          <a class="fave-link" href="https://nopecha.com/" target="_blank" rel="noreferrer">nopecha.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">DEA</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>DeathByCaptcha</h3>
+          <p>人とAIで大量のキャプチャを処理。</p>
+          <a class="fave-link" href="https://deathbycaptcha.com/" target="_blank" rel="noreferrer">deathbycaptcha.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SOL</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>SolveCaptcha</h3>
+          <p>1件課金のキャプチャ解決API。</p>
+          <a class="fave-link" href="https://solvecaptcha.com/" target="_blank" rel="noreferrer">solvecaptcha.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">AZC</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>AZcaptcha</h3>
+          <p>安価な自動キャプチャ解決API。</p>
+          <a class="fave-link" href="https://azcaptcha.com/" target="_blank" rel="noreferrer">azcaptcha.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">END</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>EndCaptcha</h3>
+          <p>スクレイピング向けキャプチャAPI。</p>
+          <a class="fave-link" href="https://endcaptcha.com/" target="_blank" rel="noreferrer">endcaptcha.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">IMA</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>ImageTyperz</h3>
+          <p>キャプチャと画像認識の処理サービス。</p>
+          <a class="fave-link" href="https://www.imagetyperz.com/" target="_blank" rel="noreferrer">imagetyperz.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">CAP</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>CaptchaAI</h3>
+          <p>reCAPTCHAやTurnstile対応のAIソルバー。</p>
+          <a class="fave-link" href="https://captchaai.com/" target="_blank" rel="noreferrer">captchaai.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SAK</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Sakura</h3>
+          <p>アニメ風キャラクターと話せるチャット。</p>
+          <a class="fave-link" href="https://www.sakura.fm/" target="_blank" rel="noreferrer">sakura.fm <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PEP</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Pephop</h3>
+          <p>音声もある無検閲のキャラロールプレイ。</p>
+          <a class="fave-link" href="https://www.pephop.ai/" target="_blank" rel="noreferrer">pephop.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">GPT</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>GPTGirlfriend</h3>
+          <p>生成画像付きのAI彼女チャット。</p>
+          <a class="fave-link" href="https://www.gptgirlfriend.online/" target="_blank" rel="noreferrer">gptgirlfriend.online <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">KUP</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Kupid</h3>
+          <p>ペルソナを調整できるコンパニオンチャット。</p>
+          <a class="fave-link" href="https://www.kupid.ai/" target="_blank" rel="noreferrer">kupid.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">FAN</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>FantasyGF</h3>
+          <p>画像と音声を備えたAI彼女アプリ。</p>
+          <a class="fave-link" href="https://fantasygf.com/" target="_blank" rel="noreferrer">fantasygf.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SED</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Seduced AI</h3>
+          <p>成人向け画像・動画のカスタム生成。</p>
+          <a class="fave-link" href="https://www.seduced.com/" target="_blank" rel="noreferrer">seduced.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">POR</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Pornpen</h3>
+          <p>スタイルプリセット付きのNSFW画像生成。</p>
+          <a class="fave-link" href="https://pornpen.ai/" target="_blank" rel="noreferrer">pornpen.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">CIV</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Civitai</h3>
+          <p>NSFWモデルも多いチェックポイント共有サイト。</p>
+          <a class="fave-link" href="https://civitai.com/" target="_blank" rel="noreferrer">civitai.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">TEN</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Tensor.art</h3>
+          <p>モデル配布も行うAIアートコミュニティ。</p>
+          <a class="fave-link" href="https://tensor.art/" target="_blank" rel="noreferrer">tensor.art <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SEA</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>SeaArt</h3>
+          <p>アニメやNSFWモデルも揃うAIアートサービス。</p>
+          <a class="fave-link" href="https://www.seaart.ai/" target="_blank" rel="noreferrer">seaart.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PIX</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>PixAI</h3>
+          <p>アニメ特化の画像生成とコミュニティ。</p>
+          <a class="fave-link" href="https://pixai.art/" target="_blank" rel="noreferrer">pixai.art <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">MAG</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Mage.space</h3>
+          <p>フィルタの少ない高速な画像・動画生成。</p>
+          <a class="fave-link" href="https://www.mage.space/" target="_blank" rel="noreferrer">mage.space <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ART</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Artbreeder</h3>
+          <p>生成モデルで画像を混ぜて作るツール。</p>
+          <a class="fave-link" href="https://www.artbreeder.com/" target="_blank" rel="noreferrer">artbreeder.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">POL</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Pollinations</h3>
+          <p>テキストと画像生成のオープンAPI。</p>
+          <a class="fave-link" href="https://pollinations.ai/" target="_blank" rel="noreferrer">pollinations.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PRO</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Prodia</h3>
+          <p>低価格の画像・動画生成API。</p>
+          <a class="fave-link" href="https://prodia.com/" target="_blank" rel="noreferrer">prodia.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">GET</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Getimg</h3>
+          <p>画像生成と編集のツールキット。</p>
+          <a class="fave-link" href="https://getimg.ai/" target="_blank" rel="noreferrer">getimg.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">STA</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Stable Horde</h3>
+          <p>クラウドソースのStable Diffusion計算資源。</p>
+          <a class="fave-link" href="https://stablehorde.net/" target="_blank" rel="noreferrer">stablehorde.net <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">RUN</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>RunDiffusion</h3>
+          <p>Stable Diffusion向けクラウド作業環境。</p>
+          <a class="fave-link" href="https://www.rundiffusion.com/" target="_blank" rel="noreferrer">rundiffusion.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">THI</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>ThinkDiffusion</h3>
+          <p>ブラウザで使うStable Diffusion作業環境。</p>
+          <a class="fave-link" href="https://www.thinkdiffusion.com/" target="_blank" rel="noreferrer">thinkdiffusion.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">DEZ</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Dezgo</h3>
+          <p>多数モデルを選べる無料画像生成。</p>
+          <a class="fave-link" href="https://dezgo.com/" target="_blank" rel="noreferrer">dezgo.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PER</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Perchance</h3>
+          <p>検閲の少ないテキスト・画像生成ツール群。</p>
+          <a class="fave-link" href="https://perchance.org/" target="_blank" rel="noreferrer">perchance.org <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">CHA</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>ChatFAI</h3>
+          <p>架空キャラやペルソナと話せるチャット。</p>
+          <a class="fave-link" href="https://chatfai.com/" target="_blank" rel="noreferrer">chatfai.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">REP</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Replika</h3>
+          <p>音声通話やARもあるAIコンパニオン。</p>
+          <a class="fave-link" href="https://replika.com/" target="_blank" rel="noreferrer">replika.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">FRE</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>FreedomGPT</h3>
+          <p>ローカルでも使える無検閲チャット。</p>
+          <a class="fave-link" href="https://www.freedomgpt.com/" target="_blank" rel="noreferrer">freedomgpt.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">DUC</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Duck.ai</h3>
+          <p>DuckDuckGoのプライベートAIチャット。</p>
+          <a class="fave-link" href="https://duck.ai/" target="_blank" rel="noreferrer">duck.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">LLM</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>LLM7</h3>
+          <p>多数のオープンモデルを安く使えるAPI。</p>
+          <a class="fave-link" href="https://llm7.io/" target="_blank" rel="noreferrer">llm7.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">LMS</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>LM Studio</h3>
+          <p>ローカルモデルを動かすデスクトップアプリ。</p>
+          <a class="fave-link" href="https://lmstudio.ai/" target="_blank" rel="noreferrer">lmstudio.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">GPT</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>GPT4All</h3>
+          <p>ローカルLLM向けのオフラインチャット。</p>
+          <a class="fave-link" href="https://www.nomic.ai/gpt4all" target="_blank" rel="noreferrer">nomic.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">MST</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Msty</h3>
+          <p>ローカルとクラウドのモデルを併用できるデスクトップアプリ。</p>
+          <a class="fave-link" href="https://msty.ai/" target="_blank" rel="noreferrer">msty.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">LOC</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>LocalAI</h3>
+          <p>自前で動かすOpenAI互換の推論サーバー。</p>
+          <a class="fave-link" href="https://localai.io/" target="_blank" rel="noreferrer">localai.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">HAV</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Have I Been Pwned</h3>
+          <p>メールが既知の漏洩に含まれるか確認。</p>
+          <a class="fave-link" href="https://haveibeenpwned.com/" target="_blank" rel="noreferrer">haveibeenpwned.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">LEA</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>LeakCheck</h3>
+          <p>漏洩認証情報を横断検索する有料サービス。</p>
+          <a class="fave-link" href="https://leakcheck.io/" target="_blank" rel="noreferrer">leakcheck.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SNU</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Snusbase</h3>
+          <p>APIもある漏洩データ検索エンジン。</p>
+          <a class="fave-link" href="https://snusbase.com/" target="_blank" rel="noreferrer">snusbase.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">LEA</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>LeakIX</h3>
+          <p>露出サービスや漏洩データのインデックス。</p>
+          <a class="fave-link" href="https://leakix.net/" target="_blank" rel="noreferrer">leakix.net <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">BRE</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>BreachDirectory</h3>
+          <p>漏洩したメール・ハッシュ・パスワードを検索。</p>
+          <a class="fave-link" href="https://breachdirectory.org/" target="_blank" rel="noreferrer">breachdirectory.org <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">EPI</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Epieos</h3>
+          <p>メールや電話から関連アカウントを調べるOSINT。</p>
+          <a class="fave-link" href="https://epieos.com/" target="_blank" rel="noreferrer">epieos.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PIM</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>PimEyes</h3>
+          <p>公開画像を横断する顔認識検索。</p>
+          <a class="fave-link" href="https://pimeyes.com/en" target="_blank" rel="noreferrer">pimeyes.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">FAC</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>FaceCheck.ID</h3>
+          <p>出典リンク付きの顔検索。</p>
+          <a class="fave-link" href="https://facecheck.id/" target="_blank" rel="noreferrer">facecheck.id <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">LEN</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Lenso.ai</h3>
+          <p>顔照合もあるAI逆画像検索。</p>
+          <a class="fave-link" href="https://lenso.ai/en" target="_blank" rel="noreferrer">lenso.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">WHA</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>WhatsMyName</h3>
+          <p>多数サイト横断のユーザー名調査。</p>
+          <a class="fave-link" href="https://whatsmyname.app/" target="_blank" rel="noreferrer">whatsmyname.app <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">MAL</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Maltego</h3>
+          <p>グラフで関係を可視化するOSINT分析。</p>
+          <a class="fave-link" href="https://www.maltego.com/" target="_blank" rel="noreferrer">maltego.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ZOO</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>ZoomEye</h3>
+          <p>ネット接続機器を探す検索エンジン。</p>
+          <a class="fave-link" href="https://www.zoomeye.ai/" target="_blank" rel="noreferrer">zoomeye.ai <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">FOF</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>FOFA</h3>
+          <p>露出サービスや証明書を探す資産検索。</p>
+          <a class="fave-link" href="https://en.fofa.info/" target="_blank" rel="noreferrer">en.fofa.info <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">GRE</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>GreyNoise</h3>
+          <p>スキャンのノイズを判別する脅威インテリジェンス。</p>
+          <a class="fave-link" href="https://www.greynoise.io/" target="_blank" rel="noreferrer">greynoise.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SEC</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>SecurityTrails</h3>
+          <p>DNS・WHOIS・サブドメイン履歴の調査。</p>
+          <a class="fave-link" href="https://securitytrails.com/" target="_blank" rel="noreferrer">securitytrails.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">DNS</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>DNSDumpster</h3>
+          <p>無料のDNS調査とサブドメイン整理。</p>
+          <a class="fave-link" href="https://dnsdumpster.com/" target="_blank" rel="noreferrer">dnsdumpster.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">URL</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>urlscan</h3>
+          <p>URLを安全に走査して記録。</p>
+          <a class="fave-link" href="https://urlscan.io/" target="_blank" rel="noreferrer">urlscan.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">HUN</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Hunter</h3>
+          <p>企業メールアドレスを検索・検証。</p>
+          <a class="fave-link" href="https://hunter.io/" target="_blank" rel="noreferrer">hunter.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PRI</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>PrivateBin</h3>
+          <p>期限設定付きのゼロ知識ペースト。</p>
+          <a class="fave-link" href="https://privatebin.net/" target="_blank" rel="noreferrer">privatebin.net <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">REN</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Rentry</h3>
+          <p>アカウント不要のMarkdownペースト。</p>
+          <a class="fave-link" href="https://rentry.co/" target="_blank" rel="noreferrer">rentry.co <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">FIL</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Filebin</h3>
+          <p>短いリンクで使える一時ファイル置き場。</p>
+          <a class="fave-link" href="https://filebin.net/" target="_blank" rel="noreferrer">filebin.net <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">CAT</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Catbox</h3>
+          <p>匿名で使える恒久ファイル置き場。</p>
+          <a class="fave-link" href="https://catbox.moe/" target="_blank" rel="noreferrer">catbox.moe <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">LIT</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Litterbox</h3>
+          <p>Catboxの最長72時間の一時ファイル。</p>
+          <a class="fave-link" href="https://litterbox.catbox.moe/" target="_blank" rel="noreferrer">litterbox.catbox.moe <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">GOF</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Gofile</h3>
+          <p>アカウント不要の無料大容量ファイル共有。</p>
+          <a class="fave-link" href="https://gofile.io/" target="_blank" rel="noreferrer">gofile.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PIX</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Pixeldrain</h3>
+          <p>DL数も見えるシンプルなファイル置き場。</p>
+          <a class="fave-link" href="https://pixeldrain.com/" target="_blank" rel="noreferrer">pixeldrain.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">FIL</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>File.io</h3>
+          <p>1回で失効するワンタイムDLリンク。</p>
+          <a class="fave-link" href="https://www.file.io/" target="_blank" rel="noreferrer">file.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">WOR</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Wormhole</h3>
+          <p>端末間暗号化のファイル共有リンク。</p>
+          <a class="fave-link" href="https://wormhole.app/" target="_blank" rel="noreferrer">wormhole.app <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ONI</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>OnionShare</h3>
+          <p>サーバーなしでTor経由のファイル共有。</p>
+          <a class="fave-link" href="https://onionshare.org/" target="_blank" rel="noreferrer">onionshare.org <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">TEM</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Temp.sh</h3>
+          <p>curlでも使える一時アップロード。</p>
+          <a class="fave-link" href="https://temp.sh/" target="_blank" rel="noreferrer">temp.sh <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PAS</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Pastebin</h3>
+          <p>老舗の公開ペーストサービス。</p>
+          <a class="fave-link" href="https://pastebin.com/" target="_blank" rel="noreferrer">pastebin.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">DPA</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Dpaste</h3>
+          <p>コードやログ向けの最小限ペースト。</p>
+          <a class="fave-link" href="https://dpaste.org/" target="_blank" rel="noreferrer">dpaste.org <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">TER</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Termbin</h3>
+          <p>端末出力をそのままURL化。</p>
+          <a class="fave-link" href="https://termbin.com/" target="_blank" rel="noreferrer">termbin.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PAS</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Paste.ee</h3>
+          <p>暗号化と期限設定に対応したペーストサービス。</p>
+          <a class="fave-link" href="https://paste.ee/" target="_blank" rel="noreferrer">paste.ee <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">KRA</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Krakenfiles</h3>
+          <p>有料枠もあるファイルホスト。</p>
+          <a class="fave-link" href="https://krakenfiles.com/" target="_blank" rel="noreferrer">krakenfiles.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ALE</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>AlexHost</h3>
+          <p>グレー寄りコンテンツにも寛容なモルドバのホスティング。</p>
+          <a class="fave-link" href="https://alexhost.com/" target="_blank" rel="noreferrer">alexhost.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ABE</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>AbeloHost</h3>
+          <p>プライバシーに配慮したオランダのホスティング。</p>
+          <a class="fave-link" href="https://abelohost.com/" target="_blank" rel="noreferrer">abelohost.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">KOD</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Koddos</h3>
+          <p>攻撃に強い、リスク案件向けホスティング。</p>
+          <a class="fave-link" href="https://koddos.com/" target="_blank" rel="noreferrer">koddos.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">HOS</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>HostSailor</h3>
+          <p>オフショアVPSと専用サーバー。</p>
+          <a class="fave-link" href="https://hostsailor.com/" target="_blank" rel="noreferrer">hostsailor.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PRI</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Privex</h3>
+          <p>暗号資産決済のプライバシー重視VPS。</p>
+          <a class="fave-link" href="https://www.privex.io/" target="_blank" rel="noreferrer">privex.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">INC</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Incognet</h3>
+          <p>KYCなしで暗号資産も使えるホスティング。</p>
+          <a class="fave-link" href="https://incognet.io/" target="_blank" rel="noreferrer">incognet.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">BIT</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>BitLaunch</h3>
+          <p>ビットコインで払えるクラウドサーバー。</p>
+          <a class="fave-link" href="https://bitlaunch.io/" target="_blank" rel="noreferrer">bitlaunch.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">NIC</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>NiceVPS</h3>
+          <p>無検閲VPSと零ログVPNのホスティング。</p>
+          <a class="fave-link" href="https://nicevps.net/" target="_blank" rel="noreferrer">nicevps.net <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SER</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Servarica</h3>
+          <p>カナダのストレージとVPSホスティング。</p>
+          <a class="fave-link" href="https://servarica.com/" target="_blank" rel="noreferrer">servarica.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">HOS</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>HostHatch</h3>
+          <p>多地域展開の格安VPS。</p>
+          <a class="fave-link" href="https://hosthatch.com/" target="_blank" rel="noreferrer">hosthatch.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">RAC</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>RackNerd</h3>
+          <p>格安VPSと専用サーバーの販売。</p>
+          <a class="fave-link" href="https://www.racknerd.com/" target="_blank" rel="noreferrer">racknerd.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PIA</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>PIA</h3>
+          <p>多数のサーバーとポートを持つ無ログVPN。</p>
+          <a class="fave-link" href="https://www.privateinternetaccess.com/" target="_blank" rel="noreferrer">privateinternetaccess.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">TOR</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>TorGuard</h3>
+          <p>トレントとプライバシーを意識したVPN。</p>
+          <a class="fave-link" href="https://torguard.net/" target="_blank" rel="noreferrer">torguard.net <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">HID</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Hide.me</h3>
+          <p>無料枠もあるマレーシア拠点のVPN。</p>
+          <a class="fave-link" href="https://hide.me/en/" target="_blank" rel="noreferrer">hide.me <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">OVP</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>OVPN</h3>
+          <p>厳格な無ログ方針のスウェーデンVPN。</p>
+          <a class="fave-link" href="https://www.ovpn.com/" target="_blank" rel="noreferrer">ovpn.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">VPN</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>VPN.ac</h3>
+          <p>セキュアプロキシも選べるプライバシーVPN。</p>
+          <a class="fave-link" href="https://vpn.ac/" target="_blank" rel="noreferrer">vpn.ac <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">VPN</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>VPNBook</h3>
+          <p>登録不要の無料OpenVPN・WireGuard設定。</p>
+          <a class="fave-link" href="https://www.vpnbook.com/" target="_blank" rel="noreferrer">vpnbook.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PSI</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Psiphon</h3>
+          <p>検閲環境向けの回避ツール。</p>
+          <a class="fave-link" href="https://psiphon.ca/" target="_blank" rel="noreferrer">psiphon.ca <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">LAN</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Lantern</h3>
+          <p>規制されたネット向けの非営利VPN。</p>
+          <a class="fave-link" href="https://lantern.io/" target="_blank" rel="noreferrer">lantern.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">OUT</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Outline</h3>
+          <p>Jigsaw製のセルフホストShadowsocks管理。</p>
+          <a class="fave-link" href="https://getoutline.org/" target="_blank" rel="noreferrer">getoutline.org <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">WIR</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>WireGuard</h3>
+          <p>軽量で現代的なVPNプロトコル。</p>
+          <a class="fave-link" href="https://www.wireguard.com/" target="_blank" rel="noreferrer">wireguard.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">OPE</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>OpenVPN</h3>
+          <p>定番のオープンソースVPN基盤。</p>
+          <a class="fave-link" href="https://openvpn.net/" target="_blank" rel="noreferrer">openvpn.net <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">HID</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Hiddify</h3>
+          <p>多プロトコル対応のプロキシクライアント。</p>
+          <a class="fave-link" href="https://hiddify.com/" target="_blank" rel="noreferrer">hiddify.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">TAI</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Tailscale</h3>
+          <p>WireGuardベースのメッシュVPN。</p>
+          <a class="fave-link" href="https://tailscale.com/" target="_blank" rel="noreferrer">tailscale.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ZER</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>ZeroTier</h3>
+          <p>機器やクラウドを結ぶ仮想LAN。</p>
+          <a class="fave-link" href="https://www.zerotier.com/" target="_blank" rel="noreferrer">zerotier.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">TOR</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Tor Project</h3>
+          <p>オニオンルーティングの匿名ネットワーク。</p>
+          <a class="fave-link" href="https://www.torproject.org/" target="_blank" rel="noreferrer">torproject.org <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">I2P</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>I2P</h3>
+          <p>匿名のP2Pネットワーク層。</p>
+          <a class="fave-link" href="https://i2p.net/en/" target="_blank" rel="noreferrer">i2p.net <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">PRO</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Proxy-Seller</h3>
+          <p>IPv4・ISP・住宅用プロキシの販売。</p>
+          <a class="fave-link" href="https://proxy-seller.com/" target="_blank" rel="noreferrer">proxy-seller.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">NIM</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Nimble</h3>
+          <p>検索向けの高品質住宅プロキシ。</p>
+          <a class="fave-link" href="https://nimbleway.com/" target="_blank" rel="noreferrer">nimbleway.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SCR</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>ScrapingAnt</h3>
+          <p>ローテートプロキシ付きスクレイピングAPI。</p>
+          <a class="fave-link" href="https://scrapingant.com/" target="_blank" rel="noreferrer">scrapingant.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">TRO</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Trocador</h3>
+          <p>KYCなしの暗号資産両替アグリゲーター。</p>
+          <a class="fave-link" href="https://trocador.app/" target="_blank" rel="noreferrer">trocador.app <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">FIX</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>FixedFloat</h3>
+          <p>アカウント不要の即時スワップ。</p>
+          <a class="fave-link" href="https://ff.io/" target="_blank" rel="noreferrer">ff.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SIM</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>SimpleSwap</h3>
+          <p>1000種以上に対応する暗号資産交換。</p>
+          <a class="fave-link" href="https://simpleswap.io/" target="_blank" rel="noreferrer">simpleswap.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">CHA</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>ChangeNOW</h3>
+          <p>非保管型の即時交換サービス。</p>
+          <a class="fave-link" href="https://changenow.io/" target="_blank" rel="noreferrer">changenow.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">STE</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>StealthEX</h3>
+          <p>登録不要の無制限スワップ。</p>
+          <a class="fave-link" href="https://stealthex.io/" target="_blank" rel="noreferrer">stealthex.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">LET</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>LetsExchange</h3>
+          <p>多数の通貨ペアを扱う交換アグリゲーター。</p>
+          <a class="fave-link" href="https://letsexchange.io/" target="_blank" rel="noreferrer">letsexchange.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">CAK</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Cake Wallet</h3>
+          <p>オープンソースのMonero・Bitcoinウォレット。</p>
+          <a class="fave-link" href="https://cakewallet.com/" target="_blank" rel="noreferrer">cakewallet.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">FEA</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Feather Wallet</h3>
+          <p>軽量なMoneroデスクトップウォレット。</p>
+          <a class="fave-link" href="https://featherwallet.org/" target="_blank" rel="noreferrer">featherwallet.org <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">MON</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Monero</h3>
+          <p>リング署名を使うプライバシー通貨。</p>
+          <a class="fave-link" href="https://www.getmonero.org/" target="_blank" rel="noreferrer">getmonero.org <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">BIS</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Bisq</h3>
+          <p>分散型のビットコイン交換所。</p>
+          <a class="fave-link" href="https://bisq.network/" target="_blank" rel="noreferrer">bisq.network <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">HAV</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Haveno</h3>
+          <p>分散型のMonero交換所。</p>
+          <a class="fave-link" href="https://haveno.exchange/" target="_blank" rel="noreferrer">haveno.exchange <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ROB</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>RoboSats</h3>
+          <p>Tor経由のP2Pビットコイン取引。</p>
+          <a class="fave-link" href="https://robosats.org/" target="_blank" rel="noreferrer">robosats.org <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">BIT</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Bitrefill</h3>
+          <p>暗号資産でギフトカードやチャージを購入。</p>
+          <a class="fave-link" href="https://www.bitrefill.com/" target="_blank" rel="noreferrer">bitrefill.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">COI</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Coinsbee</h3>
+          <p>暗号資産で買えるギフトカードとチャージ。</p>
+          <a class="fave-link" href="https://www.coinsbee.com/en/" target="_blank" rel="noreferrer">coinsbee.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">NOW</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>NOWPayments</h3>
+          <p>加盟店向け暗号資産決済ゲートウェイ。</p>
+          <a class="fave-link" href="https://nowpayments.io/" target="_blank" rel="noreferrer">nowpayments.io <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">COI</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>CoinPayments</h3>
+          <p>老舗の暗号資産決済プロセッサ。</p>
+          <a class="fave-link" href="https://www.coinpayments.net/" target="_blank" rel="noreferrer">coinpayments.net <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">BTC</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>BTCPay Server</h3>
+          <p>セルフホストのビットコイン決済サーバー。</p>
+          <a class="fave-link" href="https://btcpayserver.org/" target="_blank" rel="noreferrer">btcpayserver.org <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ONL</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>OnlyFans</h3>
+          <p>成人クリエイター向けサブスクリプションサービス。</p>
+          <a class="fave-link" href="https://onlyfans.com/" target="_blank" rel="noreferrer">onlyfans.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">FAN</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Fansly</h3>
+          <p>段階制プランもある成人向けサブスク。</p>
+          <a class="fave-link" href="https://fansly.com/" target="_blank" rel="noreferrer">fansly.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">MAN</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>ManyVids</h3>
+          <p>成人向け動画・コンテンツの販売店。</p>
+          <a class="fave-link" href="https://www.manyvids.com/" target="_blank" rel="noreferrer">manyvids.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">CHA</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Chaturbate</h3>
+          <p>公開ルーム中心のライブカムサービス。</p>
+          <a class="fave-link" href="https://chaturbate.com/" target="_blank" rel="noreferrer">chaturbate.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">STR</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Stripchat</h3>
+          <p>プライベートショーもあるライブカム。</p>
+          <a class="fave-link" href="https://stripchat.com/" target="_blank" rel="noreferrer">stripchat.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">BON</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>BongaCams</h3>
+          <p>無料・有料のショーがあるライブカム。</p>
+          <a class="fave-link" href="https://bongacams.com/" target="_blank" rel="noreferrer">bongacams.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">LIV</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>LiveJasmin</h3>
+          <p>プレミアムなライブカムとチャット。</p>
+          <a class="fave-link" href="https://www.livejasmin.com/en/girls" target="_blank" rel="noreferrer">livejasmin.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">CAM</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>CamSoda</h3>
+          <p>投げ銭や双方向演出のあるライブカム。</p>
+          <a class="fave-link" href="https://www.camsoda.com/" target="_blank" rel="noreferrer">camsoda.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">JER</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Jerkmate</h3>
+          <p>マッチング風の導線を持つライブカム。</p>
+          <a class="fave-link" href="https://jerkmate.com/" target="_blank" rel="noreferrer">jerkmate.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ADU</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>AdultFriendFinder</h3>
+          <p>老舗の成人向け出会いサイト。</p>
+          <a class="fave-link" href="https://adultfriendfinder.com/" target="_blank" rel="noreferrer">adultfriendfinder.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="high" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">ASH</span>
+            <span class="fave-tags"><span class="risk-badge risk-high">高</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Ashley Madison</h3>
+          <p>既婚者向けの秘匿性重視デートサイト。</p>
+          <a class="fave-link" href="https://www.ashleymadison.com/" target="_blank" rel="noreferrer">ashleymadison.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SEE</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Seeking</h3>
+          <p>明示的な関係も扱うラグジュアリーデート。</p>
+          <a class="fave-link" href="https://www.seeking.com/" target="_blank" rel="noreferrer">seeking.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">FET</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>FetLife</h3>
+          <p>フェティッシュコミュニティのSNS。</p>
+          <a class="fave-link" href="https://fetlife.com/" target="_blank" rel="noreferrer">fetlife.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="low" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">FEE</span>
+            <span class="fave-tags"><span class="risk-badge risk-low">低</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Feeld</h3>
+          <p>オープンな関係志向のデートアプリ。</p>
+          <a class="fave-link" href="https://feeld.co/" target="_blank" rel="noreferrer">feeld.co <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">KAS</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Kasidie</h3>
+          <p>スワッパー向けコミュニティとイベント。</p>
+          <a class="fave-link" href="https://www.kasidie.com/" target="_blank" rel="noreferrer">kasidie.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">SDC</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>SDC</h3>
+          <p>本人確認付きのライフスタイル出会い。</p>
+          <a class="fave-link" href="https://www.sdc.com/" target="_blank" rel="noreferrer">sdc.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="tool-card fave-card" data-cat="gray" data-risk="medium" style="--fave-accent:#a9b6ad">
+          <div class="fave-head">
+            <span class="fave-mark" aria-hidden="true">QUI</span>
+            <span class="fave-tags"><span class="risk-badge risk-medium">中</span><span class="tool-cat">グレー</span></span>
+          </div>
+          <h3>Quiver</h3>
+          <p>非一夫一妻制のコミュニティと交流。</p>
+          <a class="fave-link" href="https://www.quiver.us/" target="_blank" rel="noreferrer">quiver.us <span aria-hidden="true">↗</span></a>
+        </article>
+          </div>
+        </div>
+      </section>
+
+      <nav class="page-index-wrap" aria-label="次のページ">
+        <div class="page-index">
+          <a href="stack.html" style="--row-accent:#9bd4ff" data-reveal>
+            <strong>Stack</strong>
+            <span class="index-go" aria-hidden="true">↗</span>
+          </a>
+          <a href="services.html" style="--row-accent:#f6c453; --reveal-delay:.1s" data-reveal>
+            <strong>Services</strong>
+            <span class="index-go" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a class="brand footer-brand" href="index.html">Rua<span class="brand-dot">.</span></a>
+          <p class="footer-tagline">Web・インタラクション・パフォーマンス。<br />設計から実装まで、一人で丁寧に。</p>
+          <span class="meta-chip"><span class="status-dot" aria-hidden="true"></span>Open to work</span>
+        </div>
+        <nav class="footer-nav" aria-label="ページ一覧">
+          <span class="footer-label">Pages</span>
+          <a href="about.html">About</a>
+          <a href="stack.html">Stack</a>
+          <a href="faves.html" aria-current="page">Faves</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <nav class="footer-nav" aria-label="外部リンク">
+          <span class="footer-label">Elsewhere</span>
+          <a href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">Discord ↗</a>
+          <a href="https://github.com/irxk" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </nav>
+      </div>
+      <div class="footer-base">
+        <span>© <span id="year">2026</span> Rua</span>
+        <span class="local-time">Local time <time id="local-time">--:--</time> JST</span>
+        <a class="back-to-top" href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+    <p class="copy-feedback" role="status" aria-live="polite"></p>
+  </body>
+</html>

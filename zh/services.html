@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <meta name="theme-color" content="#050d0a" />
+    <title>Services — Rua</title>
+    <meta name="description" content="五个实际在用的服务，以及各自的用途。" />
+    <script>
+      (function () {
+        if ('startViewTransition' in document || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        try {
+          if (sessionStorage.getItem('rua-iris')) document.documentElement.classList.add('iris-pending');
+        } catch (error) { /* storage unavailable */ }
+      })();
+    </script>
+    <link rel="alternate" hreflang="ja" href="../ja/services.html" />
+    <link rel="alternate" hreflang="en" href="../en/services.html" />
+    <link rel="alternate" hreflang="zh" href="../zh/services.html" />
+    <link rel="alternate" hreflang="ru" href="../ru/services.html" />
+    <link rel="alternate" hreflang="ar" href="../ar/services.html" />
+    <link rel="alternate" hreflang="es" href="../es/services.html" />
+    <link rel="alternate" hreflang="x-default" href="../en/services.html" />
+    <link rel="stylesheet" href="../styles.css?v=21" />
+    <link rel="stylesheet" href="../pages.css?v=21" />
+    <script src="../script.js?v=21" defer></script>
+    <script src="../smooth-scroll.js?v=21" defer></script>
+    <script src="../page-transition.js?v=21" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#top">跳转到内容</a>
+    <canvas class="void-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Rua — 返回顶部">Rua<span class="brand-dot">.</span></a>
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a href="about.html">About</a>
+        <a href="stack.html">Stack</a>
+        <a href="faves.html">Faves</a>
+        <a href="services.html" aria-current="page">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-side">
+        <div class="lang-switch" role="group" aria-label="语言">
+          <a href="../ja/services.html" hreflang="ja" lang="ja" data-lang-link="ja">JA</a>
+          <a href="../en/services.html" hreflang="en" lang="en" data-lang-link="en">EN</a>
+          <a href="../zh/services.html" hreflang="zh" lang="zh" aria-current="true" data-lang-link="zh">ZH</a>
+          <a href="../ru/services.html" hreflang="ru" lang="ru" data-lang-link="ru">RU</a>
+          <a href="../ar/services.html" hreflang="ar" lang="ar" data-lang-link="ar">AR</a>
+          <a href="../es/services.html" hreflang="es" lang="es" data-lang-link="es">ES</a>
+        </div>
+        <a class="header-link" href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">
+          Discord <span aria-hidden="true">↗</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开菜单">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="page" id="top" style="--page-accent:#f6c453">
+      <section class="page-hero">
+        <div class="garland" aria-hidden="true"></div>
+        <h1>Services<span class="title-period">.</span></h1>
+        <p class="page-lead">五个我实际在用、也敢放心推荐的服务，并写明各自适合什么人。以可免费起步的为主。</p>
+      </section>
+
+      <section class="page-section">
+        <h2 data-reveal>Recommended</h2>
+        <div class="service-grid">
+          <a class="service-card" href="https://cloud.m-ws.cc/" target="_blank" rel="noopener noreferrer" style="--card-accent:#3ecf7a" data-reveal>
+            <div class="service-visual">
+              <img class="service-icon" src="../icons/mws.svg" alt="" width="108" height="108" />
+              <span class="service-visit">Visit ↗</span>
+            </div>
+            <div class="service-meta">
+              <div>
+                <h3>MWS</h3>
+                <span class="service-tags">Hosting / 免费・24小时</span>
+                <p>支持日语、可免费 24 小时运行 Discord Bot 与网站的托管服务。适合想快速上线小项目的场景。</p>
+              </div>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+          <a class="service-card" href="https://github.com/irxk" target="_blank" rel="noopener noreferrer" style="--card-accent:#9bd4ff; --reveal-delay:.1s" data-reveal>
+            <div class="service-visual">
+              <img class="service-icon" src="../icons/github.svg" alt="" width="108" height="108" />
+              <span class="service-visit">Visit ↗</span>
+            </div>
+            <div class="service-meta">
+              <div>
+                <h3>GitHub</h3>
+                <span class="service-tags">Code / 版本管理</span>
+                <p>管理代码变更历史、共享与协作开发项目的地方。在记录工作方面是我最信赖的工具。</p>
+              </div>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+          <a class="service-card" href="https://discord.com/users/1486923873004945509" target="_blank" rel="noopener noreferrer" style="--card-accent:#d79be0" data-reveal>
+            <div class="service-visual">
+              <img class="service-icon" src="../icons/discord.svg" alt="" width="108" height="108" />
+              <span class="service-visit">Visit ↗</span>
+            </div>
+            <div class="service-meta">
+              <div>
+                <h3>Discord</h3>
+                <span class="service-tags">Community / 交流</span>
+                <p>用于社区交流与语音聊天的通讯服务。用户之间的对话就在这里进行。</p>
+              </div>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+          <a class="service-card" href="https://runable.com/" target="_blank" rel="noopener noreferrer" style="--card-accent:#f6c453; --reveal-delay:.1s" data-reveal>
+            <div class="service-visual">
+              <img class="service-icon" src="../icons/runable.svg" alt="" width="108" height="108" />
+              <span class="service-visit">Visit ↗</span>
+            </div>
+            <div class="service-meta">
+              <div>
+                <h3>Runable</h3>
+                <span class="service-tags">Build / 预览</span>
+                <p>把想法变成网站、可预览与发布的创作平台。想快速把想法成形时使用。</p>
+              </div>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+          <a class="service-card" href="https://code.visualstudio.com/" target="_blank" rel="noopener noreferrer" style="--card-accent:#9bd4ff" data-reveal>
+            <div class="service-visual">
+              <img class="service-icon" src="../icons/vscode.svg" alt="" width="108" height="108" />
+              <span class="service-visit">Visit ↗</span>
+            </div>
+            <div class="service-meta">
+              <div>
+                <h3>Visual Studio Code</h3>
+                <span class="service-tags">Editor / 扩展</span>
+                <p>支持众多语言与扩展、日常开发值得信赖的代码编辑器。可通过扩展即时添加语言与工具。</p>
+              </div>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <nav class="page-index-wrap" aria-label="下一页">
+        <div class="page-index">
+          <a href="contact.html" style="--row-accent:#e8483c" data-reveal>
+            <strong>Contact</strong>
+            <span class="index-go" aria-hidden="true">↗</span>
+          </a>
+          <a href="about.html" style="--row-accent:#3ecf7a; --reveal-delay:.1s" data-reveal>
+            <strong>About</strong>
+            <span class="index-go" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a class="brand footer-brand" href="index.html">Rua<span class="brand-dot">.</span></a>
+          <p class="footer-tagline">网页、交互、性能。<br />从设计到实现，一个人用心完成。</p>
+          <span class="meta-chip"><span class="status-dot" aria-hidden="true"></span>Open to work</span>
+        </div>
+        <nav class="footer-nav" aria-label="页面列表">
+          <span class="footer-label">Pages</span>
+          <a href="about.html">About</a>
+          <a href="stack.html">Stack</a>
+          <a href="faves.html">Faves</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <nav class="footer-nav" aria-label="外部链接">
+          <span class="footer-label">Elsewhere</span>
+          <a href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">Discord ↗</a>
+          <a href="https://github.com/irxk" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </nav>
+      </div>
+      <div class="footer-base">
+        <span>© <span id="year">2026</span> Rua</span>
+        <span class="local-time">Local time <time id="local-time">--:--</time> JST</span>
+        <a class="back-to-top" href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+    <p class="copy-feedback" role="status" aria-live="polite"></p>
+  </body>
+</html>

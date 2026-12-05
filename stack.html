@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050d0a" />
+    <title>Rua — Web Engineer</title>
+    <script>
+      (function () {
+        var supported = ['ja', 'en', 'zh', 'ru', 'ar', 'es'];
+        var lang = null;
+        try { var pref = localStorage.getItem('rua-lang'); if (supported.indexOf(pref) >= 0) lang = pref; } catch (error) { /* storage unavailable */ }
+        if (!lang) {
+          var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+          for (var i = 0; i < list.length; i++) {
+            var code = String(list[i]).toLowerCase().split('-')[0];
+            if (supported.indexOf(code) >= 0) { lang = code; break; }
+          }
+        }
+        if (!lang) lang = 'en';
+        location.replace(lang + '/stack.html');
+      })();
+    </script>
+    <style>
+      body { margin: 0; min-height: 100svh; display: grid; place-items: center; background: #050d0a; color: #f6f8f4; font: 14px/1.6 "DM Mono", Consolas, monospace; }
+      .gate { display: grid; justify-items: center; gap: 18px; padding: 24px; text-align: center; }
+      .gate strong { font: 800 34px/1 "Manrope", Arial, sans-serif; letter-spacing: -.05em; }
+      .gate strong span { color: #e8483c; }
+      .gate p { margin: 0; color: #8fa398; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
+      .gate div { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; max-width: 340px; }
+      .gate a { padding: 10px 22px; border: 1px solid rgb(230 240 232 / 20%); border-radius: 999px; color: #f6f8f4; text-decoration: none; font-size: 11px; letter-spacing: .16em; }
+      .gate a:hover { border-color: #f6c453; color: #f6c453; }
+    </style>
+  </head>
+  <body>
+    <main class="gate">
+      <strong>Rua<span>.</span></strong>
+      <p>Choose your language / 言語を選択</p>
+      <div><a href="ja/stack.html" hreflang="ja" lang="ja">JA</a><a href="en/stack.html" hreflang="en" lang="en">EN</a><a href="zh/stack.html" hreflang="zh" lang="zh">ZH</a><a href="ru/stack.html" hreflang="ru" lang="ru">RU</a><a href="ar/stack.html" hreflang="ar" lang="ar">AR</a><a href="es/stack.html" hreflang="es" lang="es">ES</a></div>
+    </main>
+  </body>
+</html>

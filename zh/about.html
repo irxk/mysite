@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Rua 的个人简介。Web Engineer、AIDD，专注网页、交互与性能。" />
+    <link rel="icon" href="data:," />
+    <meta name="theme-color" content="#050d0a" />
+    <title>About — Rua</title>
+    <script>
+      (function () {
+        if ('startViewTransition' in document || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        try {
+          if (sessionStorage.getItem('rua-iris')) document.documentElement.classList.add('iris-pending');
+        } catch (error) { /* storage unavailable */ }
+      })();
+    </script>
+    <link rel="alternate" hreflang="ja" href="../ja/about.html" />
+    <link rel="alternate" hreflang="en" href="../en/about.html" />
+    <link rel="alternate" hreflang="zh" href="../zh/about.html" />
+    <link rel="alternate" hreflang="ru" href="../ru/about.html" />
+    <link rel="alternate" hreflang="ar" href="../ar/about.html" />
+    <link rel="alternate" hreflang="es" href="../es/about.html" />
+    <link rel="alternate" hreflang="x-default" href="../en/about.html" />
+    <link rel="stylesheet" href="../styles.css?v=21" />
+    <link rel="stylesheet" href="../pages.css?v=21" />
+    <script src="../script.js?v=21" defer></script>
+    <script src="../smooth-scroll.js?v=21" defer></script>
+    <script src="../page-transition.js?v=21" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#top">跳转到内容</a>
+    <canvas class="void-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Rua — 返回顶部">Rua<span class="brand-dot">.</span></a>
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a href="about.html" aria-current="page">About</a>
+        <a href="stack.html">Stack</a>
+        <a href="faves.html">Faves</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-side">
+        <div class="lang-switch" role="group" aria-label="语言">
+          <a href="../ja/about.html" hreflang="ja" lang="ja" data-lang-link="ja">JA</a>
+          <a href="../en/about.html" hreflang="en" lang="en" data-lang-link="en">EN</a>
+          <a href="../zh/about.html" hreflang="zh" lang="zh" aria-current="true" data-lang-link="zh">ZH</a>
+          <a href="../ru/about.html" hreflang="ru" lang="ru" data-lang-link="ru">RU</a>
+          <a href="../ar/about.html" hreflang="ar" lang="ar" data-lang-link="ar">AR</a>
+          <a href="../es/about.html" hreflang="es" lang="es" data-lang-link="es">ES</a>
+        </div>
+        <a class="header-link" href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">
+          Discord <span aria-hidden="true">↗</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开菜单">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="page" id="top" style="--page-accent:#3ecf7a">
+      <section class="page-hero">
+        <div class="garland" aria-hidden="true"></div>
+        <h1>About<span class="title-period">.</span></h1>
+        <p class="page-lead">以网页与交互为核心，从设计到实现全程负责。既重视视觉之美，也重视背后机制的严谨。</p>
+      </section>
+
+      <section class="page-section">
+        <h2 data-reveal>我是 Rua。</h2>
+        <div data-reveal style="--reveal-delay:.1s">
+          <p class="section-statement">以结构与动效的<em>必然性</em>，构建体验。</p>
+          <p>我从事网站与交互的制作，以日本为据点，不堆砌多余的元素，让每个元素都有存在的理由。</p>
+          <p>我把 AIDD（AI 驱动开发）引入制作流程，兼顾思考的速度与实现的细致。无论使用什么工具，发布前都会亲自确认。</p>
+        </div>
+      </section>
+
+      <section class="page-section">
+        <h2 data-reveal>Profile</h2>
+        <ul class="detail-list" data-reveal style="--reveal-delay:.1s">
+          <li><strong>Role</strong><p>Web Engineer / AIDD</p></li>
+          <li><strong>Focus</strong><p>网页、交互、性能。重视兼顾加载速度与动效流畅度的实现。</p></li>
+          <li><strong>Status</strong><p><span class="status-dot" aria-hidden="true"></span>Open to work。欢迎新的项目咨询。</p></li>
+          <li><strong>Based in</strong><p>Japan（JST）。以日本时间沟通为主。</p></li>
+        </ul>
+      </section>
+
+      <section class="page-section">
+        <h2 data-reveal>Approach</h2>
+        <div class="principle-grid">
+          <article class="principle-card" style="--card-accent:#3ecf7a" data-reveal>
+            <h3>Detail</h3>
+            <p>我相信，把细微的留白、字距与动效时机都确定下来，整体印象才会利落。</p>
+          </article>
+          <article class="principle-card" style="--card-accent:#9bd4ff; --reveal-delay:.1s" data-reveal>
+            <h3>Motion</h3>
+            <p>选择传达状态变化的动效，而不是为了炫技。</p>
+          </article>
+          <article class="principle-card" style="--card-accent:#f6c453; --reveal-delay:.2s" data-reveal>
+            <h3>Performance</h3>
+            <p>即使动效丰富，也不让加载与渲染变重，只在必要的时机运行处理。</p>
+          </article>
+        </div>
+      </section>
+
+      <nav class="page-index-wrap" aria-label="下一页">
+        <div class="page-index">
+          <a href="stack.html" style="--row-accent:#9bd4ff" data-reveal>
+            <strong>Stack</strong>
+            <span class="index-go" aria-hidden="true">↗</span>
+          </a>
+          <a href="services.html" style="--row-accent:#f6c453; --reveal-delay:.1s" data-reveal>
+            <strong>Services</strong>
+            <span class="index-go" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a class="brand footer-brand" href="index.html">Rua<span class="brand-dot">.</span></a>
+          <p class="footer-tagline">网页、交互、性能。<br />从设计到实现，一个人用心完成。</p>
+          <span class="meta-chip"><span class="status-dot" aria-hidden="true"></span>Open to work</span>
+        </div>
+        <nav class="footer-nav" aria-label="页面列表">
+          <span class="footer-label">Pages</span>
+          <a href="about.html">About</a>
+          <a href="stack.html">Stack</a>
+          <a href="faves.html">Faves</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <nav class="footer-nav" aria-label="外部链接">
+          <span class="footer-label">Elsewhere</span>
+          <a href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">Discord ↗</a>
+          <a href="https://github.com/irxk" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </nav>
+      </div>
+      <div class="footer-base">
+        <span>© <span id="year">2026</span> Rua</span>
+        <span class="local-time">Local time <time id="local-time">--:--</time> JST</span>
+        <a class="back-to-top" href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+    <p class="copy-feedback" role="status" aria-live="polite"></p>
+  </body>
+</html>

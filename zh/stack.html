@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <meta name="theme-color" content="#050d0a" />
+    <title>Stack — Rua</title>
+    <meta name="description" content="常用工具与框架，以及选择理由。" />
+    <script>
+      (function () {
+        if ('startViewTransition' in document || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        try {
+          if (sessionStorage.getItem('rua-iris')) document.documentElement.classList.add('iris-pending');
+        } catch (error) { /* storage unavailable */ }
+      })();
+    </script>
+    <link rel="alternate" hreflang="ja" href="../ja/stack.html" />
+    <link rel="alternate" hreflang="en" href="../en/stack.html" />
+    <link rel="alternate" hreflang="zh" href="../zh/stack.html" />
+    <link rel="alternate" hreflang="ru" href="../ru/stack.html" />
+    <link rel="alternate" hreflang="ar" href="../ar/stack.html" />
+    <link rel="alternate" hreflang="es" href="../es/stack.html" />
+    <link rel="alternate" hreflang="x-default" href="../en/stack.html" />
+    <link rel="stylesheet" href="../styles.css?v=21" />
+    <link rel="stylesheet" href="../pages.css?v=21" />
+    <script src="../script.js?v=21" defer></script>
+    <script src="../smooth-scroll.js?v=21" defer></script>
+    <script src="../page-transition.js?v=21" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#top">跳转到内容</a>
+    <canvas class="void-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Rua — 返回顶部">Rua<span class="brand-dot">.</span></a>
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a href="about.html">About</a>
+        <a href="stack.html" aria-current="page">Stack</a>
+        <a href="faves.html">Faves</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-side">
+        <div class="lang-switch" role="group" aria-label="语言">
+          <a href="../ja/stack.html" hreflang="ja" lang="ja" data-lang-link="ja">JA</a>
+          <a href="../en/stack.html" hreflang="en" lang="en" data-lang-link="en">EN</a>
+          <a href="../zh/stack.html" hreflang="zh" lang="zh" aria-current="true" data-lang-link="zh">ZH</a>
+          <a href="../ru/stack.html" hreflang="ru" lang="ru" data-lang-link="ru">RU</a>
+          <a href="../ar/stack.html" hreflang="ar" lang="ar" data-lang-link="ar">AR</a>
+          <a href="../es/stack.html" hreflang="es" lang="es" data-lang-link="es">ES</a>
+        </div>
+        <a class="header-link" href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">
+          Discord <span aria-hidden="true">↗</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开菜单">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="page" id="top" style="--page-accent:#9bd4ff">
+      <section class="page-hero">
+        <div class="garland" aria-hidden="true"></div>
+        <h1>Stack<span class="title-period">.</span></h1>
+        <p class="page-lead">常用的工具与框架，以及使用场景和选择理由。小而精的工具箱，带着意图去使用。</p>
+      </section>
+
+      <section class="page-section">
+        <h2 data-reveal>Tools</h2>
+        <div data-reveal style="--reveal-delay:.1s">
+          <div class="filter-bar" role="group" aria-label="分类筛选">
+            <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="chip" type="button" data-filter="language" aria-pressed="false">Language</button>
+            <button class="chip" type="button" data-filter="library" aria-pressed="false">Library</button>
+            <button class="chip" type="button" data-filter="runtime" aria-pressed="false">Runtime</button>
+            <button class="chip" type="button" data-filter="web" aria-pressed="false">Web</button>
+            <button class="chip" type="button" data-filter="database" aria-pressed="false">Database</button>
+            <button class="chip" type="button" data-filter="editor" aria-pressed="false">Editor</button>
+            <span class="filter-count" aria-live="polite">12 / 12</span>
+          </div>
+          <div class="tool-grid">
+            <article class="tool-card" data-cat="language"><img src="../icons/typescript.svg" alt="" width="40" height="40" /><span class="tool-cat">Language</span><h3>TypeScript</h3><p>用类型让大规模代码改动更安全。明确参数与返回值的形状，后来阅读的人也能理解意图。</p></article>
+            <article class="tool-card" data-cat="library"><img src="../icons/react.svg" alt="" width="40" height="40" /><span class="tool-cat">Library</span><h3>React</h3><p>用于以状态为中心的界面构建。保持组件小巧，便于逐一验证显示与行为的对应。</p></article>
+            <article class="tool-card" data-cat="runtime"><img src="../icons/nodejs.svg" alt="" width="40" height="40" /><span class="tool-cat">Runtime</span><h3>Node.js</h3><p>服务端处理、构建工具、Discord Bot 等自动化的基础。</p></article>
+            <article class="tool-card" data-cat="web"><img src="../icons/css.svg" alt="" width="40" height="40" /><span class="tool-cat">Web / Style</span><h3>CSS</h3><p>用低依赖的原生代码编写布局与动效。动画优先使用开销低的 transform 与 opacity。</p></article>
+            <article class="tool-card" data-cat="web"><img src="../icons/html.svg" alt="" width="40" height="40" /><span class="tool-cat">Web / Markup</span><h3>HTML</h3><p>重视用正确的元素书写标题、导航、表单等语义结构。这是可访问性的基础。</p></article>
+            <article class="tool-card" data-cat="language"><img src="../icons/python.svg" alt="" width="40" height="40" /><span class="tool-cat">Language</span><h3>Python</h3><p>用于数据预处理与小型自动化脚本。坚持可读性优先的简洁代码。</p></article>
+            <article class="tool-card" data-cat="database"><img src="../icons/postgresql.svg" alt="" width="40" height="40" /><span class="tool-cat">Database</span><h3>PostgreSQL</h3><p>保障数据一致性的关系型数据库。重视模式设计与索引思路。</p></article>
+            <article class="tool-card" data-cat="runtime"><img src="../icons/docker.svg" alt="" width="40" height="40" /><span class="tool-cat">Runtime</span><h3>Docker</h3><p>让开发与生产运行在同一环境。以代码形式保留配置，确保可复现。</p></article>
+            <article class="tool-card" data-cat="language"><img src="../icons/rust.svg" alt="" width="40" height="40" /><span class="tool-cat">Language</span><h3>Rust</h3><p>用于需要速度与安全的处理。编译期的严格检查减少了运行时的隐患。</p></article>
+            <article class="tool-card" data-cat="runtime"><img src="../icons/bun.svg" alt="" width="40" height="40" /><span class="tool-cat">Runtime</span><h3>Bun</h3><p>启动与安装都很快的全能运行时。在小工具原型中尤其好用。</p></article>
+            <article class="tool-card" data-cat="runtime"><img src="../icons/linux.svg" alt="" width="40" height="40" /><span class="tool-cat">Runtime / OS</span><h3>Linux</h3><p>服务器运维的基石。理解 shell 与进程行为，才能稳定发布。</p></article>
+            <article class="tool-card" data-cat="editor"><img src="../icons/vscode.svg" alt="" width="40" height="40" /><span class="tool-cat">Editor</span><h3>VS Code</h3><p>日常开发的核心。通过扩展即时添加语言与工具，工作不被打断。</p></article>
+          </div>
+        </div>
+      </section>
+
+      <nav class="page-index-wrap" aria-label="下一页">
+        <div class="page-index">
+          <a href="services.html" style="--row-accent:#f6c453" data-reveal>
+            <strong>Services</strong>
+            <span class="index-go" aria-hidden="true">↗</span>
+          </a>
+          <a href="contact.html" style="--row-accent:#e8483c; --reveal-delay:.1s" data-reveal>
+            <strong>Contact</strong>
+            <span class="index-go" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a class="brand footer-brand" href="index.html">Rua<span class="brand-dot">.</span></a>
+          <p class="footer-tagline">网页、交互、性能。<br />从设计到实现，一个人用心完成。</p>
+          <span class="meta-chip"><span class="status-dot" aria-hidden="true"></span>Open to work</span>
+        </div>
+        <nav class="footer-nav" aria-label="页面列表">
+          <span class="footer-label">Pages</span>
+          <a href="about.html">About</a>
+          <a href="stack.html">Stack</a>
+          <a href="faves.html">Faves</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <nav class="footer-nav" aria-label="外部链接">
+          <span class="footer-label">Elsewhere</span>
+          <a href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">Discord ↗</a>
+          <a href="https://github.com/irxk" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </nav>
+      </div>
+      <div class="footer-base">
+        <span>© <span id="year">2026</span> Rua</span>
+        <span class="local-time">Local time <time id="local-time">--:--</time> JST</span>
+        <a class="back-to-top" href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+    <p class="copy-feedback" role="status" aria-live="polite"></p>
+  </body>
+</html>
