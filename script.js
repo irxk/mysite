@@ -777,15 +777,20 @@ if (filterBar) {
   const count = filterBar.querySelector(".filter-count");
   const riskBar = document.querySelector(".risk-bar");
   const riskChips = riskBar ? riskBar.querySelectorAll("[data-risk-filter]") : [];
+  const hostBar = document.querySelector(".host-bar");
+  const hostChips = hostBar ? hostBar.querySelectorAll("[data-host-filter]") : [];
   let activeCat = "all";
   let activeRisk = "all";
+  let activeHost = "all";
 
   const applyFilter = () => {
     let shown = 0;
     const grayOnly = activeCat === "gray";
+    const hostingOnly = activeCat === "hosting";
     cards.forEach((card) => {
       let match = activeCat === "all" || card.dataset.cat === activeCat;
       if (match && grayOnly && activeRisk !== "all") match = card.dataset.risk === activeRisk;
+      if (match && hostingOnly && activeHost !== "all") match = card.dataset.host === activeHost;
       card.classList.toggle("is-hidden", !match);
       if (match) shown += 1;
     });
@@ -794,16 +799,25 @@ if (filterBar) {
       riskBar.hidden = !grayOnly;
       riskChips.forEach((chip) => chip.setAttribute("aria-pressed", String(chip.dataset.riskFilter === activeRisk)));
     }
+    if (hostBar) {
+      hostBar.hidden = !hostingOnly;
+      hostChips.forEach((chip) => chip.setAttribute("aria-pressed", String(chip.dataset.hostFilter === activeHost)));
+    }
     if (count) count.innerHTML = `<bdi dir="ltr">${String(shown).padStart(2, "0")} / ${String(cards.length).padStart(2, "0")}</bdi>`;
   };
 
   chips.forEach((chip) => chip.addEventListener("click", () => {
     activeCat = chip.dataset.filter;
     if (activeCat !== "gray") activeRisk = "all";
+    if (activeCat !== "hosting") activeHost = "all";
     applyFilter();
   }));
   riskChips.forEach((chip) => chip.addEventListener("click", () => {
     activeRisk = chip.dataset.riskFilter;
+    applyFilter();
+  }));
+  hostChips.forEach((chip) => chip.addEventListener("click", () => {
+    activeHost = chip.dataset.hostFilter;
     applyFilter();
   }));
   applyFilter();

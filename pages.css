@@ -530,3 +530,45 @@ html.iris-pending::before { position: fixed; z-index: 300; inset: 0; background:
   .fave-card:hover .fave-mark,
   .fave-link:hover span { transform: none; }
 }
+/* ---------- Faves: hosting tags ---------- */
+.host-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: -12px 0 24px;
+}
+
+.host-bar[hidden] { display: none; }
+
+.host-bar-label {
+  padding-inline-end: 4px;
+  color: var(--faint);
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.chip-host { padding: 5px 12px; font-size: 9px; }
+
+.chip-host[aria-pressed="true"] {
+  border-color: #6fd8c6;
+  background: #6fd8c6;
+  color: #04211b;
+}
+
+.host-tag {
+  padding: 3px 7px;
+  border: 1px solid color-mix(in srgb, var(--fave-accent) 40%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--fave-accent) 9%, transparent);
+  color: color-mix(in srgb, var(--fave-accent) 80%, white);
+  font-family: var(--mono);
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: .1em;
+  line-height: 1.25;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
