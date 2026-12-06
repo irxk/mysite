@@ -83,6 +83,18 @@
 .contact-topics h3 { margin: 0; font-size: 17px; font-weight: 600; letter-spacing: -.03em; }
 .contact-topics p { margin: 0; color: var(--muted); font-size: 12.5px; line-height: 1.9; }
 
+.contact-elsewhere { display: grid; gap: 24px; }
+.page-section .contact-elsewhere-lead { max-width: 620px; margin: 0; }
+.contact-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.contact-link { position: relative; display: grid; gap: 9px; padding: 22px 24px; border: 1px solid var(--line); border-radius: 8px; background: linear-gradient(160deg, rgb(18 41 31 / 66%), rgb(8 21 17 / 66%)); transition: border-color .35s ease, transform .45s var(--ease-out), background .35s ease; }
+.contact-link:hover { border-color: color-mix(in srgb, var(--link-accent, var(--accent)) 48%, transparent); background: linear-gradient(160deg, rgb(18 41 31 / 82%), rgb(8 21 17 / 82%)); transform: translateY(-4px); }
+.contact-link-head { display: flex; align-items: baseline; gap: 10px; }
+.contact-link-name { font-size: 18px; font-weight: 600; letter-spacing: -.035em; }
+.contact-link-handle { color: var(--faint); font-family: var(--mono); font-size: 10px; letter-spacing: .08em; unicode-bidi: isolate; }
+.contact-link-go { margin-inline-start: auto; color: var(--muted); font-size: 15px; line-height: 1; transition: transform .4s var(--ease-out), color .3s ease; }
+.contact-link:hover .contact-link-go { color: var(--link-accent, var(--accent)); transform: translate(3px, -3px); }
+.contact-link-desc { color: var(--muted); font-size: 12.5px; line-height: 1.9; }
+
 /* FAQ accordion */
 .faq { display: grid; gap: 10px; }
 .faq details { border: 1px solid var(--line); border-radius: 8px; background: rgb(12 29 23 / 66%); overflow: hidden; transition: border-color .3s ease; }
@@ -113,6 +125,7 @@
   .tool-grid { grid-template-columns: 1fr 1fr; }
   .principle-grid { grid-template-columns: 1fr; }
   .contact-topics { grid-template-columns: 1fr; }
+  .contact-links { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
   .page-hero { padding: calc(var(--header-h) + 64px) var(--gutter) 60px; }
@@ -129,7 +142,7 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .service-visual { transform: none !important; }
-  .tool-card, .principle-card, .page-index a, .contact-topics > div { transition: none; }
+  .tool-card, .principle-card, .page-index a, .contact-topics > div, .contact-link { transition: none; }
 }
 
 /* ---------- Page transitions ---------- */
