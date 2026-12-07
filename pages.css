@@ -21,6 +21,8 @@
 .detail-list strong { color: var(--page-accent, var(--accent)); font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; }
 .detail-list p { margin: 0; color: var(--body); font-size: 13.5px; line-height: 1.95; }
 
+.page-section p.about-name { margin: 26px 0 0; color: var(--muted); font-family: var(--mono); font-size: 10.5px; font-weight: 500; letter-spacing: .24em; line-height: 1.8; }
+
 /* Principle cards */
 .principle-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .principle-card { position: relative; display: grid; align-content: start; gap: 14px; padding: 28px 24px 30px; border: 1px solid var(--line); border-radius: 8px; background: linear-gradient(160deg, rgb(18 41 31 / 72%), rgb(8 21 17 / 72%)); overflow: hidden; transition: border-color .35s ease, transform .45s var(--ease-out); }
@@ -341,6 +343,61 @@ html.iris-pending::before { position: fixed; z-index: 300; inset: 0; background:
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
+  --noise: none;
+}
+
+/* Progressive rendering: only active once JS has paginated the list. */
+.fave-grid.is-paginated .fave-card.is-pending { display: none; }
+
+.fave-more {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 18px;
+  margin-top: 28px;
+}
+
+.fave-more[hidden] { display: none; }
+
+.fave-more-btn {
+  min-height: 44px;
+  padding: 12px 30px;
+  border: 1px solid color-mix(in srgb, var(--page-accent, var(--accent)) 38%, var(--line));
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgb(22 48 37 / 88%), rgb(7 19 14 / 94%));
+  color: var(--paper);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color .25s ease, color .25s ease, background .25s ease;
+}
+
+.fave-more-btn:hover {
+  border-color: color-mix(in srgb, var(--page-accent, var(--accent)) 68%, transparent);
+  color: var(--gold);
+}
+
+.fave-more-btn:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.fave-more-btn:disabled {
+  opacity: .5;
+  border-color: var(--line);
+  color: var(--muted);
+  cursor: default;
+}
+
+.fave-more-count {
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .12em;
+  font-variant-numeric: tabular-nums;
 }
 
 .fave-note {
@@ -364,6 +421,7 @@ html.iris-pending::before { position: fixed; z-index: 300; inset: 0; background:
   gap: 0;
   min-height: 100%;
   padding: 24px 24px 20px;
+  box-shadow: none;
   background-image:
     var(--noise),
     radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--fave-accent) 11%, transparent), transparent 58%),
@@ -388,6 +446,7 @@ html.iris-pending::before { position: fixed; z-index: 300; inset: 0; background:
 .fave-card:hover,
 .fave-card:focus-within {
   border-color: color-mix(in srgb, var(--fave-accent) 40%, transparent);
+  box-shadow: none;
 }
 
 .fave-card:hover::before,

@@ -14,6 +14,9 @@ const STRINGS = {
     noClipboard: "クリップボードを利用できません",
     menuOpen: "メニューを開く",
     menuClose: "メニューを閉じる",
+    more: "もっと見る",
+    allShown: "すべて表示しました",
+    shown: (n, total) => `${n} / ${total} 件を表示`,
   },
   en: {
     copied: "Discord ID copied",
@@ -21,6 +24,9 @@ const STRINGS = {
     noClipboard: "Clipboard unavailable",
     menuOpen: "Open menu",
     menuClose: "Close menu",
+    more: "Show more",
+    allShown: "All shown",
+    shown: (n, total) => `${n} of ${total} shown`,
   },
   zh: {
     copied: "已复制 Discord ID",
@@ -28,6 +34,9 @@ const STRINGS = {
     noClipboard: "剪贴板不可用",
     menuOpen: "打开菜单",
     menuClose: "关闭菜单",
+    more: "加载更多",
+    allShown: "已全部显示",
+    shown: (n, total) => `已显示 ${n} / ${total}`,
   },
   ru: {
     copied: "Discord ID скопирован",
@@ -35,6 +44,9 @@ const STRINGS = {
     noClipboard: "Буфер обмена недоступен",
     menuOpen: "Открыть меню",
     menuClose: "Закрыть меню",
+    more: "Показать ещё",
+    allShown: "Показаны все",
+    shown: (n, total) => `показано ${n} из ${total}`,
   },
   ar: {
     copied: "تم نسخ معرّف Discord",
@@ -42,6 +54,9 @@ const STRINGS = {
     noClipboard: "الحافظة غير متاحة",
     menuOpen: "فتح القائمة",
     menuClose: "إغلاق القائمة",
+    more: "عرض المزيد",
+    allShown: "تم عرض الكل",
+    shown: (n, total) => `المعروض ${n} من ${total}`,
   },
   es: {
     copied: "ID de Discord copiado",
@@ -49,6 +64,9 @@ const STRINGS = {
     noClipboard: "Portapapeles no disponible",
     menuOpen: "Abrir menú",
     menuClose: "Cerrar menú",
+    more: "Ver más",
+    allShown: "Todo mostrado",
+    shown: (n, total) => `${n} de ${total} mostrados`,
   },
 };
 
@@ -769,7 +787,7 @@ copyButton?.addEventListener("click", async () => {
   }
 });
 
-/* ---------- Stack filter ---------- */
+/* ---------- Stack / faves filter (with progressive rendering) ---------- */
 const filterBar = document.querySelector(".filter-bar");
 if (filterBar) {
   const chips = filterBar.querySelectorAll(".chip[data-filter]");
@@ -779,9 +797,33 @@ if (filterBar) {
   const riskChips = riskBar ? riskBar.querySelectorAll("[data-risk-filter]") : [];
   const hostBar = document.querySelector(".host-bar");
   const hostChips = hostBar ? hostBar.querySelectorAll("[data-host-filter]") : [];
+  const faveGrid = document.querySelector(".fave-grid");
+  const moreWrap = document.querySelector(".fave-more");
+  const moreBtn = moreWrap ? moreWrap.querySelector(".fave-more-btn") : null;
+  const moreCount = moreWrap ? moreWrap.querySelector(".fave-more-count") : null;
+  const PAGE_SIZE = 100;
+  let visibleLimit = PAGE_SIZE;
   let activeCat = "all";
   let activeRisk = "all";
   let activeHost = "all";
+
+  const paginate = () => {
+    if (!faveGrid || !moreWrap) return;
+    const matched = [];
+    cards.forEach((card) => {
+      if (!card.classList.contains("is-hidden")) matched.push(card);
+    });
+    faveGrid.classList.add("is-paginated");
+    const limit = Math.min(visibleLimit, matched.length);
+    matched.forEach((card, index) => card.classList.toggle("is-pending", index >= limit));
+    const remaining = matched.length - limit;
+    moreWrap.hidden = matched.length <= PAGE_SIZE;
+    if (moreBtn) {
+      moreBtn.disabled = remaining === 0;
+      moreBtn.textContent = remaining === 0 ? STRINGS[LANG].allShown : STRINGS[LANG].more;
+    }
+    if (moreCount) moreCount.textContent = STRINGS[LANG].shown(limit, matched.length);
+  };
 
   const applyFilter = () => {
     let shown = 0;
@@ -804,22 +846,30 @@ if (filterBar) {
       hostChips.forEach((chip) => chip.setAttribute("aria-pressed", String(chip.dataset.hostFilter === activeHost)));
     }
     if (count) count.innerHTML = `<bdi dir="ltr">${String(shown).padStart(2, "0")} / ${String(cards.length).padStart(2, "0")}</bdi>`;
+    paginate();
   };
 
   chips.forEach((chip) => chip.addEventListener("click", () => {
     activeCat = chip.dataset.filter;
     if (activeCat !== "gray") activeRisk = "all";
     if (activeCat !== "hosting") activeHost = "all";
+    visibleLimit = PAGE_SIZE;
     applyFilter();
   }));
   riskChips.forEach((chip) => chip.addEventListener("click", () => {
     activeRisk = chip.dataset.riskFilter;
+    visibleLimit = PAGE_SIZE;
     applyFilter();
   }));
   hostChips.forEach((chip) => chip.addEventListener("click", () => {
     activeHost = chip.dataset.hostFilter;
+    visibleLimit = PAGE_SIZE;
     applyFilter();
   }));
+  moreBtn?.addEventListener("click", () => {
+    visibleLimit += PAGE_SIZE;
+    paginate();
+  });
   applyFilter();
 }
 
