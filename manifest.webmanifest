@@ -1,13 +1,13 @@
 {
-  "name": "Sena — AI-Driven Development",
+  "name": "Sena — Indie Developer",
   "short_name": "Sena",
-  "description": "Web engineer in Japan building websites and AI-powered experiences with AI-driven development.",
+  "description": "Indie developer in Japan. Websites and small tools.",
   "id": "/",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#050505",
-  "theme_color": "#050505",
+  "background_color": "#121110",
+  "theme_color": "#121110",
   "icons": [
     {
       "src": "icon-192.png",
