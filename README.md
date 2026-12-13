@@ -67,18 +67,18 @@ python -m http.server 8000
 
 ### アセットのバージョン
 
-ブラウザキャッシュ対策として、HTML内の `styles.css` と `script.js` に `?v=32` を付けています。更新時は全HTMLのクエリを上げてください。
+ブラウザキャッシュ対策として、HTML内の `styles.css` と `script.js` に `?v=33` を付けています。更新時は全HTMLのクエリを上げてください。
 
 ```powershell
 Get-ChildItem ja,en -Filter *.html | ForEach-Object {
-  (Get-Content $_.FullName -Raw) -replace '\?v=32', '?v=33' |
+  (Get-Content $_.FullName -Raw) -replace '\?v=33', '?v=34' |
     Set-Content $_.FullName -NoNewline -Encoding utf8
 }
 ```
 
 ### OGP・アイコン
 
-`og-en.png` / `og-ja.png` / `og.png` は1200×630、`icon-192.png` / `icon-512.png` / `favicon.ico` / `apple-touch-icon.png` は旧デザインのマークです。差し替える場合は黒 #121110 背景に生成りの文字を基本にしてください。
+`og-en.png` / `og-ja.png` / `og.png` は1200×630、`icon-192.png` / `icon-512.png` / `favicon.ico` / `apple-touch-icon.png` は黒 #121110 背景に明朝の「Sena」/「S」です。OGP・アイコンURLにはキャッシュ対策で `?v=2` を付けています。
 
 ## デプロイ（GitHub Pages）
 
