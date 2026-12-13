@@ -1,264 +1,298 @@
 <!doctype html>
 <html lang="ja">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <meta name="description" content="Funakoshi Sena (Sena)のプロフィール。Web Engineer、AIDD、Web・インタラクション・パフォーマンスに注力。" />
-    <meta name="robots" content="index, follow, max-image-preview:large" />
-    <link rel="icon" href="../favicon.ico" sizes="32x32" />
-    <link rel="icon" href="../icon-192.png" type="image/png" sizes="192x192" />
-    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
-    <link rel="manifest" href="../manifest.webmanifest" />
-    <meta name="theme-color" content="#050d0a" />
-    <title>About — Sena (Funakoshi Sena)</title>
-    <link rel="canonical" href="https://senaf.me/ja/about.html" />
-    <meta name="author" content="Funakoshi Sena" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Sena" />
-    <meta property="og:title" content="About — Sena (Funakoshi Sena)" />
-    <meta property="og:description" content="Funakoshi Sena (Sena)のプロフィール。Web Engineer、AIDD、Web・インタラクション・パフォーマンスに注力。" />
-    <meta property="og:url" content="https://senaf.me/ja/about.html" />
-    <meta property="og:image" content="https://senaf.me/og-ja.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Sena（Funakoshi Sena）— Webエンジニア" />
-    <meta property="og:locale" content="ja_JP" />
-    <meta property="og:locale:alternate" content="en_US" />
-    <meta property="og:locale:alternate" content="zh_CN" />
-    <meta property="og:locale:alternate" content="ru_RU" />
-    <meta property="og:locale:alternate" content="ar_SA" />
-    <meta property="og:locale:alternate" content="es_ES" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="About — Sena (Funakoshi Sena)" />
-    <meta name="twitter:description" content="Funakoshi Sena (Sena)のプロフィール。Web Engineer、AIDD、Web・インタラクション・パフォーマンスに注力。" />
-    <meta name="twitter:image" content="https://senaf.me/og-ja.png" />
-    <meta name="twitter:image:alt" content="Sena（Funakoshi Sena）— Webエンジニア" />
-    <link rel="me" href="https://x.com/xeigz" />
-    <link rel="me" href="https://github.com/irxk" />
-    <link rel="me" href="https://t.me/uiumw" />
-    <link rel="me" href="https://guns.lol/8224" />
-    <script>
-      (function () {
-        if ('startViewTransition' in document || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-        try {
-          if (sessionStorage.getItem('rua-iris')) document.documentElement.classList.add('iris-pending');
-        } catch (error) { /* storage unavailable */ }
-      })();
-    </script>
-    <link rel="alternate" hreflang="ja" href="https://senaf.me/ja/about.html" />
-    <link rel="alternate" hreflang="en" href="https://senaf.me/en/about.html" />
-    <link rel="alternate" hreflang="zh" href="https://senaf.me/zh/about.html" />
-    <link rel="alternate" hreflang="ru" href="https://senaf.me/ru/about.html" />
-    <link rel="alternate" hreflang="ar" href="https://senaf.me/ar/about.html" />
-    <link rel="alternate" hreflang="es" href="https://senaf.me/es/about.html" />
-    <link rel="alternate" hreflang="x-default" href="https://senaf.me/en/about.html" />
-    <script type="application/ld+json">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <meta name="description" content="Senaは日本を拠点にするWebエンジニア。AIを開発の相棒にし、デザイン・コード・レビューの基準は人が持ちます。" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#0A0A0B" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="author" content="Funakoshi Sena" />
+  <title>私について — Sena (Funakoshi Sena)</title>
+  <link rel="canonical" href="https://senaf.me/ja/about.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sena" />
+  <meta property="og:title" content="私について — Sena (Funakoshi Sena)" />
+  <meta property="og:description" content="Senaは日本を拠点にするWebエンジニア。AIを開発の相棒にし、デザイン・コード・レビューの基準は人が持ちます。" />
+  <meta property="og:url" content="https://senaf.me/ja/about.html" />
+  <meta property="og:image" content="https://senaf.me/og-ja.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Sena — WebのためのAI駆動型開発" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="私について — Sena (Funakoshi Sena)" />
+  <meta name="twitter:description" content="Senaは日本を拠点にするWebエンジニア。AIを開発の相棒にし、デザイン・コード・レビューの基準は人が持ちます。" />
+  <meta name="twitter:image" content="https://senaf.me/og-ja.png" />
+  <meta name="twitter:image:alt" content="Sena — WebのためのAI駆動型開発" />
+  <link rel="me" href="https://x.com/xeigz" />
+  <link rel="me" href="https://github.com/irxk" />
+  <link rel="me" href="https://t.me/uiumw" />
+  <link rel="me" href="https://guns.lol/8224" />
+  <link rel="icon" href="../favicon.ico" sizes="32x32" />
+  <link rel="icon" href="../icon-192.png" type="image/png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="alternate" hreflang="ja" href="https://senaf.me/ja/about.html" />
+  <link rel="alternate" hreflang="en" href="https://senaf.me/en/about.html" />
+  <link rel="alternate" hreflang="x-default" href="https://senaf.me/en/about.html" />
+  <script>document.documentElement.classList.add("js");</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://senaf.me/#person",
+      "name": "Funakoshi Sena",
+      "alternateName": "Sena",
+      "url": "https://senaf.me/",
+      "image": "https://senaf.me/og-ja.png",
+      "jobTitle": "Web Engineer / AIDD",
+      "description": "AI駆動型開発でWebサイトとAI体験をつくる、日本拠点のWebエンジニア。",
+      "knowsAbout": [
+        "Webエンジニアリング",
+        "AI駆動型開発",
+        "インタラクションデザイン",
+        "Webパフォーマンス",
+        "アクセシビリティ"
+      ],
+      "sameAs": [
+        "https://x.com/xeigz",
+        "https://github.com/irxk",
+        "https://t.me/uiumw",
+        "https://guns.lol/8224"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://senaf.me/#website",
+      "url": "https://senaf.me/",
+      "name": "Sena",
+      "alternateName": "Funakoshi Sena",
+      "inLanguage": [
+        "ja",
+        "en"
+      ],
+      "author": {
+        "@id": "https://senaf.me/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://senaf.me/ja/about.html#webpage",
+      "url": "https://senaf.me/ja/about.html",
+      "name": "私について — Sena (Funakoshi Sena)",
+      "description": "Senaは日本を拠点にするWebエンジニア。AIを開発の相棒にし、デザイン・コード・レビューの基準は人が持ちます。",
+      "isPartOf": {
+        "@id": "https://senaf.me/#website"
+      },
+      "about": {
+        "@id": "https://senaf.me/#person"
+      },
+      "inLanguage": "ja",
+      "mainEntity": {
+        "@id": "https://senaf.me/#person"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://senaf.me/ja/about.html#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://senaf.me/#person",
-          "name": "Funakoshi Sena",
-          "alternateName": "Sena",
-          "url": "https://senaf.me/",
-          "image": "https://senaf.me/og.png",
-          "jobTitle": "Web Engineer",
-          "description": "Web engineer working on web, interaction and performance, with AI-driven development.",
-          "knowsAbout": [
-            "Web engineering",
-            "Interaction design",
-            "Web performance",
-            "AI-driven development"
-          ],
-          "sameAs": [
-            "https://x.com/xeigz",
-            "https://github.com/irxk",
-            "https://t.me/uiumw",
-            "https://guns.lol/8224"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://senaf.me/ja/index.html"
         },
         {
-          "@type": "WebSite",
-          "@id": "https://senaf.me/#website",
-          "url": "https://senaf.me/",
-          "name": "Sena",
-          "alternateName": "Funakoshi Sena",
-          "inLanguage": [
-            "ja",
-            "en",
-            "zh",
-            "ru",
-            "ar",
-            "es"
-          ],
-          "author": {
-            "@id": "https://senaf.me/#person"
-          }
-        },
-        {
-          "@type": "ProfilePage",
-          "@id": "https://senaf.me/ja/about.html#webpage",
-          "url": "https://senaf.me/ja/about.html",
-          "name": "About — Sena (Funakoshi Sena)",
-          "isPartOf": {
-            "@id": "https://senaf.me/#website"
-          },
-          "about": {
-            "@id": "https://senaf.me/#person"
-          },
-          "inLanguage": "ja",
-          "mainEntity": {
-            "@id": "https://senaf.me/#person"
-          }
-        },
-        {
-          "@type": "BreadcrumbList",
-          "@id": "https://senaf.me/ja/about.html#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "ホーム",
-              "item": "https://senaf.me/ja/index.html"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "About",
-              "item": "https://senaf.me/ja/about.html"
-            }
-          ]
+          "@type": "ListItem",
+          "position": 2,
+          "name": "私について",
+          "item": "https://senaf.me/ja/about.html"
         }
       ]
     }
-    </script>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" />
-    <link rel="stylesheet" href="../styles.css?v=27" />
-    <link rel="stylesheet" href="../pages.css?v=26" />
-    <script src="../script.js?v=23" defer></script>
-    <script src="../smooth-scroll.js?v=21" defer></script>
-    <script src="../page-transition.js?v=21" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#top">コンテンツへスキップ</a>
-    <canvas class="void-canvas" aria-hidden="true"></canvas>
-
-    <header class="site-header">
-      <a class="brand" href="index.html" aria-label="Sena — トップへ">Sena<span class="brand-dot">.</span></a>
-      <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
-        <a href="about.html" aria-current="page">About</a>
-        <a href="stack.html">Stack</a>
-        <a href="faves.html">Faves</a>
-        <a href="services.html">Services</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-      <div class="header-side">
-        <div class="lang-switch" role="group" aria-label="言語">
-          <a href="../ja/about.html" hreflang="ja" lang="ja" aria-current="true" data-lang-link="ja">JA</a>
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Inter+Tight:wght@500;600;700&amp;family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" />
+  <link rel="stylesheet" href="../styles.css?v=31" />
+  <script src="../script.js?v=31" defer></script>
+</head>
+<body class="page-about">
+<a class="skip-link" href="#main">本文へスキップ</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="Sena — ホーム">
+      <span>Sena<span class="brand-dot">.</span></span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+      <a href="index.html">ホーム</a>
+        <a href="about.html" aria-current="page">私について</a>
+        <a href="services.html">サービス</a>
+        <a href="stack.html">スタック</a>
+        <a href="contact.html">コンタクト</a>
+      <span class="nav-mark" aria-hidden="true">Sena.</span>
+      <div class="nav-foot">
+        <span class="status-chip"><span class="status-dot" aria-hidden="true"></span>新規案件を受け付けています</span>
+        <div class="nav-foot-links">
+          <a href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">Discord</a>
+          <a href="https://github.com/irxk" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="contact.html">コンタクト</a>
+        </div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="言語">
+        <a href="../ja/about.html" hreflang="ja" lang="ja" aria-current="true" data-lang-link="ja">JA</a>
+          <span class="lang-slash" aria-hidden="true">/</span>
           <a href="../en/about.html" hreflang="en" lang="en" data-lang-link="en">EN</a>
-          <a href="../zh/about.html" hreflang="zh" lang="zh" data-lang-link="zh">ZH</a>
-          <a href="../ru/about.html" hreflang="ru" lang="ru" data-lang-link="ru">RU</a>
-          <a href="../ar/about.html" hreflang="ar" lang="ar" data-lang-link="ar">AR</a>
-          <a href="../es/about.html" hreflang="es" lang="es" data-lang-link="es">ES</a>
-        </div>
-        <a class="header-link" href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">
-          Discord <span aria-hidden="true">↗</span>
-        </a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="メニューを開く">
-          <span></span><span></span>
-        </button>
       </div>
-    </header>
+      <a class="header-cta" href="contact.html">相談する</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="page-hero-inner">
+      <p class="kicker">プロフィール / 日本</p>
+      <h1 class="display" id="page-title">私について<span class="h-dot" aria-hidden="true"></span></h1>
+      <p class="page-lead">はじめまして、Senaです。日本を拠点にするWebエンジニア。AIを開発の相棒として使い、職人の基準は手放しません。</p>
+      <p class="page-meta"><span>Webエンジニア</span><span>日本 (JST)</span><span>JA / EN</span></p>
+    </div>
+  </section>
 
-    <main class="page" id="top" style="--page-accent:#3ecf7a">
-      <section class="page-hero">
-        <div class="garland" aria-hidden="true"></div>
-        <h1>About<span class="title-period">.</span></h1>
-        <p class="page-lead">Web と インタラクションを中心に、設計から実装まで担当しています。見た目の美しさと、裏側の仕組みの丁寧さの両方を大切にしています。</p>
-      </section>
+  <section class="page-section">
+    <div class="page-section-inner">
+      <div class="section-aside" data-reveal>
+        <p class="kicker">プロフィール</p>
+        <h2>短い紹介</h2>
+      </div>
+      <div class="section-body" data-reveal>
+        <p class="statement">良い仕事は、良い仕事のまま。AIが変えるのは、そこにたどり着く速さだけ。</p>
+        <p>Webサイト、インターフェース、小さなツールをつくってきました。余白、モーション、読み込み速度、ボタンの言葉。細部がそのままプロダクトになる仕事が好きです。</p>
+        <p>AI駆動型開発で、プロセスは変わりました。多くの方向を試せて、動く下書きを早くつくれる。繰り返しの作業も減りました。基準は変わっていません。すべての成果物を読み、試し、人が責任を持ちます。</p>
+        <p>主に小規模なチームや創業者と、一人で動きます。白紙のページから公開URLまで、話の筋を失わずに進められる相手として。</p>
+        <p class="name-sign">Funakoshi Sena</p>
+      </div>
+    </div>
+  </section>
 
-      <section class="page-section">
-        <h2 data-reveal>Sena です。</h2>
-        <div data-reveal style="--reveal-delay:.1s">
-          <p class="section-statement">構造と動きの<em>必然性</em>で、体験を組み立てる。</p>
-          <p>Webサイトやインタラクションの制作に取り組んでいます。日本を拠点に、不要な要素を増やさず、ひとつひとつの要素に役割がある状態を目指しています。</p>
-          <p>AIDD（AI駆動開発）を制作プロセスに取り入れ、検討の速さと実装の丁寧さを両立させています。道具が何であれ、最後は自分の目で確かめてから公開します。</p>
-          <p class="about-name">Funakoshi Sena</p>
-        </div>
-      </section>
+  <section class="page-section">
+    <div class="page-section-inner">
+      <div class="section-aside" data-reveal>
+        <p class="kicker">詳細</p>
+        <h2>ひと目で</h2>
+      </div>
+      <div class="section-body">
+        <dl class="profile-facts" data-reveal>
+          <div><dt>役割</dt><dd>Webエンジニア</dd></div>
+          <div><dt>焦点</dt><dd>Web、AI、インタラクション。速度とモーションを同じ側に置く実装。</dd></div>
+          <div><dt>拠点</dt><dd>日本 (JST)。やり取りは主に日本時間です。</dd></div>
+          <div><dt>言語</dt><dd>日本語 / English</dd></div>
+          <div><dt>状況</dt><dd><span class="status-dot" aria-hidden="true"></span> 新規案件を受け付けています。制作と監査を受け付けています。</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
 
-      <section class="page-section">
-        <h2 data-reveal>Profile</h2>
-        <ul class="detail-list" data-reveal style="--reveal-delay:.1s">
-          <li><strong>Role</strong><p>Web Engineer / AIDD</p></li>
-          <li><strong>Focus</strong><p>Web、インタラクション、パフォーマンス。表示速度と動きの滑らかさを両立させる実装を重視します。</p></li>
-          <li><strong>Status</strong><p><span class="status-dot" aria-hidden="true"></span>Open to work。新しい制作の相談を受け付けています。</p></li>
-          <li><strong>Based in</strong><p>Japan（JST）。日本時間でのやり取りが中心です。</p></li>
-        </ul>
-      </section>
-
-      <section class="page-section">
-        <h2 data-reveal>Approach</h2>
+  <section class="page-section">
+    <div class="page-section-inner">
+      <div class="section-aside" data-reveal>
+        <p class="kicker">進め方</p>
+        <h2>大切にしていること</h2>
+      </div>
+      <div class="section-body">
         <div class="principle-grid">
-          <article class="principle-card" style="--card-accent:#3ecf7a" data-reveal>
-            <h3>Detail</h3>
-            <p>小さな余白、文字の間隔、動きのタイミングまで決めることで、全体の印象が締まると考えています。</p>
-          </article>
-          <article class="principle-card" style="--card-accent:#9bd4ff; --reveal-delay:.1s" data-reveal>
-            <h3>Motion</h3>
-            <p>目立たせるための動きではなく、状態の変化を伝えるための動きを選びます。</p>
-          </article>
-          <article class="principle-card" style="--card-accent:#f6c453; --reveal-delay:.2s" data-reveal>
-            <h3>Performance</h3>
-            <p>動きが多くても、読み込みや描画が重くならないよう、必要な場面でだけ処理を走らせます。</p>
-          </article>
+        <article class="principle-card" style="--reveal-delay:0.00s" data-reveal>
+          <h3>問題から始める。</h3>
+          <p>ブリーフは機能一覧ではありません。まず、その仕事が何を達成すべきかに合意します。</p>
+        </article>
+        <article class="principle-card" style="--reveal-delay:0.06s" data-reveal>
+          <h3>早く、実物にする。</h3>
+          <p>来月のきれいな約束より、今週の粗い実物。触れるものを見てから決めます。</p>
+        </article>
+        <article class="principle-card" style="--reveal-delay:0.12s" data-reveal>
+          <h3>保守できる形で残す。</h3>
+          <p>公開は終わりではありません。コードとドキュメントが、次の変更を楽にします。</p>
+        </article>
         </div>
-      </section>
-
-      <nav class="page-index-wrap" aria-label="次のページ">
-        <div class="page-index">
-          <a href="stack.html" style="--row-accent:#9bd4ff" data-reveal>
-            <strong>Stack</strong>
-            <span class="index-go" aria-hidden="true">↗</span>
-          </a>
-          <a href="services.html" style="--row-accent:#f6c453; --reveal-delay:.1s" data-reveal>
-            <strong>Services</strong>
-            <span class="index-go" aria-hidden="true">↗</span>
-          </a>
-        </div>
-      </nav>
-    </main>
-
-    <footer class="site-footer">
-      <div class="footer-grid">
-        <div class="footer-brand-col">
-          <a class="brand footer-brand" href="index.html">Sena<span class="brand-dot">.</span></a>
-          <p class="footer-tagline">Web・インタラクション・パフォーマンス。<br />設計から実装まで、一人で丁寧に。</p>
-          <span class="meta-chip"><span class="status-dot" aria-hidden="true"></span>Open to work</span>
-        </div>
-        <nav class="footer-nav" aria-label="ページ一覧">
-          <span class="footer-label">Pages</span>
-          <a href="about.html">About</a>
-          <a href="stack.html">Stack</a>
-          <a href="faves.html">Faves</a>
-          <a href="services.html">Services</a>
-          <a href="contact.html">Contact</a>
-        </nav>
-        <nav class="footer-nav" aria-label="外部リンク">
-          <span class="footer-label">Elsewhere</span>
-          <a href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">Discord ↗</a>
-          <a href="https://github.com/irxk" target="_blank" rel="noreferrer">GitHub ↗</a>
-        </nav>
       </div>
-      <div class="footer-base">
-        <span>© <span id="year">2026</span> Sena · <span class="footer-name">Funakoshi Sena</span></span>
-        <span class="local-time">Local time <time id="local-time">--:--</time> JST</span>
-        <a class="back-to-top" href="#top">Back to top ↑</a>
+    </div>
+  </section>
+
+  <section class="page-section">
+    <div class="page-section-inner">
+      <div class="section-aside" data-reveal>
+        <p class="kicker">進め方について</p>
+        <h2>プロセスの内側</h2>
       </div>
-    </footer>
-    <p class="copy-feedback" role="status" aria-live="polite"></p>
-  </body>
+      <div class="section-body" data-reveal>
+        <div class="aidd-table">
+          <div><span>AI</span><span>広げる</span><p>構造、コピー、UIの方向を同時に探索する。</p></div>
+          <div><span>人</span><span>決める</span><p>良いものを選び、近いものを直し、品質に責任を持つ。</p></div>
+          <div><span>AI</span><span>速める</span><p>下書き、リファクタリング、繰り返し作業を軽くする。</p></div>
+          <div><span>人</span><span>守る</span><p>公開前にアクセシビリティ、速度、保守性を確認する。</p></div>
+        </div>
+        <p style="margin-top:26px;">AIが役に立つのは、味覚を持たないからです。案を出す。残す価値のあるものを選び、責任を取るのは人です。</p>
+        <p><a class="text-link" href="index.html#approach">プロジェクトの進み方を見る</a></p>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-next-wrap">
+  <nav class="page-next" aria-label="次のページ">
+      <a href="services.html" data-reveal>
+        <span class="page-next-label">次へ</span>
+        <strong>サービス</strong>
+      </a>
+      <a href="stack.html" style="--reveal-delay:.08s" data-reveal>
+        <span class="page-next-label">次へ</span>
+        <strong>スタック</strong>
+      </a>
+  </nav>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand-col">
+      <a class="brand footer-brand" href="index.html"><span>Sena<span class="brand-dot">.</span></span></a>
+      <p class="footer-tagline">Webサイトと小さなWebアプリを作っています。日本から、リモートで対応します。</p>
+    </div>
+    <nav class="footer-col" aria-label="ページ">
+      <span class="footer-label">ページ</span>
+      <a href="index.html">ホーム</a>
+        <a href="about.html">私について</a>
+        <a href="services.html">サービス</a>
+        <a href="stack.html">スタック</a>
+        <a href="contact.html">コンタクト</a>
+    </nav>
+    <nav class="footer-col" aria-label="リンク">
+      <span class="footer-label">リンク</span>
+      <a href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">Discord</a>
+      <a href="https://x.com/xeigz" target="_blank" rel="noreferrer">X</a>
+      <a href="https://github.com/irxk" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="https://t.me/uiumw" target="_blank" rel="noreferrer">Telegram</a>
+    </nav>
+    <div class="footer-col">
+      <span class="footer-label">受付状況</span>
+      <span class="status-chip"><span class="status-dot" aria-hidden="true"></span>新規案件を受け付けています</span>
+      <span style="color:var(--faint);font-size:9px;letter-spacing:.1em;font-family:var(--mono);text-transform:uppercase;">日本 (JST)</span>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span data-year>2026</span> Sena · Funakoshi Sena</span>
+    <span>現地時間 <time data-time>--:--</time> JST</span>
+    <a href="#main">ページ上部へ ↑</a>
+  </div>
+</footer>
+<p class="copy-feedback" role="status" aria-live="polite"></p>
+</body>
 </html>
