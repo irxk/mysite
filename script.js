@@ -8,14 +8,14 @@
   const LANG = root.lang && root.lang.toLowerCase().startsWith("ja") ? "ja" : "en";
   const STRINGS = {
     ja: {
-      copied: "Discord ID をコピーしました",
+      copied: "メールアドレスをコピーしました",
       copyFail: "コピーできませんでした",
       noClipboard: "クリップボードを利用できません",
       menuOpen: "メニューを開く",
       menuClose: "メニューを閉じる",
     },
     en: {
-      copied: "Discord ID copied",
+      copied: "Email address copied",
       copyFail: "Could not copy",
       noClipboard: "Clipboard unavailable",
       menuOpen: "Open menu",
@@ -173,7 +173,7 @@
   updateClock();
   window.setInterval(updateClock, 30_000);
 
-  /* Copy the Discord user ID. */
+  /* Copy the email address. */
   const copyButton = document.querySelector(".copy-button");
   const copyFeedback = document.querySelector(".copy-feedback");
   let feedbackTimer;
