@@ -1,47 +1,64 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="robots" content="noindex, follow" />
-    <meta name="theme-color" content="#050d0a" />
-    <link rel="icon" href="favicon.ico" sizes="32x32" />
-    <link rel="icon" href="icon-192.png" type="image/png" sizes="192x192" />
-    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-    <link rel="manifest" href="manifest.webmanifest" />
-    <title>Sena — Web Engineer</title>
-    <script>
-      (function () {
-        var supported = ['ja', 'en', 'zh', 'ru', 'ar', 'es'];
-        var lang = null;
-        try { var pref = localStorage.getItem('rua-lang'); if (supported.indexOf(pref) >= 0) lang = pref; } catch (error) { /* storage unavailable */ }
-        if (!lang) {
-          var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
-          for (var i = 0; i < list.length; i++) {
-            var code = String(list[i]).toLowerCase().split('-')[0];
-            if (supported.indexOf(code) >= 0) { lang = code; break; }
-          }
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#0A0A0B" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="description" content="Sena — choose English or Japanese." />
+  <title>Sena — Web Engineer</title>
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" href="icon-192.png" type="image/png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <script>
+    (function () {
+      var supported = ["ja", "en"];
+      var lang = null;
+      try { var pref = localStorage.getItem("rua-lang"); if (supported.indexOf(pref) >= 0) lang = pref; } catch (error) { /* storage unavailable */ }
+      if (!lang) {
+        var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"];
+        for (var i = 0; i < list.length; i++) {
+          var code = String(list[i]).toLowerCase().split("-")[0];
+          if (supported.indexOf(code) >= 0) { lang = code; break; }
         }
-        if (!lang) lang = 'en';
-        location.replace(lang + '/index.html');
-      })();
-    </script>
-    <style>
-      body { margin: 0; min-height: 100svh; display: grid; place-items: center; background: #050d0a; color: #f6f8f4; font: 14px/1.6 "DM Mono", Consolas, monospace; }
-      .gate { display: grid; justify-items: center; gap: 18px; padding: 24px; text-align: center; }
-      .gate strong { font: 800 34px/1 "Manrope", Arial, sans-serif; letter-spacing: -.05em; }
-      .gate strong span { color: #e8483c; }
-      .gate p { margin: 0; color: #8fa398; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
-      .gate div { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; max-width: 340px; }
-      .gate a { padding: 10px 22px; border: 1px solid rgb(230 240 232 / 20%); border-radius: 999px; color: #f6f8f4; text-decoration: none; font-size: 11px; letter-spacing: .16em; }
-      .gate a:hover { border-color: #f6c453; color: #f6c453; }
-    </style>
-  </head>
-  <body>
-    <main class="gate">
-      <strong>Sena<span>.</span></strong>
-      <p>Choose your language / 言語を選択</p>
-      <div><a href="ja/index.html" hreflang="ja" lang="ja">JA</a><a href="en/index.html" hreflang="en" lang="en">EN</a><a href="zh/index.html" hreflang="zh" lang="zh">ZH</a><a href="ru/index.html" hreflang="ru" lang="ru">RU</a><a href="ar/index.html" hreflang="ar" lang="ar">AR</a><a href="es/index.html" hreflang="es" lang="es">ES</a></div>
-    </main>
-  </body>
+      }
+      if (!lang) lang = "en";
+      location.replace(lang + "/index.html");
+    })();
+  </script>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100svh; display: grid; place-items: center; padding: 28px; background: #0a0a0b; color: #f4f4f2; font-family: "Inter Tight", "Noto Sans JP", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+    body::before { position: fixed; inset: 0; content: ""; pointer-events: none; background: linear-gradient(105deg, transparent 42%, rgb(244 244 242 / 5%) 50%, transparent 58%); }
+    main { position: relative; width: min(560px, 100%); border: 1px solid rgb(255 255 255 / 18%); padding: clamp(28px, 6vw, 52px); }
+    .brand { display: inline-flex; align-items: baseline; gap: 10px; color: #f4f4f2; text-decoration: none; font-size: 24px; font-weight: 700; letter-spacing: -.055em; }
+    .brand b { color: #f4f4f2; }
+    .tag { padding: 4px 6px 3px; border: 1px solid rgb(255 255 255 / 18%); color: #a1a1aa; font: 400 8px/1 "IBM Plex Mono", Consolas, monospace; letter-spacing: .16em; transform: translateY(-2px); }
+    .label { margin: 62px 0 0; color: #a1a1aa; font: 400 9px/1.5 "IBM Plex Mono", Consolas, monospace; letter-spacing: .18em; text-transform: uppercase; }
+    h1 { margin: 14px 0 0; font-size: clamp(36px, 8vw, 54px); font-weight: 600; line-height: 1.02; letter-spacing: -.06em; }
+    p.note { margin: 18px 0 0; color: #c9c9c4; font-size: 14px; line-height: 1.8; }
+    nav { display: grid; gap: 1px; margin-top: 30px; border: 1px solid rgb(255 255 255 / 18%); background: rgb(255 255 255 / 18%); }
+    nav a { display: flex; min-height: 62px; padding: 0 18px; background: #0a0a0b; align-items: center; justify-content: space-between; color: #f4f4f2; text-decoration: none; font-size: 15px; transition: background .2s ease; }
+    nav a span { color: #a1a1aa; font: 400 9px/1 "IBM Plex Mono", Consolas, monospace; letter-spacing: .14em; }
+    nav a:hover, nav a:focus-visible { background: #f4f4f2; color: #0a0a0b; outline: none; }
+    nav a:hover span, nav a:focus-visible span { color: #0a0a0b; }
+    .foot { margin: 26px 0 0; color: #71717a; font: 400 8px/1.6 "IBM Plex Mono", Consolas, monospace; letter-spacing: .12em; text-transform: uppercase; }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="brand" href="en/index.html" aria-label="Sena — English"><b>Sena<span aria-hidden="true">.</span></b></a>
+    <p class="label">Choose your language / 言語を選択</p>
+    <h1>Sena.</h1>
+    <p class="note">Websites and small web apps, built and checked by hand.<br /><span lang="ja">Webサイトと小さなWebアプリを作っています。</span></p>
+    <nav aria-label="Language">
+      <a href="en/index.html" hreflang="en" lang="en">English <span>EN</span></a>
+      <a href="ja/index.html" hreflang="ja" lang="ja">日本語 <span>JA</span></a>
+    </nav>
+    <p class="foot">Sena — Funakoshi Sena · senaf.me</p>
+  </main>
+</body>
 </html>

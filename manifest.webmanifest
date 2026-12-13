@@ -1,12 +1,13 @@
 {
-  "name": "Sena — Funakoshi Sena",
+  "name": "Sena — AI-Driven Development",
   "short_name": "Sena",
-  "description": "Web engineer working on web, interaction and performance.",
+  "description": "Web engineer in Japan building websites and AI-powered experiences with AI-driven development.",
+  "id": "/",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#050d0a",
-  "theme_color": "#050d0a",
+  "background_color": "#050505",
+  "theme_color": "#050505",
   "icons": [
     {
       "src": "icon-192.png",

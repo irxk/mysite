@@ -1,253 +1,362 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="icon" href="../favicon.ico" sizes="32x32" />
-    <link rel="icon" href="../icon-192.png" type="image/png" sizes="192x192" />
-    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
-    <link rel="manifest" href="../manifest.webmanifest" />
-    <meta name="theme-color" content="#050d0a" />
-    <title>Stack — Sena (Funakoshi Sena)</title>
-    <link rel="canonical" href="https://senaf.me/en/stack.html" />
-    <meta name="author" content="Funakoshi Sena" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Sena" />
-    <meta property="og:title" content="Stack — Sena (Funakoshi Sena)" />
-    <meta property="og:description" content="The tools and frameworks Funakoshi Sena uses, and why he chose them." />
-    <meta property="og:url" content="https://senaf.me/en/stack.html" />
-    <meta property="og:image" content="https://senaf.me/og-en.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Sena (Funakoshi Sena) — Web Engineer" />
-    <meta property="og:locale" content="en_US" />
-    <meta property="og:locale:alternate" content="ja_JP" />
-    <meta property="og:locale:alternate" content="zh_CN" />
-    <meta property="og:locale:alternate" content="ru_RU" />
-    <meta property="og:locale:alternate" content="ar_SA" />
-    <meta property="og:locale:alternate" content="es_ES" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Stack — Sena (Funakoshi Sena)" />
-    <meta name="twitter:description" content="The tools and frameworks Funakoshi Sena uses, and why he chose them." />
-    <meta name="twitter:image" content="https://senaf.me/og-en.png" />
-    <meta name="twitter:image:alt" content="Sena (Funakoshi Sena) — Web Engineer" />
-    <link rel="me" href="https://x.com/xeigz" />
-    <link rel="me" href="https://github.com/irxk" />
-    <link rel="me" href="https://t.me/uiumw" />
-    <link rel="me" href="https://guns.lol/8224" />
-    <meta name="description" content="The tools and frameworks Funakoshi Sena uses, and why he chose them." />
-    <meta name="robots" content="index, follow, max-image-preview:large" />
-    <script>
-      (function () {
-        if ('startViewTransition' in document || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-        try {
-          if (sessionStorage.getItem('rua-iris')) document.documentElement.classList.add('iris-pending');
-        } catch (error) { /* storage unavailable */ }
-      })();
-    </script>
-    <link rel="alternate" hreflang="ja" href="https://senaf.me/ja/stack.html" />
-    <link rel="alternate" hreflang="en" href="https://senaf.me/en/stack.html" />
-    <link rel="alternate" hreflang="zh" href="https://senaf.me/zh/stack.html" />
-    <link rel="alternate" hreflang="ru" href="https://senaf.me/ru/stack.html" />
-    <link rel="alternate" hreflang="ar" href="https://senaf.me/ar/stack.html" />
-    <link rel="alternate" hreflang="es" href="https://senaf.me/es/stack.html" />
-    <link rel="alternate" hreflang="x-default" href="https://senaf.me/en/stack.html" />
-    <script type="application/ld+json">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <meta name="description" content="The AI tools, languages and infrastructure behind Sena's AI-driven development workflow." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#0A0A0B" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="author" content="Funakoshi Sena" />
+  <title>Stack — Sena</title>
+  <link rel="canonical" href="https://senaf.me/en/stack.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sena" />
+  <meta property="og:title" content="Stack — Sena" />
+  <meta property="og:description" content="The AI tools, languages and infrastructure behind Sena's AI-driven development workflow." />
+  <meta property="og:url" content="https://senaf.me/en/stack.html" />
+  <meta property="og:image" content="https://senaf.me/og-en.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Sena — AI-driven development for the web" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Stack — Sena" />
+  <meta name="twitter:description" content="The AI tools, languages and infrastructure behind Sena's AI-driven development workflow." />
+  <meta name="twitter:image" content="https://senaf.me/og-en.png" />
+  <meta name="twitter:image:alt" content="Sena — AI-driven development for the web" />
+  <link rel="me" href="https://x.com/xeigz" />
+  <link rel="me" href="https://github.com/irxk" />
+  <link rel="me" href="https://t.me/uiumw" />
+  <link rel="me" href="https://guns.lol/8224" />
+  <link rel="icon" href="../favicon.ico" sizes="32x32" />
+  <link rel="icon" href="../icon-192.png" type="image/png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="alternate" hreflang="ja" href="https://senaf.me/ja/stack.html" />
+  <link rel="alternate" hreflang="en" href="https://senaf.me/en/stack.html" />
+  <link rel="alternate" hreflang="x-default" href="https://senaf.me/en/stack.html" />
+  <script>document.documentElement.classList.add("js");</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://senaf.me/#person",
+      "name": "Funakoshi Sena",
+      "alternateName": "Sena",
+      "url": "https://senaf.me/",
+      "image": "https://senaf.me/og-en.png",
+      "jobTitle": "Web Engineer / AIDD",
+      "description": "A web engineer in Japan building websites and AI-powered experiences with AI-driven development.",
+      "knowsAbout": [
+        "Web engineering",
+        "AI-driven development",
+        "Interaction design",
+        "Web performance",
+        "Accessibility"
+      ],
+      "sameAs": [
+        "https://x.com/xeigz",
+        "https://github.com/irxk",
+        "https://t.me/uiumw",
+        "https://guns.lol/8224"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://senaf.me/#website",
+      "url": "https://senaf.me/",
+      "name": "Sena",
+      "alternateName": "Funakoshi Sena",
+      "inLanguage": [
+        "ja",
+        "en"
+      ],
+      "author": {
+        "@id": "https://senaf.me/#person"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://senaf.me/en/stack.html#webpage",
+      "url": "https://senaf.me/en/stack.html",
+      "name": "Stack — Sena",
+      "description": "The AI tools, languages and infrastructure behind Sena's AI-driven development workflow.",
+      "isPartOf": {
+        "@id": "https://senaf.me/#website"
+      },
+      "about": {
+        "@id": "https://senaf.me/#person"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://senaf.me/en/stack.html#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://senaf.me/#person",
-          "name": "Funakoshi Sena",
-          "alternateName": "Sena",
-          "url": "https://senaf.me/",
-          "image": "https://senaf.me/og.png",
-          "jobTitle": "Web Engineer",
-          "description": "Web engineer working on web, interaction and performance, with AI-driven development.",
-          "knowsAbout": [
-            "Web engineering",
-            "Interaction design",
-            "Web performance",
-            "AI-driven development"
-          ],
-          "sameAs": [
-            "https://x.com/xeigz",
-            "https://github.com/irxk",
-            "https://t.me/uiumw",
-            "https://guns.lol/8224"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://senaf.me/en/index.html"
         },
         {
-          "@type": "WebSite",
-          "@id": "https://senaf.me/#website",
-          "url": "https://senaf.me/",
-          "name": "Sena",
-          "alternateName": "Funakoshi Sena",
-          "inLanguage": [
-            "ja",
-            "en",
-            "zh",
-            "ru",
-            "ar",
-            "es"
-          ],
-          "author": {
-            "@id": "https://senaf.me/#person"
-          }
-        },
-        {
-          "@type": "WebPage",
-          "@id": "https://senaf.me/en/stack.html#webpage",
-          "url": "https://senaf.me/en/stack.html",
-          "name": "Stack — Sena (Funakoshi Sena)",
-          "isPartOf": {
-            "@id": "https://senaf.me/#website"
-          },
-          "about": {
-            "@id": "https://senaf.me/#person"
-          },
-          "inLanguage": "en"
-        },
-        {
-          "@type": "BreadcrumbList",
-          "@id": "https://senaf.me/en/stack.html#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://senaf.me/en/index.html"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Stack",
-              "item": "https://senaf.me/en/stack.html"
-            }
-          ]
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Stack",
+          "item": "https://senaf.me/en/stack.html"
         }
       ]
     }
-    </script>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" />
-    <link rel="stylesheet" href="../styles.css?v=27" />
-    <link rel="stylesheet" href="../pages.css?v=26" />
-    <script src="../script.js?v=23" defer></script>
-    <script src="../smooth-scroll.js?v=21" defer></script>
-    <script src="../page-transition.js?v=21" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#top">Skip to content</a>
-    <canvas class="void-canvas" aria-hidden="true"></canvas>
-
-    <header class="site-header">
-      <a class="brand" href="index.html" aria-label="Sena — home">Sena<span class="brand-dot">.</span></a>
-      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Inter+Tight:wght@500;600;700&amp;family=Noto+Sans+JP:wght@400;500;700&amp;display=swap" />
+  <link rel="stylesheet" href="../styles.css?v=31" />
+  <script src="../script.js?v=31" defer></script>
+</head>
+<body class="page-stack">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="Sena — home">
+      <span>Sena<span class="brand-dot">.</span></span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
         <a href="about.html">About</a>
-        <a href="stack.html" aria-current="page">Stack</a>
-        <a href="faves.html">Faves</a>
         <a href="services.html">Services</a>
+        <a href="stack.html" aria-current="page">Stack</a>
         <a href="contact.html">Contact</a>
-      </nav>
-      <div class="header-side">
-        <div class="lang-switch" role="group" aria-label="Language">
-          <a href="../ja/stack.html" hreflang="ja" lang="ja" data-lang-link="ja">JA</a>
-          <a href="../en/stack.html" hreflang="en" lang="en" aria-current="true" data-lang-link="en">EN</a>
-          <a href="../zh/stack.html" hreflang="zh" lang="zh" data-lang-link="zh">ZH</a>
-          <a href="../ru/stack.html" hreflang="ru" lang="ru" data-lang-link="ru">RU</a>
-          <a href="../ar/stack.html" hreflang="ar" lang="ar" data-lang-link="ar">AR</a>
-          <a href="../es/stack.html" hreflang="es" lang="es" data-lang-link="es">ES</a>
-        </div>
-        <a class="header-link" href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">
-          Discord <span aria-hidden="true">↗</span>
-        </a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
-          <span></span><span></span>
-        </button>
-      </div>
-    </header>
-
-    <main class="page" id="top" style="--page-accent:#9bd4ff">
-      <section class="page-hero">
-        <div class="garland" aria-hidden="true"></div>
-        <h1>Stack<span class="title-period">.</span></h1>
-        <p class="page-lead">The tools and frameworks I reach for. Where each one fits, and why I chose it. A small toolkit, used with intent.</p>
-      </section>
-
-      <section class="page-section">
-        <h2 data-reveal>Tools</h2>
-        <div data-reveal style="--reveal-delay:.1s">
-          <div class="filter-bar" role="group" aria-label="Category filter">
-            <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
-            <button class="chip" type="button" data-filter="language" aria-pressed="false">Language</button>
-            <button class="chip" type="button" data-filter="library" aria-pressed="false">Library</button>
-            <button class="chip" type="button" data-filter="runtime" aria-pressed="false">Runtime</button>
-            <button class="chip" type="button" data-filter="web" aria-pressed="false">Web</button>
-            <button class="chip" type="button" data-filter="database" aria-pressed="false">Database</button>
-            <button class="chip" type="button" data-filter="editor" aria-pressed="false">Editor</button>
-            <span class="filter-count" aria-live="polite">12 / 12</span>
-          </div>
-          <div class="tool-grid">
-            <article class="tool-card" data-cat="language"><img src="../icons/typescript.svg" alt="" width="40" height="40" /><span class="tool-cat">Language</span><h3>TypeScript</h3><p>Types keep large changes safe. Stating the shape of arguments and return values makes intent readable for whoever comes next.</p></article>
-            <article class="tool-card" data-cat="library"><img src="../icons/react.svg" alt="" width="40" height="40" /><span class="tool-cat">Library</span><h3>React</h3><p>For state-driven UI composition. Keeping components small makes each behaviour easy to verify against its render.</p></article>
-            <article class="tool-card" data-cat="runtime"><img src="../icons/nodejs.svg" alt="" width="40" height="40" /><span class="tool-cat">Runtime</span><h3>Node.js</h3><p>The base for server-side work, build tooling and Discord bots — anywhere automation lives.</p></article>
-            <article class="tool-card" data-cat="web"><img src="../icons/css.svg" alt="" width="40" height="40" /><span class="tool-cat">Web / Style</span><h3>CSS</h3><p>Layout and motion in plain code with few dependencies. Animations prefer cheap transform and opacity.</p></article>
-            <article class="tool-card" data-cat="web"><img src="../icons/html.svg" alt="" width="40" height="40" /><span class="tool-cat">Web / Markup</span><h3>HTML</h3><p>Meaningful headings, navigation and forms in the right elements. The foundation of accessibility.</p></article>
-            <article class="tool-card" data-cat="language"><img src="../icons/python.svg" alt="" width="40" height="40" /><span class="tool-cat">Language</span><h3>Python</h3><p>For data prep and small automation scripts. I keep the code simple and readability first.</p></article>
-            <article class="tool-card" data-cat="database"><img src="../icons/postgresql.svg" alt="" width="40" height="40" /><span class="tool-cat">Database</span><h3>PostgreSQL</h3><p>A relational database that keeps data honest. I care about schema design and how indexes are thought through.</p></article>
-            <article class="tool-card" data-cat="runtime"><img src="../icons/docker.svg" alt="" width="40" height="40" /><span class="tool-cat">Runtime</span><h3>Docker</h3><p>For running development and production in the same environment. Configuration stays in code, so results reproduce.</p></article>
-            <article class="tool-card" data-cat="language"><img src="../icons/rust.svg" alt="" width="40" height="40" /><span class="tool-cat">Language</span><h3>Rust</h3><p>For work that needs speed and safety. Strict compile-time checks remove runtime anxiety.</p></article>
-            <article class="tool-card" data-cat="runtime"><img src="../icons/bun.svg" alt="" width="40" height="40" /><span class="tool-cat">Runtime</span><h3>Bun</h3><p>An all-in-one runtime with fast startup and installs. Especially handy for prototyping small tools.</p></article>
-            <article class="tool-card" data-cat="runtime"><img src="../icons/linux.svg" alt="" width="40" height="40" /><span class="tool-cat">Runtime / OS</span><h3>Linux</h3><p>The base of server operations. Understanding shell and process behaviour is what makes a release stable.</p></article>
-            <article class="tool-card" data-cat="editor"><img src="../icons/vscode.svg" alt="" width="40" height="40" /><span class="tool-cat">Editor</span><h3>VS Code</h3><p>The centre of daily development. Extensions add the language or tool I need on the spot, without stopping work.</p></article>
-          </div>
-        </div>
-      </section>
-
-      <nav class="page-index-wrap" aria-label="Next pages">
-        <div class="page-index">
-          <a href="services.html" style="--row-accent:#f6c453" data-reveal>
-            <strong>Services</strong>
-            <span class="index-go" aria-hidden="true">↗</span>
-          </a>
-          <a href="contact.html" style="--row-accent:#e8483c; --reveal-delay:.1s" data-reveal>
-            <strong>Contact</strong>
-            <span class="index-go" aria-hidden="true">↗</span>
-          </a>
-        </div>
-      </nav>
-    </main>
-
-    <footer class="site-footer">
-      <div class="footer-grid">
-        <div class="footer-brand-col">
-          <a class="brand footer-brand" href="index.html">Sena<span class="brand-dot">.</span></a>
-          <p class="footer-tagline">Web, interaction, performance.<br />From design to implementation, carefully, alone.</p>
-          <span class="meta-chip"><span class="status-dot" aria-hidden="true"></span>Open to work</span>
-        </div>
-        <nav class="footer-nav" aria-label="Pages">
-          <span class="footer-label">Pages</span>
-          <a href="about.html">About</a>
-          <a href="stack.html">Stack</a>
-          <a href="faves.html">Faves</a>
-          <a href="services.html">Services</a>
+      <span class="nav-mark" aria-hidden="true">Sena.</span>
+      <div class="nav-foot">
+        <span class="status-chip"><span class="status-dot" aria-hidden="true"></span>Available for new projects</span>
+        <div class="nav-foot-links">
+          <a href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">Discord</a>
+          <a href="https://github.com/irxk" target="_blank" rel="noreferrer">GitHub</a>
           <a href="contact.html">Contact</a>
-        </nav>
-        <nav class="footer-nav" aria-label="External links">
-          <span class="footer-label">Elsewhere</span>
-          <a href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">Discord ↗</a>
-          <a href="https://github.com/irxk" target="_blank" rel="noreferrer">GitHub ↗</a>
-        </nav>
+        </div>
       </div>
-      <div class="footer-base">
-        <span>© <span id="year">2026</span> Sena · <span class="footer-name">Funakoshi Sena</span></span>
-        <span class="local-time">Local time <time id="local-time">--:--</time> JST</span>
-        <a class="back-to-top" href="#top">Back to top ↑</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="../ja/stack.html" hreflang="ja" lang="ja" data-lang-link="ja">JA</a>
+          <span class="lang-slash" aria-hidden="true">/</span>
+          <a href="../en/stack.html" hreflang="en" lang="en" aria-current="true" data-lang-link="en">EN</a>
       </div>
-    </footer>
-    <p class="copy-feedback" role="status" aria-live="polite"></p>
-  </body>
+      <a class="header-cta" href="contact.html">Start a project</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="page-hero-inner">
+      <p class="kicker">Stack / Tools</p>
+      <h1 class="display" id="page-title">Stack<span class="h-dot" aria-hidden="true"></span></h1>
+      <p class="page-lead">A small toolkit, used with intent. AI tools widen the search; fundamentals keep the result honest. Here is what I reach for and where each piece fits.</p>
+      <p class="page-meta"><span>12 tools</span><span>TypeScript first</span><span>Boring where it counts</span></p>
+    </div>
+  </section>
+
+  <section class="page-section" aria-labelledby="tools-title">
+    <div class="section-inner">
+      <div class="section-top" data-reveal>
+        <div>
+          <p class="kicker">Tools</p>
+          <h2 class="display" id="tools-title">Tools</h2>
+        </div>
+        <p class="section-lead" style="max-width:30ch;">Filter by how the tool enters the work.</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Filter tools by category" data-filter-bar>
+        <button class="chip" type="button" data-filter="all" aria-controls="tool-grid" aria-pressed="true">All</button>
+          <button class="chip" type="button" data-filter="language" aria-controls="tool-grid" aria-pressed="false">Language</button>
+          <button class="chip" type="button" data-filter="framework" aria-controls="tool-grid" aria-pressed="false">Framework</button>
+          <button class="chip" type="button" data-filter="runtime" aria-controls="tool-grid" aria-pressed="false">Runtime</button>
+          <button class="chip" type="button" data-filter="database" aria-controls="tool-grid" aria-pressed="false">Database</button>
+          <button class="chip" type="button" data-filter="tool" aria-controls="tool-grid" aria-pressed="false">Tooling</button>
+        <span class="filter-count" aria-live="polite" data-filter-count>12 / 12</span>
+      </div>
+      <div class="tool-grid" id="tool-grid">
+        <article class="tool-card" data-tool="language">
+            <div class="tool-top">
+              <img class="tool-img" src="../icons/simple/typescript.svg" alt="" width="40" height="40" loading="lazy" />
+              <span class="tool-cat">Language</span>
+            </div>
+            <h3>TypeScript</h3>
+            <p>Types keep large changes safe. Naming the shape of data makes intent readable for whoever comes next.</p>
+          </article>
+          <article class="tool-card" data-tool="framework">
+            <div class="tool-top">
+              <img class="tool-img" src="../icons/simple/react.svg" alt="" width="40" height="40" loading="lazy" />
+              <span class="tool-cat">Framework</span>
+            </div>
+            <h3>React</h3>
+            <p>State-driven interfaces, kept in small components so each behaviour is easy to verify against its render.</p>
+          </article>
+          <article class="tool-card" data-tool="runtime">
+            <div class="tool-top">
+              <img class="tool-img" src="../icons/simple/nodejs.svg" alt="" width="40" height="40" loading="lazy" />
+              <span class="tool-cat">Runtime</span>
+            </div>
+            <h3>Node.js</h3>
+            <p>The base for server-side work, build tooling and bots — anywhere a script needs to keep running.</p>
+          </article>
+          <article class="tool-card" data-tool="language">
+            <div class="tool-top">
+              <img class="tool-img" src="../icons/simple/css.svg" alt="" width="40" height="40" loading="lazy" />
+              <span class="tool-cat">Language</span>
+            </div>
+            <h3>CSS</h3>
+            <p>Layout and motion in plain code. Cheap transforms and honest spacing, with as few dependencies as possible.</p>
+          </article>
+          <article class="tool-card" data-tool="language">
+            <div class="tool-top">
+              <img class="tool-img" src="../icons/simple/html.svg" alt="" width="40" height="40" loading="lazy" />
+              <span class="tool-cat">Language</span>
+            </div>
+            <h3>HTML</h3>
+            <p>Real headings, landmarks and buttons. Semantic markup is the cheapest accessibility work there is.</p>
+          </article>
+          <article class="tool-card" data-tool="language">
+            <div class="tool-top">
+              <img class="tool-img" src="../icons/simple/python.svg" alt="" width="40" height="40" loading="lazy" />
+              <span class="tool-cat">Language</span>
+            </div>
+            <h3>Python</h3>
+            <p>For data preparation, automation and small internal tools. Readability first, cleverness second.</p>
+          </article>
+          <article class="tool-card" data-tool="database">
+            <div class="tool-top">
+              <img class="tool-img" src="../icons/simple/postgresql.svg" alt="" width="40" height="40" loading="lazy" />
+              <span class="tool-cat">Database</span>
+            </div>
+            <h3>PostgreSQL</h3>
+            <p>A relational database that keeps data honest. Schema design and indexes get thought through before they get added.</p>
+          </article>
+          <article class="tool-card" data-tool="runtime">
+            <div class="tool-top">
+              <img class="tool-img" src="../icons/simple/docker.svg" alt="" width="40" height="40" loading="lazy" />
+              <span class="tool-cat">Runtime</span>
+            </div>
+            <h3>Docker</h3>
+            <p>Development and production in the same environment. Configuration stays in code, so results reproduce.</p>
+          </article>
+          <article class="tool-card" data-tool="language">
+            <div class="tool-top">
+              <img class="tool-img" src="../icons/simple/rust.svg" alt="" width="40" height="40" loading="lazy" />
+              <span class="tool-cat">Language</span>
+            </div>
+            <h3>Rust</h3>
+            <p>For work that needs speed and safety together. Compile-time checks remove a class of runtime surprises.</p>
+          </article>
+          <article class="tool-card" data-tool="runtime">
+            <div class="tool-top">
+              <img class="tool-img" src="../icons/simple/bun.svg" alt="" width="40" height="40" loading="lazy" />
+              <span class="tool-cat">Runtime</span>
+            </div>
+            <h3>Bun</h3>
+            <p>Fast startup and installs for small tools and prototypes. Useful when the loop needs to stay short.</p>
+          </article>
+          <article class="tool-card" data-tool="runtime">
+            <div class="tool-top">
+              <img class="tool-img" src="../icons/simple/linux.svg" alt="" width="40" height="40" loading="lazy" />
+              <span class="tool-cat">Runtime</span>
+            </div>
+            <h3>Linux</h3>
+            <p>The floor under server operations. Shell and process behaviour are what make a release stable.</p>
+          </article>
+          <article class="tool-card" data-tool="tool">
+            <div class="tool-top">
+              <img class="tool-img" src="../icons/simple/vscode.svg" alt="" width="40" height="40" loading="lazy" />
+              <span class="tool-cat">Tooling</span>
+            </div>
+            <h3>VS Code</h3>
+            <p>The centre of daily work. The editor gets out of the way and adds the language or tool needed on the spot.</p>
+          </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="page-section" aria-labelledby="choose-title">
+    <div class="section-inner">
+      <div class="section-top" data-reveal>
+        <div>
+          <p class="kicker">Selection</p>
+          <h2 class="display" id="choose-title">How I choose.</h2>
+        </div>
+      </div>
+      <div class="principle-grid">
+        <article class="principle-card" style="--reveal-delay:0.00s" data-reveal>
+          <h3>The problem first.</h3>
+          <p>A tool is a means. I pick the smallest thing that solves the problem without creating a second one.</p>
+        </article>
+        <article class="principle-card" style="--reveal-delay:0.06s" data-reveal>
+          <h3>Boring where it counts.</h3>
+          <p>For payments, auth and data, established technology is usually the right answer. Novelty is for the parts that benefit.</p>
+        </article>
+        <article class="principle-card" style="--reveal-delay:0.12s" data-reveal>
+          <h3>Easy to leave.</h3>
+          <p>Clear structure, documented decisions and no unnecessary coupling. Someone else should be able to take over.</p>
+        </article>
+      </div>
+      <p class="stack-note" data-reveal>AI tools sit across this stack: drafts, refactors, tests and research. They make the work faster; they do not choose the tools or sign off on the result.</p>
+    </div>
+  </section>
+
+  <div class="page-next-wrap">
+  <nav class="page-next" aria-label="Next pages">
+      <a href="services.html" data-reveal>
+        <span class="page-next-label">Next</span>
+        <strong>Services</strong>
+      </a>
+      <a href="contact.html" style="--reveal-delay:.08s" data-reveal>
+        <span class="page-next-label">Next</span>
+        <strong>Contact</strong>
+      </a>
+  </nav>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand-col">
+      <a class="brand footer-brand" href="index.html"><span>Sena<span class="brand-dot">.</span></span></a>
+      <p class="footer-tagline">I build websites and small web apps, working remotely from Japan.</p>
+    </div>
+    <nav class="footer-col" aria-label="Pages">
+      <span class="footer-label">Pages</span>
+      <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="stack.html">Stack</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <nav class="footer-col" aria-label="Elsewhere">
+      <span class="footer-label">Elsewhere</span>
+      <a href="https://discord.com/users/1486923873004945509" target="_blank" rel="noreferrer">Discord</a>
+      <a href="https://x.com/xeigz" target="_blank" rel="noreferrer">X</a>
+      <a href="https://github.com/irxk" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="https://t.me/uiumw" target="_blank" rel="noreferrer">Telegram</a>
+    </nav>
+    <div class="footer-col">
+      <span class="footer-label">Availability</span>
+      <span class="status-chip"><span class="status-dot" aria-hidden="true"></span>Available for new projects</span>
+      <span style="color:var(--faint);font-size:9px;letter-spacing:.1em;font-family:var(--mono);text-transform:uppercase;">Japan (JST)</span>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span data-year>2026</span> Sena · Funakoshi Sena</span>
+    <span>Local time <time data-time>--:--</time> JST</span>
+    <a href="#main">Back to top ↑</a>
+  </div>
+</footer>
+<p class="copy-feedback" role="status" aria-live="polite"></p>
+</body>
 </html>
