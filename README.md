@@ -1,10 +1,10 @@
-# Sena — AIDD
+# Sena
 
-Sena（Funakoshi Sena）の個人サイト。AI駆動型開発をテーマにした、黒と白だけの静的なWebサイトです。ビルド工程はなく、HTML・CSS・JSを直接編集して配信します。
+個人開発者Sena（Funakoshi Sena）のサイト。黒地に明朝の名前と静かな索引を置いた、静的なWebサイトです。ビルド工程はなく、HTML・CSS・JSを直接編集して配信します。
 
 - 本番URL: <https://senaf.me>
 - 対応言語: 日本語（`ja/`）と英語（`en/`）のみ
-- デザイン: グラファイトのモノクロ（黒 #0A0A0B / 白 #F4F4F2 / 灰 #A1A1AA）。Inter Tight / Noto Sans JP、等幅は数値のみ
+- デザイン: 温かい黒 #121110 / 生成り #ece9e2 / 灰 #8a8578。Shippori Mincho B1（名前・見出し）/ Archivo（ラベル）/ Noto Sans JP（本文）。演出は入場のフェードとホバーのみ
 - ページ: Home / About / Services / Stack / Contact（各JA・EN）
 
 ## 構成
@@ -51,9 +51,9 @@ python -m http.server 8000
 
 ### スタイル
 
-`styles.css` の `:root` に色・書体・余白のトークンがあります。白い反転セクションは `.section-invert`、コンタクトの白パネルは `.contact-panel` が内側でトークンを上書きします。色は追加せず、`--ink` / `--paper` / `--text` / `--muted` / `--line` の範囲で調整してください。
+`styles.css` の `:root` に色・書体・余白のトークンがあります。色は追加せず、`--ink` / `--paper` / `--muted` / `--line` の範囲で調整してください。トップページは名前と索引だけの1画面構成です。
 
-ブレークポイントは 1180 / 1000 / 860 / 720 / 420px です。PC・iPad・スマートフォンを想定しています。
+ブレークポイントは 980 / 900 / 640px です。PC・iPad・スマートフォンを想定しています。
 
 ### JS
 
@@ -67,18 +67,18 @@ python -m http.server 8000
 
 ### アセットのバージョン
 
-ブラウザキャッシュ対策として、HTML内の `styles.css` と `script.js` に `?v=31` を付けています。更新時は全HTMLのクエリを上げてください。
+ブラウザキャッシュ対策として、HTML内の `styles.css` と `script.js` に `?v=32` を付けています。更新時は全HTMLのクエリを上げてください。
 
 ```powershell
 Get-ChildItem ja,en -Filter *.html | ForEach-Object {
-  (Get-Content $_.FullName -Raw) -replace '\?v=31', '?v=31' |
+  (Get-Content $_.FullName -Raw) -replace '\?v=32', '?v=33' |
     Set-Content $_.FullName -NoNewline -Encoding utf8
 }
 ```
 
 ### OGP・アイコン
 
-`og-en.png` / `og-ja.png` / `og.png` は1200×630、`icon-192.png` / `icon-512.png` / `favicon.ico` / `apple-touch-icon.png` はモノクロの「S.」マークです。差し替える場合も黒背景・白の線と文字を基本にしてください。
+`og-en.png` / `og-ja.png` / `og.png` は1200×630、`icon-192.png` / `icon-512.png` / `favicon.ico` / `apple-touch-icon.png` は旧デザインのマークです。差し替える場合は黒 #121110 背景に生成りの文字を基本にしてください。
 
 ## デプロイ（GitHub Pages）
 
